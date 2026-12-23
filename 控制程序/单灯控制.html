@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>单灯控制 · 节点 12</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#f5f6fa;--card:#fff;--text:#1f2430;--sub:#8a90a0;--primary:#4f6bed;--soft:#eef1fd;--line:#e9ebf2;
+  --ok:#2bb366;--ok-bg:#e9f7ee;--warn:#e8a13a;--warn-bg:#fff4e3;--err:#e05a5a;--err-bg:#fdecec;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:28px 20px 60px}
+h1{font-size:20px;font-weight:700;margin-bottom:6px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px}
+.conn{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;font-size:13px;background:#f0f1f5;color:var(--sub);margin-bottom:26px}
+.conn i{width:8px;height:8px;border-radius:50%;background:#c9ccd6}
+.conn.ok{background:var(--ok-bg);color:#1e8a45}.conn.ok i{background:var(--ok)}
+.conn.err{background:var(--err-bg);color:#b23a3a}.conn.err i{background:var(--err)}
+.conn.busy{background:var(--warn-bg);color:#b56f13}.conn.busy i{background:var(--warn)}
+
+.card{width:min(360px,100%);background:var(--card);border-radius:22px;box-shadow:0 10px 30px rgba(31,36,48,.08);padding:28px 24px 24px;text-align:center;transition:box-shadow .2s}
+.card.on{box-shadow:0 0 0 2px var(--primary) inset,0 10px 30px rgba(79,107,237,.18)}
+.lamp{width:110px;height:110px;margin:0 auto 14px;border-radius:50%;background:#f0f1f5;display:flex;align-items:center;justify-content:center;color:#b9bdca;transition:all .25s}
+.card.on .lamp{background:#fff3cf;color:#f2b632;box-shadow:0 0 40px 10px rgba(255,210,90,.45)}
+.lamp svg{width:54px;height:54px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.name{font-size:17px;font-weight:500;margin-bottom:4px}
+.state{font-size:13px;color:var(--sub);margin-bottom:18px;font-variant-numeric:tabular-nums}
+.btn{width:100%;padding:15px 0;border-radius:14px;font-size:16px;font-weight:700;letter-spacing:1px;background:#eef0f4;color:var(--sub);cursor:pointer;border:none;transition:all .15s}
+.card.on .btn{background:var(--primary);color:#fff}
+.btn:active{transform:scale(.98)}
+.btn:disabled{opacity:.6;cursor:wait}
+.raw{margin-top:22px;width:min(360px,100%);font-size:12px;color:var(--sub)}
+.raw summary{cursor:pointer;padding:6px 0}
+.raw pre{background:#1f2430;color:#d7dbe6;padding:12px;border-radius:10px;white-space:pre-wrap;word-break:break-all;font-size:12px;line-height:1.5}
+</style>
+</head>
+<body>
+<h1>单灯控制</h1>
+<div class="meta">CCU_123456 · 192.168.1.15:5000 · 节点 #12 · 局域网直连</div>
+<div class="conn" id="conn"><i></i><span id="connText">检测 CCU 连接…</span></div>
+
+<div class="card" id="card">
+  <div class="lamp"><svg viewBox="0 0 24 24"><path d="M6 10a6 6 0 0 1 12 0c0 2.6-1.5 4-2.6 5.6H8.6C7.5 14 6 12.6 6 10z"/><path d="M9 19h6M10 21h4"/></svg></div>
+  <div class="name">灯 · 节点 12</div>
+  <div class="state" id="state">状态未知</div>
+  <button class="btn" id="btn" disabled>连接中…</button>
+</div>
+
+<details class="raw"><summary>查看最近一次 CCU 响应</summary><pre id="raw">—</pre></details>
+
+<script>
+const NODE_ID = "12";
+const btn = document.getElementById("btn"), card = document.getElementById("card");
+const stateEl = document.getElementById("state"), connEl = document.getElementById("conn");
+const connText = document.getElementById("connText"), rawEl = document.getElementById("raw");
+let on = null, online = false, busy = false;
+
+function renderConn(cls, text) { connEl.className = "conn " + cls; connText.textContent = text; }
+
+function render() {
+  card.classList.toggle("on", !!on);
+  stateEl.textContent = on === null ? "状态未知（可先点一次试探）" : on ? "已开启" : "已关闭";
+  if (busy) { btn.textContent = "发送中…"; btn.disabled = true; }
+  else {
+    // 状态未知时默认按“开启”发送；CCU 的响应会把真实状态带回来
+    btn.textContent = on ? "关闭（OFF）" : "开启（ON）";
+    btn.disabled = !online;
+  }
+}
+
+async function poll() {
+  try {
+    const r = await fetch("/api/status", { cache: "no-store" });
+    const s = await r.json();
+    if (s.connected) {
+      online = true;
+      renderConn("ok", "CCU 在线 · " + s.ccu);
+      const st = s.state;
+      if (st && st.arg === "ON") on = true;
+      else if (st && st.arg === "OFF") on = false;
+    } else {
+      online = false;
+      renderConn("err", "CCU 未连接" + (s.last_error ? " · " + s.last_error : ""));
+      on = null;
+    }
+  } catch (e) {
+    online = false;
+    if (location.protocol === "file:") {
+      renderConn("err", "请勿直接打开本文件：先运行 konke_gateway.py，再访问 http://127.0.0.1:8080");
+      document.getElementById("conn").title = "当前是以 file:// 方式打开的，无法访问网关接口";
+    } else renderConn("err", "网关服务未启动：请在文件目录运行 python konke_gateway.py");
+    on = null;
+  }
+  render();
+}
+
+btn.onclick = async () => {
+  if (busy || !online) return;
+  const target = on ? "off" : "on";
+  busy = true; render();
+  try {
+    const r = await fetch("/api/control", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ action: target, nodeid: NODE_ID })
+    });
+    const res = await r.json();
+    rawEl.textContent = JSON.stringify(res, null, 2);
+    if (res.status === "success" && res.arg) on = res.arg === "ON";
+    else alert("控制失败：" + (res.message || res.status));
+  } catch (e) { alert("请求失败：" + e.message); }
+  busy = false; render();
+};
+
+poll(); setInterval(poll, 5000);
+</script>
+</body>
+</html>

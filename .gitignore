@@ -1,0 +1,23 @@
+# 凭据与令牌：禁止提交
+konke_cloud.env
+.konke_token.json
+.env
+*.pem
+*.key
+*.cer
+*.pfx
+
+# 抓包记录（含明文密码和登录令牌）
+capture/
+share/
+*.jsonl
+
+# 安装包与压缩包
+*.apk
+*.zip
+
+# 运行产物
+.venv/
+__pycache__/
+*.pyc
+*.log

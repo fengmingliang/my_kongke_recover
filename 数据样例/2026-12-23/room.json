@@ -1,0 +1,125 @@
+{
+  "roomList": [
+    {
+      "roomId": 639246,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomName": "门口",
+      "sort": 11,
+      "roomType": "NORMAL",
+      "icon": "ic_com_lib_room_default_nor_m",
+      "isNotDisturb": false,
+      "resultId": "11"
+    },
+    {
+      "roomId": 570032,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomName": "主卫",
+      "sort": 10,
+      "roomType": "NORMAL",
+      "icon": "ic_com_lib_room_default_nor_m",
+      "isNotDisturb": false,
+      "resultId": "8"
+    },
+    {
+      "roomId": 570029,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomName": "次卫",
+      "sort": 9,
+      "roomType": "NORMAL",
+      "icon": "ic_com_lib_room_default_nor_m",
+      "isNotDisturb": false,
+      "resultId": "5"
+    },
+    {
+      "roomId": 570031,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomName": "主卧",
+      "sort": 8,
+      "roomType": "NORMAL",
+      "icon": "ic_com_lib_room_default_nor_m",
+      "isNotDisturb": false,
+      "resultId": "7"
+    },
+    {
+      "roomId": 570028,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomName": "次卧",
+      "sort": 7,
+      "roomType": "NORMAL",
+      "icon": "ic_com_lib_room_default_nor_m",
+      "isNotDisturb": false,
+      "resultId": "4"
+    },
+    {
+      "roomId": 570030,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomName": "餐厅",
+      "sort": 6,
+      "roomType": "NORMAL",
+      "icon": "ic_com_lib_room_default_nor_m",
+      "isNotDisturb": false,
+      "resultId": "6"
+    },
+    {
+      "roomId": 570033,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomName": "儿童房",
+      "sort": 5,
+      "roomType": "CHILD",
+      "icon": "ic_com_lib_room_default_nor_m",
+      "isNotDisturb": false,
+      "resultId": "9"
+    },
+    {
+      "roomId": 570027,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomName": "多功能区",
+      "sort": 4,
+      "roomType": "NORMAL",
+      "icon": "ic_com_lib_room_default_nor_m",
+      "isNotDisturb": false,
+      "resultId": "3"
+    },
+    {
+      "roomId": 570026,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomName": "厨房",
+      "sort": 3,
+      "roomType": "NORMAL",
+      "icon": "ic_com_lib_room_default_nor_m",
+      "isNotDisturb": false,
+      "resultId": "2"
+    },
+    {
+      "roomId": 570034,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomName": "客厅",
+      "sort": 2,
+      "roomType": "NORMAL",
+      "icon": "ic_com_lib_room_default_nor_m",
+      "isNotDisturb": false,
+      "resultId": "10"
+    },
+    {
+      "roomId": 570025,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomName": "玄关",
+      "sort": 1,
+      "roomType": "NORMAL",
+      "icon": "ic_com_lib_room_default_nor_m",
+      "isNotDisturb": false,
+      "resultId": "1"
+    }
+  ]
+}

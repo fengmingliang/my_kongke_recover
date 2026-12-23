@@ -1,0 +1,2430 @@
+{
+  "homeId": 104133,
+  "devices": [
+    {
+      "userDeviceId": 5473622,
+      "deviceName": "室内摄像头",
+      "cateType": "Webcam",
+      "typeName": "室内摄像头",
+      "roomId": 639246,
+      "roomName": "门口",
+      "areaName": "默认",
+      "nodeId": null,
+      "UDID": "L06076022",
+      "parentUserDeviceId": null,
+      "gwId": null,
+      "actions": [],
+      "state": {}
+    },
+    {
+      "userDeviceId": 4001624,
+      "deviceName": "灯带",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": 570025,
+      "roomName": "玄关",
+      "areaName": "默认",
+      "nodeId": "3",
+      "UDID": "0000000000000087$3",
+      "parentUserDeviceId": 4001621,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797934271964,
+          "nodeId": "3",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797934271964,
+          "isOnline": 1754471965321,
+          "epType": 1797934271964
+        },
+        "nodeId": "3"
+      }
+    },
+    {
+      "userDeviceId": 4001623,
+      "deviceName": "主灯",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": 570030,
+      "roomName": "餐厅",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "0000000000000088$2",
+      "parentUserDeviceId": 4001621,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": true,
+        "current": {
+          "turnOnOff": true,
+          "updateTime": 1798015194905,
+          "nodeId": "2",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1798015194905,
+          "isOnline": 1754471965322,
+          "epType": 1798015194905
+        },
+        "nodeId": "2"
+      }
+    },
+    {
+      "userDeviceId": 4001622,
+      "deviceName": "筒灯",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": 570025,
+      "roomName": "玄关",
+      "areaName": "默认",
+      "nodeId": "1",
+      "UDID": "0000000000000089$1",
+      "parentUserDeviceId": 4001621,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1798013813926,
+          "nodeId": "1",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1798013813926,
+          "isOnline": 1754471965323,
+          "epType": 1798013813926
+        },
+        "nodeId": "1"
+      }
+    },
+    {
+      "userDeviceId": 4001621,
+      "deviceName": "三路灯控",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "000000000000008A",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1754471965326
+        },
+        "current": {
+          "productId": 3024,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "updateTime": 1754471965211,
+          "mac": "02:00:00:00:00:01:F5:E3"
+        },
+        "productId": 3024,
+        "hardwareV": "0.4.0",
+        "hardwareVersion": "0.1.8",
+        "mac": "02:00:00:00:00:01:F5:E3"
+      }
+    },
+    {
+      "userDeviceId": 4001620,
+      "deviceName": "新风",
+      "cateType": "AirFresher",
+      "typeName": "新风（老多合一使用）",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": "3",
+      "UDID": "000000000000008B$3",
+      "parentUserDeviceId": 4001617,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff",
+        "SetWindSpeed",
+        "SetLock",
+        "SetStrainerState",
+        "SetMode",
+        "QueryChildLockState",
+        "SetScreensaver",
+        "AdjustDownWindSpeed",
+        "AdjustUpWindSpeed"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "currentTemperature": 33.0,
+        "current": {
+          "turnOnOff": false,
+          "currentTemperature": 33,
+          "workMode": 0,
+          "timingOffTime": "00:00",
+          "updateTime": 1798000323420,
+          "windSpeed": 2,
+          "nodeId": "3",
+          "strainerWorkTime": 0,
+          "epType": "KONKE_ZIGBEE_HAYDN_FreshAir",
+          "strainerAlarmTime": 3000
+        },
+        "times": {
+          "turnOnOff": 1798000323420,
+          "timingOffTime": 1798000323420,
+          "isOnline": 1732060201549,
+          "windSpeed": 1798000323420,
+          "strainerWorkTime": 1798000323420,
+          "epType": 1798000323420,
+          "strainerAlarmTime": 1798000323420
+        },
+        "setFunctionTime": 1782619205085,
+        "workMode": 0,
+        "timingOffTime": "00:00",
+        "windSpeed": 2,
+        "nodeId": "3",
+        "strainerWorkTime": 0.0,
+        "strainerAlarmTime": 3000.0
+      }
+    },
+    {
+      "userDeviceId": 4001619,
+      "deviceName": "地暖",
+      "cateType": "FloorHeating",
+      "typeName": "地暖（老多合一使用）",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "000000000000008C$2",
+      "parentUserDeviceId": 4001617,
+      "gwId": 4001568,
+      "actions": [
+        "SetTemperature",
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff",
+        "AdjustUpTemperature",
+        "AdjustDownTemperature",
+        "SetLock",
+        "SetMode",
+        "SetFunction",
+        "QueryChildLockState",
+        "SetScreensaver"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "currentTemperature": 33.0,
+        "current": {
+          "turnOnOff": false,
+          "currentTemperature": 33,
+          "workMode": 1,
+          "temperature": 25,
+          "timingOffTime": "00:00",
+          "updateTime": 1798000355155,
+          "nodeId": "2",
+          "epType": "KONKE_ZIGBEE_HAYDN_FloorHeating"
+        },
+        "times": {
+          "turnOnOff": 1798000355155,
+          "timingOffTime": 1798000355155,
+          "isOnline": 1732060201549,
+          "epType": 1798000355155
+        },
+        "workMode": 1,
+        "temperature": 25.0,
+        "timingOffTime": "00:00",
+        "nodeId": "2"
+      }
+    },
+    {
+      "userDeviceId": 4001618,
+      "deviceName": "空调",
+      "cateType": "AirCondition",
+      "typeName": "空调（老多合一使用）",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": "1",
+      "UDID": "000000000000008D$1",
+      "parentUserDeviceId": 4001617,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "SetTemperature",
+        "SetWindSpeed",
+        "SetMode",
+        "SetLock",
+        "SetSwing",
+        "QueryChildLockState",
+        "TurnOnOff",
+        "SetStrainerState",
+        "SetScreensaver",
+        "AdjustUpTemperature",
+        "AdjustDownTemperature",
+        "AdjustUpWindSpeed",
+        "AdjustDownWindSpeed"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "currentTemperature": "28.0",
+          "workMode": 1,
+          "temperature": "27.0",
+          "timingOffTime": "00:00",
+          "updateTime": 1797350596253,
+          "windSpeed": 4,
+          "nodeId": "1",
+          "epType": "KONKE_ZIGBEE_HAYDN_WireController",
+          "timingOffEnable": 0
+        },
+        "times": {
+          "turnOnOff": 1797350596253,
+          "timingOffTime": 1797350596253,
+          "isOnline": 1732060201550,
+          "windSpeed": 1797350596253,
+          "epType": 1797350596253,
+          "timingOffEnable": 1797350596253
+        },
+        "currentTemperature": "28.0",
+        "workMode": 1,
+        "temperature": "27.0",
+        "timingOffTime": "00:00",
+        "windSpeed": 4,
+        "nodeId": "1",
+        "timingOffEnable": 0
+      }
+    },
+    {
+      "userDeviceId": 4001617,
+      "deviceName": "地暖多合一",
+      "cateType": "MultiInOnePanel",
+      "typeName": "地暖多合一",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "000000000000008E",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "SetTemperature",
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff",
+        "AdjustUpTemperature",
+        "AdjustDownTemperature",
+        "SetLock",
+        "SetMode",
+        "QueryChildLockState",
+        "QueryScreensaver",
+        "SetScreensaver"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1732060201550
+        },
+        "current": {
+          "productId": 3097,
+          "hardwareV": "0.1.0",
+          "hardwareVersion": "0.2.6",
+          "updateTime": 1732060201509,
+          "mac": "02:00:00:00:00:04:BE:30"
+        },
+        "productId": 3097,
+        "hardwareV": "0.1.0",
+        "hardwareVersion": "0.2.6",
+        "mac": "02:00:00:00:00:04:BE:30"
+      }
+    },
+    {
+      "userDeviceId": 4001616,
+      "deviceName": "四路情景面板",
+      "cateType": "SceneTrigger",
+      "typeName": "情景面板",
+      "roomId": 570025,
+      "roomName": "玄关",
+      "areaName": "默认",
+      "nodeId": null,
+      "UDID": "000000000000008F",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [],
+      "state": {
+        "current": {
+          "BindAction": true,
+          "buttonId": "2",
+          "updateTime": 1797980912600,
+          "nodeId": "1"
+        },
+        "times": {
+          "BindAction": 1797980912600,
+          "buttonId": 1797980912600,
+          "isOnline": 1727621193915
+        },
+        "productId": 3025,
+        "BindAction": true,
+        "buttonId": "2",
+        "isOnline": true,
+        "hardwareVersion": "0.3.5",
+        "hardwareV": "0.2.0",
+        "nodeId": "1",
+        "mac": "02:00:00:00:00:05:16:2D"
+      }
+    },
+    {
+      "userDeviceId": 4001615,
+      "deviceName": "灯带",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": 570031,
+      "roomName": "主卧",
+      "areaName": "默认",
+      "nodeId": "3",
+      "UDID": "0000000000000090$3",
+      "parentUserDeviceId": 4001612,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797980655024,
+          "nodeId": "3",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797980655024,
+          "isOnline": 1787181877525,
+          "epType": 1797980655024
+        },
+        "nodeId": "3"
+      }
+    },
+    {
+      "userDeviceId": 4001614,
+      "deviceName": "筒灯",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": 570031,
+      "roomName": "主卧",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "0000000000000091$2",
+      "parentUserDeviceId": 4001612,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797894320450,
+          "nodeId": "2",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797894320450,
+          "isOnline": 1787181877525,
+          "epType": 1797894320450
+        },
+        "nodeId": "2"
+      }
+    },
+    {
+      "userDeviceId": 4001613,
+      "deviceName": "主灯",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": 570031,
+      "roomName": "主卧",
+      "areaName": "默认",
+      "nodeId": "1",
+      "UDID": "0000000000000092$1",
+      "parentUserDeviceId": 4001612,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797693548367,
+          "nodeId": "1",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797693548367,
+          "isOnline": 1787181877526,
+          "epType": 1797693548367
+        },
+        "nodeId": "1"
+      }
+    },
+    {
+      "userDeviceId": 4001612,
+      "deviceName": "三路灯控",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "0000000000000093",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1787181877526
+        },
+        "current": {
+          "productId": 3024,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "updateTime": 1787181877534,
+          "mac": "02:00:00:00:00:01:F4:71"
+        },
+        "productId": 3024,
+        "hardwareV": "0.4.0",
+        "hardwareVersion": "0.1.8",
+        "mac": "02:00:00:00:00:01:F4:71"
+      }
+    },
+    {
+      "userDeviceId": 4001611,
+      "deviceName": "纱帘",
+      "cateType": "CurtainsMotor",
+      "typeName": "威刚电动窗帘",
+      "roomId": 570031,
+      "roomName": "主卧",
+      "areaName": "默认",
+      "nodeId": null,
+      "UDID": "0000000000000094",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "Pause",
+        "SetPosition",
+        "TurnOnOff",
+        "SetLimitedPoint",
+        "SetReverse",
+        "SetFunction"
+      ],
+      "state": {
+        "operationMode": 2,
+        "current": {
+          "operationMode": 2,
+          "updateTime": 1797980462075
+        },
+        "times": {
+          "operationMode": 1797980462075,
+          "isOnline": 1777983176955,
+          "epType": 1797980455159
+        },
+        "workMode": 0,
+        "productId": 3068,
+        "routeState": 1,
+        "isOnline": true,
+        "hardwareVersion": "0.0.2",
+        "hardwareV": "0.0.1",
+        "position": 99,
+        "mac": "02:00:00:00:00:06:22:C4"
+      }
+    },
+    {
+      "userDeviceId": 4001610,
+      "deviceName": "新风1",
+      "cateType": "AirFresher",
+      "typeName": "新风3187",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "0000000000000095$2",
+      "parentUserDeviceId": 4001609,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "SetWindSpeed",
+        "SetMode",
+        "AdjustDownWindSpeed",
+        "AdjustUpWindSpeed"
+      ],
+      "state": {
+        "filterAlarmTime": 255,
+        "address": 1,
+        "PowerSwitch": 0,
+        "co2": 65535,
+        "filterStatus": 0,
+        "WindSpeed": 255,
+        "isOnline": true,
+        "times": {
+          "isOnline": 1782650942095
+        },
+        "pm25": 65535,
+        "temperature": 27.0,
+        "nodeId": 2,
+        "WorkMode": 3,
+        "onlineState": "ONLINE"
+      }
+    },
+    {
+      "userDeviceId": 4001609,
+      "deviceName": "新风控制器",
+      "cateType": "AirFresherManager",
+      "typeName": "新风控制器",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": null,
+      "UDID": "0000000000000096",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "SetWindSpeed",
+        "SetMode"
+      ],
+      "state": {
+        "current": {
+          "updateTime": 1798005250607,
+          "nodeList": [
+            {
+              "filterAlarmTime": 255,
+              "address": 1,
+              "PowerSwitch": 0,
+              "co2": 65535,
+              "filterStatus": 0,
+              "WindSpeed": 255,
+              "isOnline": true,
+              "pm25": 65535,
+              "temperature": 27,
+              "nodeId": 2,
+              "WorkMode": 3,
+              "onlineState": "ONLINE"
+            }
+          ],
+          "epType": "KONKE_ZIGBEE_GEFUSEN_FreshAir_DEV"
+        },
+        "times": {
+          "isOnline": 1782650943610,
+          "epType": 1798005250607
+        },
+        "productId": 3187,
+        "hardwareV": "0.0.0",
+        "hardwareVersion": "0.0.3",
+        "nodeList": [
+          {
+            "filterAlarmTime": 255,
+            "address": 1,
+            "PowerSwitch": 0,
+            "co2": 65535,
+            "filterStatus": 0,
+            "WindSpeed": 255,
+            "isOnline": true,
+            "pm25": 65535,
+            "temperature": 27.0,
+            "nodeId": 2,
+            "WorkMode": 3,
+            "onlineState": "ONLINE"
+          }
+        ],
+        "mac": "02:00:00:00:00:07:B9:DB"
+      }
+    },
+    {
+      "userDeviceId": 4001608,
+      "deviceName": "主灯双控",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": 570031,
+      "roomName": "主卧",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "0000000000000097$2",
+      "parentUserDeviceId": 4001606,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797693548491,
+          "nodeId": "2",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797693548491,
+          "isOnline": 1787439328347,
+          "epType": 1797693548491
+        },
+        "nodeId": "2"
+      }
+    },
+    {
+      "userDeviceId": 4001607,
+      "deviceName": "灯带双控",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": 570031,
+      "roomName": "主卧",
+      "areaName": "默认",
+      "nodeId": "1",
+      "UDID": "0000000000000098$1",
+      "parentUserDeviceId": 4001606,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797980655331,
+          "nodeId": "1",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797980655331,
+          "isOnline": 1787439328347,
+          "epType": 1797980655331
+        },
+        "nodeId": "1"
+      }
+    },
+    {
+      "userDeviceId": 4001606,
+      "deviceName": "双路灯控",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "0000000000000099",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1787439328348
+        },
+        "current": {
+          "productId": 3023,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "updateTime": 1787439328308,
+          "mac": "02:00:00:00:00:01:A4:80"
+        },
+        "productId": 3023,
+        "hardwareV": "0.4.0",
+        "hardwareVersion": "0.1.8",
+        "mac": "02:00:00:00:00:01:A4:80"
+      }
+    },
+    {
+      "userDeviceId": 4001605,
+      "deviceName": "水池灯带",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": 570029,
+      "roomName": "次卫",
+      "areaName": "默认",
+      "nodeId": "3",
+      "UDID": "000000000000009A$3",
+      "parentUserDeviceId": 4001602,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797980916475,
+          "nodeId": "3",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797980916475,
+          "isOnline": 1739636448162,
+          "epType": 1797980916475
+        },
+        "nodeId": "3"
+      }
+    },
+    {
+      "userDeviceId": 4001604,
+      "deviceName": "水池镜前灯",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": 570029,
+      "roomName": "次卫",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "000000000000009B$2",
+      "parentUserDeviceId": 4001602,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797984298219,
+          "nodeId": "2",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797984298219,
+          "isOnline": 1739636448165,
+          "epType": 1797984298219
+        },
+        "nodeId": "2"
+      }
+    },
+    {
+      "userDeviceId": 4001603,
+      "deviceName": "卫生间灯带",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": 570029,
+      "roomName": "次卫",
+      "areaName": "默认",
+      "nodeId": "1",
+      "UDID": "000000000000009C$1",
+      "parentUserDeviceId": 4001602,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797955413393,
+          "nodeId": "1",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797955413393,
+          "isOnline": 1739636448166,
+          "epType": 1797955413393
+        },
+        "nodeId": "1"
+      }
+    },
+    {
+      "userDeviceId": 4001602,
+      "deviceName": "三路灯控",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "000000000000009D",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1739636448166
+        },
+        "current": {
+          "productId": 3024,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "updateTime": 1739636447983,
+          "mac": "02:00:00:00:00:01:F4:40"
+        },
+        "productId": 3024,
+        "hardwareV": "0.4.0",
+        "hardwareVersion": "0.1.8",
+        "mac": "02:00:00:00:00:01:F4:40"
+      }
+    },
+    {
+      "userDeviceId": 4001601,
+      "deviceName": "布帘",
+      "cateType": "CurtainsMotor",
+      "typeName": "威刚电动窗帘",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": null,
+      "UDID": "000000000000009E",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "Pause",
+        "SetPosition",
+        "TurnOnOff",
+        "SetLimitedPoint",
+        "SetReverse",
+        "SetFunction"
+      ],
+      "state": {
+        "operationMode": 1,
+        "current": {
+          "operationMode": 2,
+          "updateTime": 1797931232349
+        },
+        "times": {
+          "operationMode": 1797931232349,
+          "isOnline": 1777983167446,
+          "epType": 1797761510087
+        },
+        "workMode": 0,
+        "productId": 3068,
+        "routeState": 1,
+        "isOnline": true,
+        "hardwareVersion": "0.0.2",
+        "hardwareV": "0.0.1",
+        "position": 100,
+        "mac": "02:00:00:00:00:04:4F:16"
+      }
+    },
+    {
+      "userDeviceId": 4001600,
+      "deviceName": "主灯",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": 570033,
+      "roomName": "儿童房",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "000000000000009F$2",
+      "parentUserDeviceId": 4001598,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797980827266,
+          "nodeId": "2",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797980827266,
+          "isOnline": 1755439167791,
+          "epType": 1797980827266
+        },
+        "nodeId": "2"
+      }
+    },
+    {
+      "userDeviceId": 4001599,
+      "deviceName": "筒灯",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": 570033,
+      "roomName": "儿童房",
+      "areaName": "默认",
+      "nodeId": "1",
+      "UDID": "00000000000000A0$1",
+      "parentUserDeviceId": 4001598,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797770396971,
+          "nodeId": "1",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797770396971,
+          "isOnline": 1755439167791,
+          "epType": 1797770396971
+        },
+        "nodeId": "1"
+      }
+    },
+    {
+      "userDeviceId": 4001598,
+      "deviceName": "双路灯控",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "00000000000000A1",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1755439167792
+        },
+        "current": {
+          "productId": 3023,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "updateTime": 1755439167782,
+          "mac": "02:00:00:00:00:01:9D:D0"
+        },
+        "productId": 3023,
+        "hardwareV": "0.4.0",
+        "hardwareVersion": "0.1.8",
+        "mac": "02:00:00:00:00:01:9D:D0"
+      }
+    },
+    {
+      "userDeviceId": 4001597,
+      "deviceName": "灯带",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": "3",
+      "UDID": "00000000000000A2$3",
+      "parentUserDeviceId": 4001594,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797931140601,
+          "nodeId": "3",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797931140601,
+          "isOnline": 1731771894662,
+          "epType": 1797931140601
+        },
+        "nodeId": "3"
+      }
+    },
+    {
+      "userDeviceId": 4001596,
+      "deviceName": "筒灯",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "00000000000000A3$2",
+      "parentUserDeviceId": 4001594,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797931141079,
+          "nodeId": "2",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797931141079,
+          "isOnline": 1731771894662,
+          "epType": 1797931141079
+        },
+        "nodeId": "2"
+      }
+    },
+    {
+      "userDeviceId": 4001595,
+      "deviceName": "主灯",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": "1",
+      "UDID": "00000000000000A4$1",
+      "parentUserDeviceId": 4001594,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797948000342,
+          "nodeId": "1",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797948000342,
+          "isOnline": 1731771894663,
+          "epType": 1797948000342
+        },
+        "nodeId": "1"
+      }
+    },
+    {
+      "userDeviceId": 4001594,
+      "deviceName": "三路灯控",
+      "cateType": "Light",
+      "typeName": "三路灯控",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "00000000000000A5",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1731771894663
+        },
+        "current": {
+          "productId": 3024,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "updateTime": 1731771894670,
+          "mac": "02:00:00:00:00:01:AF:4C"
+        },
+        "productId": 3024,
+        "hardwareV": "0.4.0",
+        "hardwareVersion": "0.1.8",
+        "mac": "02:00:00:00:00:01:AF:4C"
+      }
+    },
+    {
+      "userDeviceId": 4001593,
+      "deviceName": "纱帘",
+      "cateType": "Curtains",
+      "typeName": "窗帘面板",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "00000000000000A6$2",
+      "parentUserDeviceId": 4001591,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "Pause",
+        "TurnOnOff"
+      ],
+      "state": {
+        "operationMode": 2,
+        "current": {
+          "operationMode": 2,
+          "updateTime": 1797931232181,
+          "nodeId": "2",
+          "epType": "KONKE_ZIGBEE_CHOPIN_CURTAIN_CUSTOM"
+        },
+        "times": {
+          "operationMode": 1797931232181,
+          "isOnline": 1727621646094,
+          "epType": 1797931232181
+        },
+        "nodeId": "2"
+      }
+    },
+    {
+      "userDeviceId": 4001592,
+      "deviceName": "布帘",
+      "cateType": "Curtains",
+      "typeName": "窗帘面板",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": "1",
+      "UDID": "00000000000000A7$1",
+      "parentUserDeviceId": 4001591,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "Pause",
+        "TurnOnOff"
+      ],
+      "state": {
+        "operationMode": 2,
+        "current": {
+          "operationMode": 2,
+          "updateTime": 1797931231592,
+          "nodeId": "1",
+          "epType": "KONKE_ZIGBEE_CHOPIN_CURTAIN_CUSTOM"
+        },
+        "times": {
+          "operationMode": 1797931231592,
+          "isOnline": 1727621646095,
+          "epType": 1797931231592
+        },
+        "nodeId": "1"
+      }
+    },
+    {
+      "userDeviceId": 4001591,
+      "deviceName": "双路窗帘面板",
+      "cateType": "Curtains",
+      "typeName": "窗帘面板",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "00000000000000A8",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "Pause",
+        "TurnOnOff"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1727621646095
+        },
+        "current": {
+          "productId": 3027,
+          "hardwareV": "0.2.0",
+          "hardwareVersion": "0.3.1",
+          "updateTime": 1727621646103,
+          "mac": "02:00:00:00:00:08:E5:A9"
+        },
+        "productId": 3027,
+        "hardwareV": "0.2.0",
+        "hardwareVersion": "0.3.1",
+        "mac": "02:00:00:00:00:08:E5:A9"
+      }
+    },
+    {
+      "userDeviceId": 4001590,
+      "deviceName": "灯带",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": 570032,
+      "roomName": "主卫",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "00000000000000A9$2",
+      "parentUserDeviceId": 4001588,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797808041938,
+          "nodeId": "2",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797808041938,
+          "isOnline": 1786010943368,
+          "epType": 1797808041938
+        },
+        "nodeId": "2"
+      }
+    },
+    {
+      "userDeviceId": 4001589,
+      "deviceName": "筒灯",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": 570032,
+      "roomName": "主卫",
+      "areaName": "默认",
+      "nodeId": "1",
+      "UDID": "00000000000000AA$1",
+      "parentUserDeviceId": 4001588,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797980839626,
+          "nodeId": "1",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797980839626,
+          "isOnline": 1786010943369,
+          "epType": 1797980839626
+        },
+        "nodeId": "1"
+      }
+    },
+    {
+      "userDeviceId": 4001588,
+      "deviceName": "双路灯控",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "00000000000000AB",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1786010943369
+        },
+        "current": {
+          "productId": 3023,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "updateTime": 1786010943360,
+          "mac": "02:00:00:00:00:01:C9:C7"
+        },
+        "productId": 3023,
+        "hardwareV": "0.4.0",
+        "hardwareVersion": "0.1.8",
+        "mac": "02:00:00:00:00:01:C9:C7"
+      }
+    },
+    {
+      "userDeviceId": 4001587,
+      "deviceName": "客厅空调",
+      "cateType": "AirCondition",
+      "typeName": "空调",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": "5",
+      "UDID": "00000000000000AC$5",
+      "parentUserDeviceId": 4001582,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "SetFunction",
+        "SetTemperature",
+        "SetWindSpeed",
+        "SetMode",
+        "SetLock",
+        "SetSwing",
+        "QueryChildLockState",
+        "TurnOnOff",
+        "SetStrainerState",
+        "AdjustUpTemperature",
+        "AdjustDownTemperature",
+        "AdjustUpWindSpeed",
+        "AdjustDownWindSpeed"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "currentTemperature": "32",
+        "times": {
+          "isOnline": 1798015151083
+        },
+        "parentProductId": "3061",
+        "workMode": 1,
+        "temperature": "27",
+        "isOnline": true,
+        "windSpeed": 0,
+        "nodeId": 5
+      }
+    },
+    {
+      "userDeviceId": 4001586,
+      "deviceName": "儿童房空调",
+      "cateType": "AirCondition",
+      "typeName": "空调",
+      "roomId": 570033,
+      "roomName": "儿童房",
+      "areaName": "默认",
+      "nodeId": "4",
+      "UDID": "00000000000000AD$4",
+      "parentUserDeviceId": 4001582,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "SetFunction",
+        "SetTemperature",
+        "SetWindSpeed",
+        "SetMode",
+        "SetLock",
+        "SetSwing",
+        "QueryChildLockState",
+        "TurnOnOff",
+        "SetStrainerState",
+        "AdjustUpTemperature",
+        "AdjustDownTemperature",
+        "AdjustUpWindSpeed",
+        "AdjustDownWindSpeed"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "currentTemperature": "31",
+        "times": {
+          "isOnline": 1798014920337
+        },
+        "parentProductId": "3061",
+        "workMode": 1,
+        "temperature": "27",
+        "isOnline": true,
+        "windSpeed": 0,
+        "nodeId": 4
+      }
+    },
+    {
+      "userDeviceId": 4001585,
+      "deviceName": "主卧空调",
+      "cateType": "AirCondition",
+      "typeName": "空调",
+      "roomId": 570031,
+      "roomName": "主卧",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "00000000000000AE$2",
+      "parentUserDeviceId": 4001582,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "SetFunction",
+        "SetTemperature",
+        "SetWindSpeed",
+        "SetMode",
+        "SetLock",
+        "SetSwing",
+        "QueryChildLockState",
+        "TurnOnOff",
+        "SetStrainerState",
+        "AdjustUpTemperature",
+        "AdjustDownTemperature",
+        "AdjustUpWindSpeed",
+        "AdjustDownWindSpeed"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "currentTemperature": "33",
+        "times": {
+          "isOnline": 1798015147847
+        },
+        "parentProductId": "3061",
+        "workMode": 1,
+        "temperature": "27",
+        "isOnline": true,
+        "windSpeed": 2,
+        "nodeId": 2
+      }
+    },
+    {
+      "userDeviceId": 4001584,
+      "deviceName": "次卧空调",
+      "cateType": "AirCondition",
+      "typeName": "空调",
+      "roomId": 570028,
+      "roomName": "次卧",
+      "areaName": "默认",
+      "nodeId": "6",
+      "UDID": "00000000000000AF$6",
+      "parentUserDeviceId": 4001582,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "SetFunction",
+        "SetTemperature",
+        "SetWindSpeed",
+        "SetMode",
+        "SetLock",
+        "SetSwing",
+        "QueryChildLockState",
+        "TurnOnOff",
+        "SetStrainerState",
+        "AdjustUpTemperature",
+        "AdjustDownTemperature",
+        "AdjustUpWindSpeed",
+        "AdjustDownWindSpeed"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "currentTemperature": "30",
+        "times": {
+          "isOnline": 1798015148836
+        },
+        "parentProductId": "3061",
+        "workMode": 1,
+        "temperature": "27",
+        "isOnline": true,
+        "windSpeed": 0,
+        "nodeId": 6
+      }
+    },
+    {
+      "userDeviceId": 4001583,
+      "deviceName": "功能间空调",
+      "cateType": "AirCondition",
+      "typeName": "空调",
+      "roomId": 570027,
+      "roomName": "多功能区",
+      "areaName": "默认",
+      "nodeId": "3",
+      "UDID": "00000000000000B0$3",
+      "parentUserDeviceId": 4001582,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "SetFunction",
+        "SetTemperature",
+        "SetWindSpeed",
+        "SetMode",
+        "SetLock",
+        "SetSwing",
+        "QueryChildLockState",
+        "TurnOnOff",
+        "SetStrainerState",
+        "AdjustUpTemperature",
+        "AdjustDownTemperature",
+        "AdjustUpWindSpeed",
+        "AdjustDownWindSpeed"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "currentTemperature": "28",
+        "times": {
+          "isOnline": 1798015150679
+        },
+        "parentProductId": "3061",
+        "workMode": 0,
+        "temperature": "26",
+        "isOnline": true,
+        "windSpeed": 4,
+        "nodeId": 3
+      }
+    },
+    {
+      "userDeviceId": 4001582,
+      "deviceName": "空调网关",
+      "cateType": "AirConditionManager",
+      "typeName": "空调网关",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": null,
+      "UDID": "00000000000000B1",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "SetTemperature",
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff",
+        "SetWindSpeed",
+        "AdjustUpTemperature",
+        "AdjustDownTemperature",
+        "SetSwing",
+        "SetLock",
+        "SetStrainerState",
+        "SetWindMode",
+        "SetMode",
+        "SetFunction",
+        "Testing"
+      ],
+      "state": {
+        "productId": 3061,
+        "onlineStatus": 1,
+        "isOnline": true,
+        "hardwareV": "0.0.0",
+        "nodeList": [
+          {
+            "nodeId": 5,
+            "turnOnOff": false,
+            "workMode": 1,
+            "windSpeed": 0,
+            "temperature": "27",
+            "currentTemperature": "32",
+            "isOnline": true,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 4,
+            "turnOnOff": false,
+            "workMode": 1,
+            "windSpeed": 0,
+            "temperature": "27",
+            "currentTemperature": "31",
+            "isOnline": true,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 2,
+            "turnOnOff": false,
+            "workMode": 1,
+            "windSpeed": 2,
+            "temperature": "27",
+            "currentTemperature": "33",
+            "isOnline": true,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 6,
+            "turnOnOff": false,
+            "workMode": 1,
+            "windSpeed": 0,
+            "temperature": "27",
+            "currentTemperature": "30",
+            "isOnline": true,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 3,
+            "turnOnOff": false,
+            "workMode": 0,
+            "windSpeed": 4,
+            "temperature": "26",
+            "currentTemperature": "28",
+            "isOnline": true,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 48,
+            "turnOnOff": false,
+            "workMode": 5,
+            "windSpeed": 6,
+            "temperature": "0.0",
+            "currentTemperature": "0.0",
+            "isOnline": false,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 49,
+            "turnOnOff": false,
+            "workMode": 5,
+            "windSpeed": 6,
+            "temperature": "0.0",
+            "currentTemperature": "0.0",
+            "isOnline": false,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 46,
+            "turnOnOff": false,
+            "workMode": 3,
+            "windSpeed": 2,
+            "temperature": "25.7",
+            "currentTemperature": "691.2",
+            "isOnline": false,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 27,
+            "turnOnOff": false,
+            "workMode": 5,
+            "windSpeed": 6,
+            "temperature": "0.0",
+            "currentTemperature": "0.0",
+            "isOnline": false,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 37,
+            "turnOnOff": false,
+            "workMode": 5,
+            "windSpeed": 6,
+            "temperature": "0.0",
+            "currentTemperature": "0.0",
+            "isOnline": false,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 47,
+            "turnOnOff": false,
+            "workMode": 3,
+            "windSpeed": 2,
+            "temperature": "25.7",
+            "currentTemperature": "716.8",
+            "isOnline": false,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 28,
+            "turnOnOff": false,
+            "workMode": 5,
+            "windSpeed": 6,
+            "temperature": "0.0",
+            "currentTemperature": "0.0",
+            "isOnline": false,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 31,
+            "turnOnOff": false,
+            "workMode": 5,
+            "windSpeed": 6,
+            "temperature": "0.0",
+            "currentTemperature": "0.0",
+            "isOnline": false,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 32,
+            "turnOnOff": false,
+            "workMode": 5,
+            "windSpeed": 6,
+            "temperature": "0.0",
+            "currentTemperature": "0.0",
+            "isOnline": false,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 33,
+            "turnOnOff": false,
+            "workMode": 5,
+            "windSpeed": 6,
+            "temperature": "0.0",
+            "currentTemperature": "0.0",
+            "isOnline": false,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 18,
+            "turnOnOff": false,
+            "workMode": 5,
+            "windSpeed": 6,
+            "temperature": "0.0",
+            "currentTemperature": "0.0",
+            "isOnline": false,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 30,
+            "turnOnOff": false,
+            "workMode": 5,
+            "windSpeed": 6,
+            "temperature": "0.0",
+            "currentTemperature": "0.0",
+            "isOnline": false,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 29,
+            "turnOnOff": false,
+            "workMode": 5,
+            "windSpeed": 6,
+            "temperature": "0.0",
+            "currentTemperature": "0.0",
+            "isOnline": false,
+            "parentProductId": "3061"
+          },
+          {
+            "nodeId": 44,
+            "turnOnOff": false,
+            "workMode": 5,
+            "windSpeed": 6,
+            "temperature": "0.0",
+            "currentTemperature": "0.0",
+            "isOnline": false,
+            "parentProductId": "3061"
+          }
+        ],
+        "version": "3.0.2",
+        "mac": "02:00:00:00:00:09:9A:B6",
+        "CombineDeviceFlag": 1,
+        "current": {
+          "updateTime": 1798015162447,
+          "nodeList": [
+            {
+              "nodeId": 6,
+              "turnOnOff": false,
+              "workMode": 1,
+              "windSpeed": 0,
+              "temperature": "27",
+              "currentTemperature": "30",
+              "parentProductId": "3061"
+            }
+          ],
+          "epType": "KONKE_NET_CENTRAL_AC_IndoorUnit"
+        },
+        "times": {
+          "isOnline": 1798015159218,
+          "epType": 1798015162447
+        },
+        "EpTotal": 20,
+        "hardwareVersion": "3.0.2",
+        "status": 1
+      }
+    },
+    {
+      "userDeviceId": 4001581,
+      "deviceName": "筒灯",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": 570028,
+      "roomName": "次卧",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "00000000000000B2$2",
+      "parentUserDeviceId": 4001579,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797949425613,
+          "nodeId": "2",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797949425613,
+          "isOnline": 1787440041384,
+          "epType": 1797949425613
+        },
+        "nodeId": "2"
+      }
+    },
+    {
+      "userDeviceId": 4001580,
+      "deviceName": "主灯",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": 570028,
+      "roomName": "次卧",
+      "areaName": "默认",
+      "nodeId": "1",
+      "UDID": "00000000000000B3$1",
+      "parentUserDeviceId": 4001579,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797980914424,
+          "nodeId": "1",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797980914424,
+          "isOnline": 1787440041385,
+          "epType": 1797980914424
+        },
+        "nodeId": "1"
+      }
+    },
+    {
+      "userDeviceId": 4001579,
+      "deviceName": "双路灯控",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "00000000000000B4",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1787440041386
+        },
+        "current": {
+          "productId": 3023,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "updateTime": 1787440041407,
+          "mac": "02:00:00:00:00:01:9D:5E"
+        },
+        "productId": 3023,
+        "hardwareV": "0.4.0",
+        "hardwareVersion": "0.1.8",
+        "mac": "02:00:00:00:00:01:9D:5E"
+      }
+    },
+    {
+      "userDeviceId": 4001578,
+      "deviceName": "筒灯",
+      "cateType": "Light",
+      "typeName": "肖邦系列",
+      "roomId": 570026,
+      "roomName": "厨房",
+      "areaName": "默认",
+      "nodeId": null,
+      "UDID": "00000000000000B5",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797980380220,
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797980380220,
+          "isOnline": 1745411347960,
+          "epType": 1797980380220
+        },
+        "productId": 3022,
+        "isOnline": true,
+        "hardwareVersion": "0.1.8",
+        "hardwareV": "0.4.0",
+        "mac": "02:00:00:00:00:0A:05:8D"
+      }
+    },
+    {
+      "userDeviceId": 4001577,
+      "deviceName": "布帘",
+      "cateType": "CurtainsMotor",
+      "typeName": "威刚电动窗帘",
+      "roomId": 570031,
+      "roomName": "主卧",
+      "areaName": "默认",
+      "nodeId": null,
+      "UDID": "00000000000000B6",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "Pause",
+        "SetPosition",
+        "TurnOnOff",
+        "SetLimitedPoint",
+        "SetReverse",
+        "SetFunction"
+      ],
+      "state": {
+        "operationMode": 0,
+        "current": {
+          "operationMode": 0,
+          "updateTime": 1791384451188
+        },
+        "times": {
+          "operationMode": 1791384451188,
+          "isOnline": 1777983188988,
+          "epType": 1788456869798
+        },
+        "workMode": 0,
+        "productId": 3068,
+        "routeState": 1,
+        "isOnline": true,
+        "hardwareVersion": "0.0.2",
+        "hardwareV": "0.0.1",
+        "position": 0,
+        "mac": "02:00:00:00:00:06:1C:4A"
+      }
+    },
+    {
+      "userDeviceId": 4001576,
+      "deviceName": "环境检测面板",
+      "cateType": "Sensor",
+      "typeName": "环境检测面板",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": null,
+      "UDID": "00000000000000B7",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "Testing"
+      ],
+      "state": {
+        "current": {
+          "illuminance": 69,
+          "updateTime": 1798015205576,
+          "epType": "KONKE_ZIGBEE_ILLUMSENSOR"
+        },
+        "times": {
+          "illuminance": 1798015205576,
+          "PM25": 1798015129097,
+          "co2": 1798013999099,
+          "PM10": 1798015113281,
+          "humidity": 1798014523225,
+          "epType": 1798015205576
+        },
+        "illuminance": 69,
+        "PM25": 5,
+        "co2": 401.0,
+        "temperature": 30.3,
+        "PM10": 12,
+        "humidity": 28.0,
+        "isOnline": true,
+        "hardwareVersion": "0.0.0"
+      }
+    },
+    {
+      "userDeviceId": 4001575,
+      "deviceName": "纱帘",
+      "cateType": "CurtainsMotor",
+      "typeName": "威刚电动窗帘",
+      "roomId": 570034,
+      "roomName": "客厅",
+      "areaName": "默认",
+      "nodeId": null,
+      "UDID": "00000000000000B8",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "Pause",
+        "SetPosition",
+        "TurnOnOff",
+        "SetLimitedPoint",
+        "SetReverse",
+        "SetFunction"
+      ],
+      "state": {
+        "operationMode": 1,
+        "current": {
+          "operationMode": 2,
+          "updateTime": 1797931232699
+        },
+        "times": {
+          "operationMode": 1797931232699,
+          "isOnline": 1777983168252,
+          "epType": 1792599655644
+        },
+        "workMode": 0,
+        "productId": 3068,
+        "routeState": 1,
+        "isOnline": true,
+        "hardwareVersion": "0.0.2",
+        "hardwareV": "0.0.1",
+        "position": 100,
+        "mac": "02:00:00:00:00:0C:FF:AD"
+      }
+    },
+    {
+      "userDeviceId": 4001574,
+      "deviceName": "纱帘开",
+      "cateType": "Curtains",
+      "typeName": "窗帘面板",
+      "roomId": 570031,
+      "roomName": "主卧",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "00000000000000B9$2",
+      "parentUserDeviceId": 4001572,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "Pause",
+        "TurnOnOff"
+      ],
+      "state": {
+        "operationMode": 2,
+        "current": {
+          "operationMode": 2,
+          "updateTime": 1795451168183,
+          "nodeId": "2",
+          "epType": "KONKE_ZIGBEE_CHOPIN_CURTAIN_CUSTOM"
+        },
+        "times": {
+          "operationMode": 1795451168183,
+          "isOnline": 1784744538169,
+          "epType": 1795451168183
+        },
+        "nodeId": "2"
+      }
+    },
+    {
+      "userDeviceId": 4001573,
+      "deviceName": "布帘",
+      "cateType": "Curtains",
+      "typeName": "窗帘面板",
+      "roomId": 570031,
+      "roomName": "主卧",
+      "areaName": "默认",
+      "nodeId": "1",
+      "UDID": "00000000000000BA$1",
+      "parentUserDeviceId": 4001572,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "Pause",
+        "TurnOnOff"
+      ],
+      "state": {
+        "operationMode": 2,
+        "current": {
+          "operationMode": 2,
+          "updateTime": 1791384395907,
+          "nodeId": "1",
+          "epType": "KONKE_ZIGBEE_CHOPIN_CURTAIN_CUSTOM"
+        },
+        "times": {
+          "operationMode": 1791384395907,
+          "isOnline": 1784744538169,
+          "epType": 1791384395907
+        },
+        "nodeId": "1"
+      }
+    },
+    {
+      "userDeviceId": 4001572,
+      "deviceName": "双路窗帘面板",
+      "cateType": "Curtains",
+      "typeName": "窗帘面板",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "00000000000000BB",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOn",
+        "TurnOff",
+        "Pause",
+        "TurnOnOff"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1784744538170
+        },
+        "current": {
+          "productId": 3027,
+          "hardwareV": "0.2.0",
+          "hardwareVersion": "0.3.1",
+          "updateTime": 1784744538157,
+          "mac": "02:00:00:00:00:0D:88:D9"
+        },
+        "productId": 3027,
+        "hardwareV": "0.2.0",
+        "hardwareVersion": "0.3.1",
+        "mac": "02:00:00:00:00:0D:88:D9"
+      }
+    },
+    {
+      "userDeviceId": 4001571,
+      "deviceName": "筒灯",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": 570027,
+      "roomName": "多功能区",
+      "areaName": "默认",
+      "nodeId": "2",
+      "UDID": "00000000000000BC$2",
+      "parentUserDeviceId": 4001569,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797771609564,
+          "nodeId": "2",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797771609564,
+          "isOnline": 1786963857870,
+          "epType": 1797771609564
+        },
+        "nodeId": "2"
+      }
+    },
+    {
+      "userDeviceId": 4001570,
+      "deviceName": "主灯",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": 570027,
+      "roomName": "多功能区",
+      "areaName": "默认",
+      "nodeId": "1",
+      "UDID": "00000000000000BD$1",
+      "parentUserDeviceId": 4001569,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "turnOnOff": false,
+        "current": {
+          "turnOnOff": false,
+          "updateTime": 1797771609003,
+          "nodeId": "1",
+          "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+        },
+        "times": {
+          "turnOnOff": 1797771609003,
+          "isOnline": 1786963857870,
+          "epType": 1797771609003
+        },
+        "nodeId": "1"
+      }
+    },
+    {
+      "userDeviceId": 4001569,
+      "deviceName": "双路灯控",
+      "cateType": "Light",
+      "typeName": "双路灯控",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "00000000000000BE",
+      "parentUserDeviceId": 4001568,
+      "gwId": 4001568,
+      "actions": [
+        "TurnOnOff",
+        "TurnOn",
+        "TurnOff"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1786963857871
+        },
+        "current": {
+          "productId": 3023,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "updateTime": 1786963857811,
+          "mac": "02:00:00:00:00:01:C3:EF"
+        },
+        "productId": 3023,
+        "hardwareV": "0.4.0",
+        "hardwareVersion": "0.1.8",
+        "mac": "02:00:00:00:00:01:C3:EF"
+      }
+    },
+    {
+      "userDeviceId": 4001568,
+      "deviceName": "gw0",
+      "cateType": "Gateway",
+      "typeName": "嵌入式智慧主机内嵌网关(Z3S)",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "00000000000000BF",
+      "parentUserDeviceId": 4001566,
+      "gwId": 4001566,
+      "actions": [
+        "SetDiscoverZigbeeOn",
+        "SetDiscoverZigbeeOff"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1791825637169
+        },
+        "ip": "127.0.0.1",
+        "isOnline": true,
+        "hardwareVersion": "2.38.1",
+        "language": "zh",
+        "mac": "02:00:00:00:00:0E:F4:C0"
+      }
+    },
+    {
+      "userDeviceId": 4001567,
+      "deviceName": "gw1",
+      "cateType": "Gateway",
+      "typeName": "虚拟智能网关",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "00000000000000C0",
+      "parentUserDeviceId": 4001566,
+      "gwId": 4001566,
+      "actions": [
+        "SetDiscoverZigbeeOn",
+        "SetDiscoverZigbeeOff"
+      ],
+      "state": {
+        "times": {
+          "isOnline": 1791825637170
+        },
+        "ip": "127.0.0.1",
+        "isOnline": true,
+        "hardwareVersion": "3.1.18",
+        "mac": "02:00:00:00:00:0F:FF:EE"
+      }
+    },
+    {
+      "userDeviceId": 4001566,
+      "deviceName": "卓越主机",
+      "cateType": "Host",
+      "typeName": "卓越主机",
+      "roomId": null,
+      "roomName": null,
+      "areaName": null,
+      "nodeId": null,
+      "UDID": "00000000000000C1",
+      "parentUserDeviceId": null,
+      "gwId": null,
+      "actions": [
+        "SetArming",
+        "SetNotDisturb",
+        "SetCleanWarning"
+      ],
+      "state": {
+        "isOnline": true,
+        "RoomIds": [],
+        "language": "zh",
+        "newGw": false,
+        "lanIPAddress": "192.168.1.15",
+        "iotCloudState": 1,
+        "result": "success",
+        "times": {
+          "result": 1797967087565,
+          "ccuId": 1720482477772,
+          "sceneId": 1797980912912,
+          "isOnline": 1791825637166,
+          "gwId": 1719826909171,
+          "gwMac": 1719826909171,
+          "newGw": 1719826909171,
+          "gwLink": 1719826909171
+        },
+        "current": {
+          "sceneId": 1,
+          "updateTime": 1797980912912,
+          "state": "OFF"
+        },
+        "wanIPAddress": "192.168.1.15",
+        "sceneId": 1,
+        "hardwareVersion": "2.77.3",
+        "isHilink": "0",
+        "state": "OFF",
+        "gwId": 1,
+        "downloadedVersion": "2.77.3",
+        "gwMac": "02:00:00:00:00:0E:F4:C0",
+        "isHomekit": "0",
+        "wanState": 1,
+        "version": "2.77.3",
+        "eventBackupCcuManualResultEvent": 1797967087554,
+        "ccuId": "CCU_123456",
+        "armingState": 1,
+        "gwLink": 1
+      }
+    }
+  ]
+}

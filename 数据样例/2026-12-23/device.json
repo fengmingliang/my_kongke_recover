@@ -1,0 +1,6185 @@
+{
+  "userDeviceList": [
+    {
+      "userDeviceId": 5473622,
+      "deviceName": "室内摄像头",
+      "icon": "ic_com_lib_dev_security_monitoring_camera",
+      "state": true,
+      "master": false,
+      "isVisible": true,
+      "sort": 60,
+      "sortRoom": 0,
+      "device": {
+        "classId": 9,
+        "cateType": "Webcam",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 42,
+          "typeId": 249,
+          "typeName": "室内摄像头",
+          "icon": "/upload/cdn/images/20210120/16111339472981.png",
+          "sort": 141318,
+          "isVisible": true,
+          "innerType": "YS_camera",
+          "productId": "YS_camera",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "WIFI",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [],
+          "extension": {
+            "ui_BoxActionType": "YS_Camera_Live",
+            "ui_wheneverPageDetail": true
+          },
+          "cateType": "Webcam",
+          "iconList": [],
+          "iconList2": [
+            {
+              "iconId": 194,
+              "icon": "ic_com_lib_dev_security_monitoring_camera",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 1485343,
+        "deviceMac": "L06076022",
+        "createTime": 1718001465000,
+        "activationTime": 1718001465000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 639246,
+      "homeName": "我的家",
+      "roomName": "门口",
+      "areaName": "默认",
+      "userExtension": "{\"verifyCode\":\"YASEOJ\"}",
+      "cache": {
+        "cacheKey": "L06076022",
+        "isOnline": true,
+        "updateTime": -1,
+        "extension": {}
+      },
+      "originProductId": "YS_camera",
+      "UDID": "L06076022"
+    },
+    {
+      "userDeviceId": 4001624,
+      "deviceName": "灯带",
+      "state": true,
+      "nodeId": "3",
+      "master": false,
+      "parentUserDeviceId": 4001621,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 59,
+      "sortRoom": 3,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885883,
+        "deviceMac": "02:00:00:00:00:01:F5:E3",
+        "createTime": 1713848054000,
+        "activationTime": 1713848054000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570025,
+      "homeName": "我的家",
+      "roomName": "玄关",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000010$3",
+        "isOnline": true,
+        "updateTime": 1797934271964,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797934271964,
+            "nodeId": "3",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797934271964,
+            "isOnline": 1754471965321,
+            "epType": 1797934271964
+          },
+          "nodeId": "3"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "0000000000000011$3"
+    },
+    {
+      "userDeviceId": 4001623,
+      "deviceName": "主灯",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001621,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 58,
+      "sortRoom": 0,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885883,
+        "deviceMac": "02:00:00:00:00:01:F5:E3",
+        "createTime": 1713848054000,
+        "activationTime": 1713848054000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570030,
+      "homeName": "我的家",
+      "roomName": "餐厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000012$2",
+        "isOnline": true,
+        "updateTime": 1798015194905,
+        "extension": {
+          "turnOnOff": true,
+          "current": {
+            "turnOnOff": true,
+            "updateTime": 1798015194905,
+            "nodeId": "2",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1798015194905,
+            "isOnline": 1754471965322,
+            "epType": 1798015194905
+          },
+          "nodeId": "2"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "0000000000000013$2"
+    },
+    {
+      "userDeviceId": 4001622,
+      "deviceName": "筒灯",
+      "state": true,
+      "nodeId": "1",
+      "master": false,
+      "parentUserDeviceId": 4001621,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 57,
+      "sortRoom": 2,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885883,
+        "deviceMac": "02:00:00:00:00:01:F5:E3",
+        "createTime": 1713848054000,
+        "activationTime": 1713848054000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570025,
+      "homeName": "我的家",
+      "roomName": "玄关",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000014$1",
+        "isOnline": true,
+        "updateTime": 1798013813926,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1798013813926,
+            "nodeId": "1",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1798013813926,
+            "isOnline": 1754471965323,
+            "epType": 1798013813926
+          },
+          "nodeId": "1"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "0000000000000015$1"
+    },
+    {
+      "userDeviceId": 4001621,
+      "deviceName": "三路灯控",
+      "state": true,
+      "master": true,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 56,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885883,
+        "deviceMac": "02:00:00:00:00:01:F5:E3",
+        "createTime": 1713848054000,
+        "activationTime": 1713848054000
+      },
+      "childDevice": [],
+      "childCount": 3,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "0000000000000016",
+        "isOnline": true,
+        "updateTime": 1754471965326,
+        "extension": {
+          "times": {
+            "isOnline": 1754471965326
+          },
+          "current": {
+            "productId": 3024,
+            "hardwareV": "0.4.0",
+            "hardwareVersion": "0.1.8",
+            "updateTime": 1754471965211,
+            "mac": "02:00:00:00:00:01:F5:E3"
+          },
+          "productId": 3024,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "mac": "02:00:00:00:00:01:F5:E3"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "0000000000000017"
+    },
+    {
+      "userDeviceId": 4001620,
+      "deviceName": "新风",
+      "state": true,
+      "nodeId": "3",
+      "master": false,
+      "parentUserDeviceId": 4001617,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 55,
+      "sortRoom": 15,
+      "device": {
+        "classId": 6,
+        "cateType": "AirFresher",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 12,
+          "typeId": 631,
+          "typeName": "新风（老多合一使用）",
+          "sort": 0,
+          "isVisible": true,
+          "innerType": "air_fresher_panel",
+          "productId": "virtual_AF",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff",
+            "SetWindSpeed",
+            "SetLock",
+            "SetStrainerState",
+            "SetMode",
+            "QueryChildLockState",
+            "SetScreensaver",
+            "AdjustDownWindSpeed",
+            "AdjustUpWindSpeed"
+          ],
+          "extension": {
+            "ui_BoxActionType": "Air_Fresher",
+            "ui_SupportWindSpeedList": "1,2,3",
+            "ui_SupportModeList": "0,1"
+          },
+          "cateType": "AirFresher",
+          "iconList": [],
+          "iconList2": [
+            {
+              "iconId": 437,
+              "icon": "ic_com_lib_dev_adjustpanel_flesh_air",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885896,
+        "deviceMac": "02:00:00:00:00:04:BE:30$3",
+        "createTime": 1713848054000,
+        "activationTime": 1713848054000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000018$3",
+        "isOnline": true,
+        "updateTime": 1798000323420,
+        "extension": {
+          "turnOnOff": false,
+          "currentTemperature": 33.0,
+          "current": {
+            "turnOnOff": false,
+            "currentTemperature": 33,
+            "workMode": 0,
+            "timingOffTime": "00:00",
+            "updateTime": 1798000323420,
+            "windSpeed": 2,
+            "nodeId": "3",
+            "strainerWorkTime": 0,
+            "epType": "KONKE_ZIGBEE_HAYDN_FreshAir",
+            "strainerAlarmTime": 3000
+          },
+          "times": {
+            "turnOnOff": 1798000323420,
+            "timingOffTime": 1798000323420,
+            "isOnline": 1732060201549,
+            "windSpeed": 1798000323420,
+            "strainerWorkTime": 1798000323420,
+            "epType": 1798000323420,
+            "strainerAlarmTime": 1798000323420
+          },
+          "setFunctionTime": 1782619205085,
+          "workMode": 0,
+          "timingOffTime": "00:00",
+          "windSpeed": 2,
+          "nodeId": "3",
+          "strainerWorkTime": 0.0,
+          "strainerAlarmTime": 3000.0
+        },
+        "currentVersion": "0.2.6"
+      },
+      "originProductId": "3097",
+      "UDID": "0000000000000019$3"
+    },
+    {
+      "userDeviceId": 4001619,
+      "deviceName": "地暖",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001617,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 54,
+      "sortRoom": 14,
+      "device": {
+        "classId": 6,
+        "cateType": "FloorHeating",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 12,
+          "typeId": 630,
+          "typeName": "地暖（老多合一使用）",
+          "sort": 0,
+          "isVisible": true,
+          "innerType": "floor_heating",
+          "productId": "virtual_FH",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "SetTemperature",
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff",
+            "AdjustUpTemperature",
+            "AdjustDownTemperature",
+            "SetLock",
+            "SetMode",
+            "SetFunction",
+            "QueryChildLockState",
+            "SetScreensaver"
+          ],
+          "extension": {
+            "ui_step": "0.5",
+            "ui_SupportMinTemperature": 16,
+            "ui_BoxActionType": "Floor_Heating",
+            "ui_SupportMaxTemperature": 30,
+            "ui_SupportModeList": "0,1"
+          },
+          "cateType": "FloorHeating",
+          "iconList": [],
+          "iconList2": [
+            {
+              "iconId": 435,
+              "icon": "ic_com_lib_dev_adjustpanel_floor_heating",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885895,
+        "deviceMac": "02:00:00:00:00:04:BE:30$2",
+        "createTime": 1713848054000,
+        "activationTime": 1713848054000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "userExtension": "{\"masterNode\":\"2\"}",
+      "cache": {
+        "cacheKey": "000000000000001A$2",
+        "isOnline": true,
+        "updateTime": 1798000355155,
+        "extension": {
+          "turnOnOff": false,
+          "currentTemperature": 33.0,
+          "current": {
+            "turnOnOff": false,
+            "currentTemperature": 33,
+            "workMode": 1,
+            "temperature": 25,
+            "timingOffTime": "00:00",
+            "updateTime": 1798000355155,
+            "nodeId": "2",
+            "epType": "KONKE_ZIGBEE_HAYDN_FloorHeating"
+          },
+          "times": {
+            "turnOnOff": 1798000355155,
+            "timingOffTime": 1798000355155,
+            "isOnline": 1732060201549,
+            "epType": 1798000355155
+          },
+          "workMode": 1,
+          "temperature": 25.0,
+          "timingOffTime": "00:00",
+          "nodeId": "2"
+        },
+        "currentVersion": "0.2.6"
+      },
+      "originProductId": "3097",
+      "UDID": "000000000000001B$2"
+    },
+    {
+      "userDeviceId": 4001618,
+      "deviceName": "空调",
+      "state": true,
+      "nodeId": "1",
+      "master": false,
+      "parentUserDeviceId": 4001617,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 53,
+      "sortRoom": 13,
+      "device": {
+        "classId": 6,
+        "cateType": "AirCondition",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 12,
+          "typeId": 629,
+          "typeName": "空调（老多合一使用）",
+          "sort": 0,
+          "isVisible": true,
+          "innerType": "fan_coil",
+          "productId": "virtual_AC",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "SetTemperature",
+            "SetWindSpeed",
+            "SetMode",
+            "SetLock",
+            "SetSwing",
+            "QueryChildLockState",
+            "TurnOnOff",
+            "SetStrainerState",
+            "SetScreensaver",
+            "AdjustUpTemperature",
+            "AdjustDownTemperature",
+            "AdjustUpWindSpeed",
+            "AdjustDownWindSpeed"
+          ],
+          "extension": {
+            "ui_step": "0.5",
+            "ui_SupportMinTemperature": 16,
+            "ui_BoxActionType": "Air_Conditioner",
+            "ui_SupportMaxTemperature": 30,
+            "ui_SupportWindSpeedList": "0,2,3,4",
+            "ui_SupportModeList": "1,2,3,4"
+          },
+          "cateType": "AirCondition",
+          "iconList": [],
+          "iconList2": [
+            {
+              "iconId": 436,
+              "icon": "ic_com_lib_dev_adjustpanel_air_conditional",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885894,
+        "deviceMac": "02:00:00:00:00:04:BE:30$1",
+        "createTime": 1713848054000,
+        "activationTime": 1713848054000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000001C$1",
+        "isOnline": true,
+        "updateTime": 1797350596253,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "currentTemperature": "28.0",
+            "workMode": 1,
+            "temperature": "27.0",
+            "timingOffTime": "00:00",
+            "updateTime": 1797350596253,
+            "windSpeed": 4,
+            "nodeId": "1",
+            "epType": "KONKE_ZIGBEE_HAYDN_WireController",
+            "timingOffEnable": 0
+          },
+          "times": {
+            "turnOnOff": 1797350596253,
+            "timingOffTime": 1797350596253,
+            "isOnline": 1732060201550,
+            "windSpeed": 1797350596253,
+            "epType": 1797350596253,
+            "timingOffEnable": 1797350596253
+          },
+          "currentTemperature": "28.0",
+          "workMode": 1,
+          "temperature": "27.0",
+          "timingOffTime": "00:00",
+          "windSpeed": 4,
+          "nodeId": "1",
+          "timingOffEnable": 0
+        },
+        "currentVersion": "0.2.6"
+      },
+      "originProductId": "3097",
+      "UDID": "000000000000001D$1"
+    },
+    {
+      "userDeviceId": 4001617,
+      "deviceName": "地暖多合一",
+      "state": true,
+      "master": true,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 52,
+      "device": {
+        "classId": 6,
+        "cateType": "MultiInOnePanel",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 12,
+          "typeId": 438,
+          "typeName": "地暖多合一",
+          "icon": "/upload/cdn/images/20210121/16112204079571.png",
+          "sort": 172019,
+          "isVisible": true,
+          "innerType": "floor_heating",
+          "productId": "3097",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "SetTemperature",
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff",
+            "AdjustUpTemperature",
+            "AdjustDownTemperature",
+            "SetLock",
+            "SetMode",
+            "QueryChildLockState",
+            "QueryScreensaver",
+            "SetScreensaver"
+          ],
+          "extension": {
+            "ui_childTypeId3": 631,
+            "ui_childTypeId2": 630,
+            "ui_childTypeId1": 629,
+            "ui_SupportMinTemperature": 16,
+            "ui_BoxActionType": "Floor_Heating",
+            "ui_SupportMaxTemperature": 30
+          },
+          "cateType": "MultiInOnePanel",
+          "iconList": [
+            {
+              "iconId": 201,
+              "icon": "ic_com_lib_dev_multi_function_panel_heating_nor",
+              "deviceName": "电地暖多合一面板",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 86,
+              "icon": "ic_com_lib_dev_adjustpanel_three_in_one_floor_heating",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885893,
+        "deviceMac": "02:00:00:00:00:04:BE:30",
+        "createTime": 1713848054000,
+        "activationTime": 1713848054000
+      },
+      "childDevice": [],
+      "childCount": 3,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "000000000000001E",
+        "isOnline": true,
+        "updateTime": 1732060201550,
+        "extension": {
+          "times": {
+            "isOnline": 1732060201550
+          },
+          "current": {
+            "productId": 3097,
+            "hardwareV": "0.1.0",
+            "hardwareVersion": "0.2.6",
+            "updateTime": 1732060201509,
+            "mac": "02:00:00:00:00:04:BE:30"
+          },
+          "productId": 3097,
+          "hardwareV": "0.1.0",
+          "hardwareVersion": "0.2.6",
+          "mac": "02:00:00:00:00:04:BE:30"
+        },
+        "currentVersion": "0.2.6"
+      },
+      "originProductId": "3097",
+      "UDID": "000000000000001F"
+    },
+    {
+      "userDeviceId": 4001616,
+      "deviceName": "四路情景面板",
+      "state": true,
+      "master": false,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 51,
+      "sortRoom": 1,
+      "device": {
+        "classId": 8,
+        "cateType": "SceneTrigger",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 408,
+          "typeName": "情景面板",
+          "icon": "/upload/cdn/images/20210121/16112164955621.png",
+          "sort": 182016,
+          "isVisible": true,
+          "innerType": "zigbee_scene",
+          "productId": "3025",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [],
+          "extension": {
+            "ui_BoxActionType": "Scene_Panel",
+            "ui_SupportNodeNum": 4
+          },
+          "cateType": "SceneTrigger",
+          "iconList": [
+            {
+              "iconId": 244,
+              "icon": "ic_com_lib_dev_light_four_conture_nor_m",
+              "deviceName": "四路情景面板",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 109,
+              "icon": "ic_com_lib_dev_light_four_conture_nor_m",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885884,
+        "deviceMac": "02:00:00:00:00:05:16:2D",
+        "createTime": 1713848054000,
+        "activationTime": 1713848054000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570025,
+      "homeName": "我的家",
+      "roomName": "玄关",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000020",
+        "isOnline": true,
+        "updateTime": 1797980912600,
+        "extension": {
+          "current": {
+            "BindAction": true,
+            "buttonId": "2",
+            "updateTime": 1797980912600,
+            "nodeId": "1"
+          },
+          "times": {
+            "BindAction": 1797980912600,
+            "buttonId": 1797980912600,
+            "isOnline": 1727621193915
+          },
+          "productId": 3025,
+          "BindAction": true,
+          "buttonId": "2",
+          "isOnline": true,
+          "hardwareVersion": "0.3.5",
+          "hardwareV": "0.2.0",
+          "nodeId": "1",
+          "mac": "02:00:00:00:00:05:16:2D"
+        },
+        "currentVersion": "0.3.5"
+      },
+      "originProductId": "3025",
+      "UDID": "0000000000000021"
+    },
+    {
+      "userDeviceId": 4001615,
+      "deviceName": "灯带",
+      "state": true,
+      "nodeId": "3",
+      "master": false,
+      "parentUserDeviceId": 4001612,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 50,
+      "sortRoom": 9,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885905,
+        "deviceMac": "02:00:00:00:00:01:F4:71",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570031,
+      "homeName": "我的家",
+      "roomName": "主卧",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000022$3",
+        "isOnline": true,
+        "updateTime": 1797980655024,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797980655024,
+            "nodeId": "3",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797980655024,
+            "isOnline": 1787181877525,
+            "epType": 1797980655024
+          },
+          "nodeId": "3"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "0000000000000023$3"
+    },
+    {
+      "userDeviceId": 4001614,
+      "deviceName": "筒灯",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001612,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 49,
+      "sortRoom": 8,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885905,
+        "deviceMac": "02:00:00:00:00:01:F4:71",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570031,
+      "homeName": "我的家",
+      "roomName": "主卧",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000024$2",
+        "isOnline": true,
+        "updateTime": 1797894320450,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797894320450,
+            "nodeId": "2",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797894320450,
+            "isOnline": 1787181877525,
+            "epType": 1797894320450
+          },
+          "nodeId": "2"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "0000000000000025$2"
+    },
+    {
+      "userDeviceId": 4001613,
+      "deviceName": "主灯",
+      "state": true,
+      "nodeId": "1",
+      "master": false,
+      "parentUserDeviceId": 4001612,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 48,
+      "sortRoom": 7,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885905,
+        "deviceMac": "02:00:00:00:00:01:F4:71",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570031,
+      "homeName": "我的家",
+      "roomName": "主卧",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000026$1",
+        "isOnline": true,
+        "updateTime": 1797693548367,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797693548367,
+            "nodeId": "1",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797693548367,
+            "isOnline": 1787181877526,
+            "epType": 1797693548367
+          },
+          "nodeId": "1"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "0000000000000027$1"
+    },
+    {
+      "userDeviceId": 4001612,
+      "deviceName": "三路灯控",
+      "state": true,
+      "master": true,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 47,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885905,
+        "deviceMac": "02:00:00:00:00:01:F4:71",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 3,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "0000000000000028",
+        "isOnline": true,
+        "updateTime": 1787181877534,
+        "extension": {
+          "times": {
+            "isOnline": 1787181877526
+          },
+          "current": {
+            "productId": 3024,
+            "hardwareV": "0.4.0",
+            "hardwareVersion": "0.1.8",
+            "updateTime": 1787181877534,
+            "mac": "02:00:00:00:00:01:F4:71"
+          },
+          "productId": 3024,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "mac": "02:00:00:00:00:01:F4:71"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "0000000000000029"
+    },
+    {
+      "userDeviceId": 4001611,
+      "deviceName": "纱帘",
+      "state": true,
+      "master": false,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 46,
+      "sortRoom": 6,
+      "device": {
+        "classId": 13,
+        "cateType": "CurtainsMotor",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 48,
+          "typeId": 298,
+          "typeName": "威刚电动窗帘",
+          "icon": "/upload/cdn/images/20210121/16112053318281.png",
+          "sort": 112019,
+          "isVisible": true,
+          "innerType": "curtain_motor",
+          "productId": "3068",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "Pause",
+            "SetPosition",
+            "TurnOnOff",
+            "SetLimitedPoint",
+            "SetReverse",
+            "SetFunction"
+          ],
+          "extension": {
+            "ui_DeviceControlType": "Curtain_Motor",
+            "ui_ButtonMore": true,
+            "ui_BoxActionType": "Curtain_Motor"
+          },
+          "cateType": "CurtainsMotor",
+          "iconList": [
+            {
+              "iconId": 125,
+              "icon": "ic_com_lib_dev_curtain_sheercurtains_nor_m",
+              "deviceName": "威刚电动窗帘",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 321,
+              "icon": "ic_com_lib_dev_curtain_curtain",
+              "weight": 10,
+              "path": "/upload/icon2/"
+            },
+            {
+              "iconId": 298,
+              "icon": "ic_com_lib_dev_curtain_rollerblind",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885911,
+        "deviceMac": "02:00:00:00:00:06:22:C4",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570031,
+      "homeName": "我的家",
+      "roomName": "主卧",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000002A",
+        "isOnline": true,
+        "updateTime": 1797980462075,
+        "extension": {
+          "operationMode": 2,
+          "current": {
+            "operationMode": 2,
+            "updateTime": 1797980462075
+          },
+          "times": {
+            "operationMode": 1797980462075,
+            "isOnline": 1777983176955,
+            "epType": 1797980455159
+          },
+          "workMode": 0,
+          "productId": 3068,
+          "routeState": 1,
+          "isOnline": true,
+          "hardwareVersion": "0.0.2",
+          "hardwareV": "0.0.1",
+          "position": 99,
+          "mac": "02:00:00:00:00:06:22:C4"
+        },
+        "currentVersion": "0.0.2"
+      },
+      "originProductId": "3068",
+      "UDID": "000000000000002B"
+    },
+    {
+      "userDeviceId": 4001610,
+      "deviceName": "新风1",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001609,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 45,
+      "sortRoom": 12,
+      "device": {
+        "classId": 6,
+        "cateType": "AirFresher",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 12,
+          "typeId": 665,
+          "typeName": "新风3187",
+          "sort": 0,
+          "isVisible": true,
+          "innerType": "air_fresher_panel",
+          "productId": "virtual_AF#3",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "SetWindSpeed",
+            "SetMode",
+            "AdjustDownWindSpeed",
+            "AdjustUpWindSpeed"
+          ],
+          "extension": {
+            "ui_BoxActionType": "Air_Fresher",
+            "ui_SupportWindSpeedList": "1,2,3",
+            "ui_SupportModeList": "3,4,5,6"
+          },
+          "cateType": "AirFresher",
+          "iconList": [],
+          "iconList2": [
+            {
+              "iconId": 475,
+              "icon": "ic_com_lib_dev_adjustpanel_flesh_air",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 1175789,
+        "deviceMac": "02:00:00:00:00:07:B9:DB$2",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000002C$2",
+        "isOnline": true,
+        "updateTime": -1,
+        "extension": {
+          "filterAlarmTime": 255,
+          "address": 1,
+          "PowerSwitch": 0,
+          "co2": 65535,
+          "filterStatus": 0,
+          "WindSpeed": 255,
+          "isOnline": true,
+          "times": {
+            "isOnline": 1782650942095
+          },
+          "pm25": 65535,
+          "temperature": 27.0,
+          "nodeId": 2,
+          "WorkMode": 3,
+          "onlineState": "ONLINE"
+        }
+      },
+      "originProductId": "3187",
+      "UDID": "000000000000002D$2"
+    },
+    {
+      "userDeviceId": 4001609,
+      "deviceName": "新风控制器",
+      "state": true,
+      "master": false,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 44,
+      "sortRoom": 11,
+      "device": {
+        "classId": 6,
+        "cateType": "AirFresherManager",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 13,
+          "typeId": 661,
+          "typeName": "新风控制器",
+          "icon": "/upload/cdn/images/20230625/16876756523551.png",
+          "sort": 0,
+          "isVisible": true,
+          "innerType": "air_fresher_manager",
+          "productId": "3187",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "SetWindSpeed",
+            "SetMode"
+          ],
+          "extension": {
+            "ui_BoxActionType": "Air_Fresher_Controller",
+            "ui_childDeviceTypeId": 665,
+            "ui_SupportWindSpeedList": "1,2,3",
+            "ui_SupportModeList": "3,4,5,6"
+          },
+          "cateType": "AirFresherManager",
+          "iconList": [],
+          "iconList2": [
+            {
+              "iconId": 469,
+              "icon": "ic_com_lib_dev_air_switch_controller",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 882991,
+        "deviceMac": "02:00:00:00:00:07:B9:DB",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 1,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000002E",
+        "isOnline": true,
+        "updateTime": 1798005250607,
+        "extension": {
+          "current": {
+            "updateTime": 1798005250607,
+            "nodeList": [
+              {
+                "filterAlarmTime": 255,
+                "address": 1,
+                "PowerSwitch": 0,
+                "co2": 65535,
+                "filterStatus": 0,
+                "WindSpeed": 255,
+                "isOnline": true,
+                "pm25": 65535,
+                "temperature": 27,
+                "nodeId": 2,
+                "WorkMode": 3,
+                "onlineState": "ONLINE"
+              }
+            ],
+            "epType": "KONKE_ZIGBEE_GEFUSEN_FreshAir_DEV"
+          },
+          "times": {
+            "isOnline": 1782650943610,
+            "epType": 1798005250607
+          },
+          "productId": 3187,
+          "hardwareV": "0.0.0",
+          "hardwareVersion": "0.0.3",
+          "nodeList": [
+            {
+              "filterAlarmTime": 255,
+              "address": 1,
+              "PowerSwitch": 0,
+              "co2": 65535,
+              "filterStatus": 0,
+              "WindSpeed": 255,
+              "isOnline": true,
+              "pm25": 65535,
+              "temperature": 27.0,
+              "nodeId": 2,
+              "WorkMode": 3,
+              "onlineState": "ONLINE"
+            }
+          ],
+          "mac": "02:00:00:00:00:07:B9:DB"
+        },
+        "currentVersion": "0.0.3"
+      },
+      "originProductId": "3187",
+      "UDID": "000000000000002F"
+    },
+    {
+      "userDeviceId": 4001608,
+      "deviceName": "主灯双控",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001606,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 43,
+      "sortRoom": 5,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885906,
+        "deviceMac": "02:00:00:00:00:01:A4:80",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570031,
+      "homeName": "我的家",
+      "roomName": "主卧",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000030$2",
+        "isOnline": true,
+        "updateTime": 1797693548491,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797693548491,
+            "nodeId": "2",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797693548491,
+            "isOnline": 1787439328347,
+            "epType": 1797693548491
+          },
+          "nodeId": "2"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "0000000000000031$2"
+    },
+    {
+      "userDeviceId": 4001607,
+      "deviceName": "灯带双控",
+      "state": true,
+      "nodeId": "1",
+      "master": false,
+      "parentUserDeviceId": 4001606,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 42,
+      "sortRoom": 4,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885906,
+        "deviceMac": "02:00:00:00:00:01:A4:80",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570031,
+      "homeName": "我的家",
+      "roomName": "主卧",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000032$1",
+        "isOnline": true,
+        "updateTime": 1797980655331,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797980655331,
+            "nodeId": "1",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797980655331,
+            "isOnline": 1787439328347,
+            "epType": 1797980655331
+          },
+          "nodeId": "1"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "0000000000000033$1"
+    },
+    {
+      "userDeviceId": 4001606,
+      "deviceName": "双路灯控",
+      "state": true,
+      "master": true,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 41,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885906,
+        "deviceMac": "02:00:00:00:00:01:A4:80",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 2,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "0000000000000034",
+        "isOnline": true,
+        "updateTime": 1787439328348,
+        "extension": {
+          "times": {
+            "isOnline": 1787439328348
+          },
+          "current": {
+            "productId": 3023,
+            "hardwareV": "0.4.0",
+            "hardwareVersion": "0.1.8",
+            "updateTime": 1787439328308,
+            "mac": "02:00:00:00:00:01:A4:80"
+          },
+          "productId": 3023,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "mac": "02:00:00:00:00:01:A4:80"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "0000000000000035"
+    },
+    {
+      "userDeviceId": 4001605,
+      "deviceName": "水池灯带",
+      "state": true,
+      "nodeId": "3",
+      "master": false,
+      "parentUserDeviceId": 4001602,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 40,
+      "sortRoom": 0,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885890,
+        "deviceMac": "02:00:00:00:00:01:F4:40",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570029,
+      "homeName": "我的家",
+      "roomName": "次卫",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000036$3",
+        "isOnline": true,
+        "updateTime": 1797980916475,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797980916475,
+            "nodeId": "3",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797980916475,
+            "isOnline": 1739636448162,
+            "epType": 1797980916475
+          },
+          "nodeId": "3"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "0000000000000037$3"
+    },
+    {
+      "userDeviceId": 4001604,
+      "deviceName": "水池镜前灯",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001602,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 39,
+      "sortRoom": 0,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885890,
+        "deviceMac": "02:00:00:00:00:01:F4:40",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570029,
+      "homeName": "我的家",
+      "roomName": "次卫",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000038$2",
+        "isOnline": true,
+        "updateTime": 1797984298219,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797984298219,
+            "nodeId": "2",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797984298219,
+            "isOnline": 1739636448165,
+            "epType": 1797984298219
+          },
+          "nodeId": "2"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "0000000000000039$2"
+    },
+    {
+      "userDeviceId": 4001603,
+      "deviceName": "卫生间灯带",
+      "state": true,
+      "nodeId": "1",
+      "master": false,
+      "parentUserDeviceId": 4001602,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 38,
+      "sortRoom": 0,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885890,
+        "deviceMac": "02:00:00:00:00:01:F4:40",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570029,
+      "homeName": "我的家",
+      "roomName": "次卫",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000003A$1",
+        "isOnline": true,
+        "updateTime": 1797955413393,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797955413393,
+            "nodeId": "1",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797955413393,
+            "isOnline": 1739636448166,
+            "epType": 1797955413393
+          },
+          "nodeId": "1"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "000000000000003B$1"
+    },
+    {
+      "userDeviceId": 4001602,
+      "deviceName": "三路灯控",
+      "state": true,
+      "master": true,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 37,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885890,
+        "deviceMac": "02:00:00:00:00:01:F4:40",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 3,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "000000000000003C",
+        "isOnline": true,
+        "updateTime": 1739636448166,
+        "extension": {
+          "times": {
+            "isOnline": 1739636448166
+          },
+          "current": {
+            "productId": 3024,
+            "hardwareV": "0.4.0",
+            "hardwareVersion": "0.1.8",
+            "updateTime": 1739636447983,
+            "mac": "02:00:00:00:00:01:F4:40"
+          },
+          "productId": 3024,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "mac": "02:00:00:00:00:01:F4:40"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "000000000000003D"
+    },
+    {
+      "userDeviceId": 4001601,
+      "deviceName": "布帘",
+      "state": true,
+      "master": false,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 36,
+      "sortRoom": 10,
+      "device": {
+        "classId": 13,
+        "cateType": "CurtainsMotor",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 48,
+          "typeId": 298,
+          "typeName": "威刚电动窗帘",
+          "icon": "/upload/cdn/images/20210121/16112053318281.png",
+          "sort": 112019,
+          "isVisible": true,
+          "innerType": "curtain_motor",
+          "productId": "3068",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "Pause",
+            "SetPosition",
+            "TurnOnOff",
+            "SetLimitedPoint",
+            "SetReverse",
+            "SetFunction"
+          ],
+          "extension": {
+            "ui_DeviceControlType": "Curtain_Motor",
+            "ui_ButtonMore": true,
+            "ui_BoxActionType": "Curtain_Motor"
+          },
+          "cateType": "CurtainsMotor",
+          "iconList": [
+            {
+              "iconId": 125,
+              "icon": "ic_com_lib_dev_curtain_sheercurtains_nor_m",
+              "deviceName": "威刚电动窗帘",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 321,
+              "icon": "ic_com_lib_dev_curtain_curtain",
+              "weight": 10,
+              "path": "/upload/icon2/"
+            },
+            {
+              "iconId": 298,
+              "icon": "ic_com_lib_dev_curtain_rollerblind",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885899,
+        "deviceMac": "02:00:00:00:00:04:4F:16",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000003E",
+        "isOnline": true,
+        "updateTime": 1797931232349,
+        "extension": {
+          "operationMode": 1,
+          "current": {
+            "operationMode": 2,
+            "updateTime": 1797931232349
+          },
+          "times": {
+            "operationMode": 1797931232349,
+            "isOnline": 1777983167446,
+            "epType": 1797761510087
+          },
+          "workMode": 0,
+          "productId": 3068,
+          "routeState": 1,
+          "isOnline": true,
+          "hardwareVersion": "0.0.2",
+          "hardwareV": "0.0.1",
+          "position": 100,
+          "mac": "02:00:00:00:00:04:4F:16"
+        },
+        "currentVersion": "0.0.2"
+      },
+      "originProductId": "3068",
+      "UDID": "000000000000003F"
+    },
+    {
+      "userDeviceId": 4001600,
+      "deviceName": "主灯",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001598,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 35,
+      "sortRoom": 0,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885888,
+        "deviceMac": "02:00:00:00:00:01:9D:D0",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570033,
+      "homeName": "我的家",
+      "roomName": "儿童房",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000040$2",
+        "isOnline": true,
+        "updateTime": 1797980827266,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797980827266,
+            "nodeId": "2",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797980827266,
+            "isOnline": 1755439167791,
+            "epType": 1797980827266
+          },
+          "nodeId": "2"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "0000000000000041$2"
+    },
+    {
+      "userDeviceId": 4001599,
+      "deviceName": "筒灯",
+      "state": true,
+      "nodeId": "1",
+      "master": false,
+      "parentUserDeviceId": 4001598,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 34,
+      "sortRoom": 0,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885888,
+        "deviceMac": "02:00:00:00:00:01:9D:D0",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570033,
+      "homeName": "我的家",
+      "roomName": "儿童房",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000042$1",
+        "isOnline": true,
+        "updateTime": 1797770396971,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797770396971,
+            "nodeId": "1",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797770396971,
+            "isOnline": 1755439167791,
+            "epType": 1797770396971
+          },
+          "nodeId": "1"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "0000000000000043$1"
+    },
+    {
+      "userDeviceId": 4001598,
+      "deviceName": "双路灯控",
+      "state": true,
+      "master": true,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 33,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885888,
+        "deviceMac": "02:00:00:00:00:01:9D:D0",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 2,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "0000000000000044",
+        "isOnline": true,
+        "updateTime": 1755439167792,
+        "extension": {
+          "times": {
+            "isOnline": 1755439167792
+          },
+          "current": {
+            "productId": 3023,
+            "hardwareV": "0.4.0",
+            "hardwareVersion": "0.1.8",
+            "updateTime": 1755439167782,
+            "mac": "02:00:00:00:00:01:9D:D0"
+          },
+          "productId": 3023,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "mac": "02:00:00:00:00:01:9D:D0"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "0000000000000045"
+    },
+    {
+      "userDeviceId": 4001597,
+      "deviceName": "灯带",
+      "state": true,
+      "nodeId": "3",
+      "master": false,
+      "parentUserDeviceId": 4001594,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 32,
+      "sortRoom": 9,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885901,
+        "deviceMac": "02:00:00:00:00:01:AF:4C",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000046$3",
+        "isOnline": true,
+        "updateTime": 1797931140601,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797931140601,
+            "nodeId": "3",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797931140601,
+            "isOnline": 1731771894662,
+            "epType": 1797931140601
+          },
+          "nodeId": "3"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "0000000000000047$3"
+    },
+    {
+      "userDeviceId": 4001596,
+      "deviceName": "筒灯",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001594,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 31,
+      "sortRoom": 8,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885901,
+        "deviceMac": "02:00:00:00:00:01:AF:4C",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000048$2",
+        "isOnline": true,
+        "updateTime": 1797931141079,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797931141079,
+            "nodeId": "2",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797931141079,
+            "isOnline": 1731771894662,
+            "epType": 1797931141079
+          },
+          "nodeId": "2"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "0000000000000049$2"
+    },
+    {
+      "userDeviceId": 4001595,
+      "deviceName": "主灯",
+      "state": true,
+      "nodeId": "1",
+      "master": false,
+      "parentUserDeviceId": 4001594,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 30,
+      "sortRoom": 7,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885901,
+        "deviceMac": "02:00:00:00:00:01:AF:4C",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000004A$1",
+        "isOnline": true,
+        "updateTime": 1797948000342,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797948000342,
+            "nodeId": "1",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797948000342,
+            "isOnline": 1731771894663,
+            "epType": 1797948000342
+          },
+          "nodeId": "1"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "000000000000004B$1"
+    },
+    {
+      "userDeviceId": 4001594,
+      "deviceName": "三路灯控",
+      "state": true,
+      "master": true,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 29,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 396,
+          "typeName": "三路灯控",
+          "icon": "/upload/cdn/images/20210121/16112157849001.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3024",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 3,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 50,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "三路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 117,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885901,
+        "deviceMac": "02:00:00:00:00:01:AF:4C",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 3,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "000000000000004C",
+        "isOnline": true,
+        "updateTime": 1731771894670,
+        "extension": {
+          "times": {
+            "isOnline": 1731771894663
+          },
+          "current": {
+            "productId": 3024,
+            "hardwareV": "0.4.0",
+            "hardwareVersion": "0.1.8",
+            "updateTime": 1731771894670,
+            "mac": "02:00:00:00:00:01:AF:4C"
+          },
+          "productId": 3024,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "mac": "02:00:00:00:00:01:AF:4C"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3024",
+      "UDID": "000000000000004D"
+    },
+    {
+      "userDeviceId": 4001593,
+      "deviceName": "纱帘",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001591,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 28,
+      "sortRoom": 6,
+      "device": {
+        "classId": 8,
+        "cateType": "Curtains",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 423,
+          "typeName": "窗帘面板",
+          "icon": "/upload/cdn/images/20210121/16112191458461.png",
+          "sort": 182016,
+          "isVisible": true,
+          "innerType": "curtain_panel",
+          "productId": "3027",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "Pause",
+            "TurnOnOff"
+          ],
+          "extension": {
+            "ui_DeviceControlType": "Curtain_Panel",
+            "ui_ButtonMore": true,
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Curtains",
+          "iconList": [
+            {
+              "iconId": 47,
+              "icon": "ic_com_lib_dev_curtain_sheercurtains_nor_m",
+              "deviceName": "双路窗帘面板",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 334,
+              "icon": "ic_com_lib_dev_curtain_curtain",
+              "weight": 10,
+              "path": "/upload/icon2/"
+            },
+            {
+              "iconId": 286,
+              "icon": "ic_com_lib_dev_curtain_rollerblind",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885892,
+        "deviceMac": "02:00:00:00:00:08:E5:A9",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000004E$2",
+        "isOnline": true,
+        "updateTime": 1797931232181,
+        "extension": {
+          "operationMode": 2,
+          "current": {
+            "operationMode": 2,
+            "updateTime": 1797931232181,
+            "nodeId": "2",
+            "epType": "KONKE_ZIGBEE_CHOPIN_CURTAIN_CUSTOM"
+          },
+          "times": {
+            "operationMode": 1797931232181,
+            "isOnline": 1727621646094,
+            "epType": 1797931232181
+          },
+          "nodeId": "2"
+        },
+        "currentVersion": "0.3.1"
+      },
+      "originProductId": "3027",
+      "UDID": "000000000000004F$2"
+    },
+    {
+      "userDeviceId": 4001592,
+      "deviceName": "布帘",
+      "state": true,
+      "nodeId": "1",
+      "master": false,
+      "parentUserDeviceId": 4001591,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 27,
+      "sortRoom": 5,
+      "device": {
+        "classId": 8,
+        "cateType": "Curtains",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 423,
+          "typeName": "窗帘面板",
+          "icon": "/upload/cdn/images/20210121/16112191458461.png",
+          "sort": 182016,
+          "isVisible": true,
+          "innerType": "curtain_panel",
+          "productId": "3027",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "Pause",
+            "TurnOnOff"
+          ],
+          "extension": {
+            "ui_DeviceControlType": "Curtain_Panel",
+            "ui_ButtonMore": true,
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Curtains",
+          "iconList": [
+            {
+              "iconId": 47,
+              "icon": "ic_com_lib_dev_curtain_sheercurtains_nor_m",
+              "deviceName": "双路窗帘面板",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 334,
+              "icon": "ic_com_lib_dev_curtain_curtain",
+              "weight": 10,
+              "path": "/upload/icon2/"
+            },
+            {
+              "iconId": 286,
+              "icon": "ic_com_lib_dev_curtain_rollerblind",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885892,
+        "deviceMac": "02:00:00:00:00:08:E5:A9",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000050$1",
+        "isOnline": true,
+        "updateTime": 1797931231592,
+        "extension": {
+          "operationMode": 2,
+          "current": {
+            "operationMode": 2,
+            "updateTime": 1797931231592,
+            "nodeId": "1",
+            "epType": "KONKE_ZIGBEE_CHOPIN_CURTAIN_CUSTOM"
+          },
+          "times": {
+            "operationMode": 1797931231592,
+            "isOnline": 1727621646095,
+            "epType": 1797931231592
+          },
+          "nodeId": "1"
+        },
+        "currentVersion": "0.3.1"
+      },
+      "originProductId": "3027",
+      "UDID": "0000000000000051$1"
+    },
+    {
+      "userDeviceId": 4001591,
+      "deviceName": "双路窗帘面板",
+      "state": true,
+      "master": true,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 26,
+      "device": {
+        "classId": 8,
+        "cateType": "Curtains",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 423,
+          "typeName": "窗帘面板",
+          "icon": "/upload/cdn/images/20210121/16112191458461.png",
+          "sort": 182016,
+          "isVisible": true,
+          "innerType": "curtain_panel",
+          "productId": "3027",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "Pause",
+            "TurnOnOff"
+          ],
+          "extension": {
+            "ui_DeviceControlType": "Curtain_Panel",
+            "ui_ButtonMore": true,
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Curtains",
+          "iconList": [
+            {
+              "iconId": 47,
+              "icon": "ic_com_lib_dev_curtain_sheercurtains_nor_m",
+              "deviceName": "双路窗帘面板",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 334,
+              "icon": "ic_com_lib_dev_curtain_curtain",
+              "weight": 10,
+              "path": "/upload/icon2/"
+            },
+            {
+              "iconId": 286,
+              "icon": "ic_com_lib_dev_curtain_rollerblind",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885892,
+        "deviceMac": "02:00:00:00:00:08:E5:A9",
+        "createTime": 1713848053000,
+        "activationTime": 1713848053000
+      },
+      "childDevice": [],
+      "childCount": 2,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "0000000000000052",
+        "isOnline": true,
+        "updateTime": 1727621646103,
+        "extension": {
+          "times": {
+            "isOnline": 1727621646095
+          },
+          "current": {
+            "productId": 3027,
+            "hardwareV": "0.2.0",
+            "hardwareVersion": "0.3.1",
+            "updateTime": 1727621646103,
+            "mac": "02:00:00:00:00:08:E5:A9"
+          },
+          "productId": 3027,
+          "hardwareV": "0.2.0",
+          "hardwareVersion": "0.3.1",
+          "mac": "02:00:00:00:00:08:E5:A9"
+        },
+        "currentVersion": "0.3.1"
+      },
+      "originProductId": "3027",
+      "UDID": "0000000000000053"
+    },
+    {
+      "userDeviceId": 4001590,
+      "deviceName": "灯带",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001588,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 25,
+      "sortRoom": 0,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885907,
+        "deviceMac": "02:00:00:00:00:01:C9:C7",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570032,
+      "homeName": "我的家",
+      "roomName": "主卫",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000054$2",
+        "isOnline": true,
+        "updateTime": 1797808041938,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797808041938,
+            "nodeId": "2",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797808041938,
+            "isOnline": 1786010943368,
+            "epType": 1797808041938
+          },
+          "nodeId": "2"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "0000000000000055$2"
+    },
+    {
+      "userDeviceId": 4001589,
+      "deviceName": "筒灯",
+      "state": true,
+      "nodeId": "1",
+      "master": false,
+      "parentUserDeviceId": 4001588,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 24,
+      "sortRoom": 0,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885907,
+        "deviceMac": "02:00:00:00:00:01:C9:C7",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570032,
+      "homeName": "我的家",
+      "roomName": "主卫",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000056$1",
+        "isOnline": true,
+        "updateTime": 1797980839626,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797980839626,
+            "nodeId": "1",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797980839626,
+            "isOnline": 1786010943369,
+            "epType": 1797980839626
+          },
+          "nodeId": "1"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "0000000000000057$1"
+    },
+    {
+      "userDeviceId": 4001588,
+      "deviceName": "双路灯控",
+      "state": true,
+      "master": true,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 23,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885907,
+        "deviceMac": "02:00:00:00:00:01:C9:C7",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 2,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "0000000000000058",
+        "isOnline": true,
+        "updateTime": 1786010943369,
+        "extension": {
+          "times": {
+            "isOnline": 1786010943369
+          },
+          "current": {
+            "productId": 3023,
+            "hardwareV": "0.4.0",
+            "hardwareVersion": "0.1.8",
+            "updateTime": 1786010943360,
+            "mac": "02:00:00:00:00:01:C9:C7"
+          },
+          "productId": 3023,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "mac": "02:00:00:00:00:01:C9:C7"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "0000000000000059"
+    },
+    {
+      "userDeviceId": 4001587,
+      "deviceName": "客厅空调",
+      "state": true,
+      "nodeId": "5",
+      "master": false,
+      "parentUserDeviceId": 4001582,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 22,
+      "sortRoom": 4,
+      "device": {
+        "classId": 6,
+        "cateType": "AirCondition",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 12,
+          "typeId": 627,
+          "typeName": "空调",
+          "icon": "/upload/cdn/images/20220831/16619102668911.png",
+          "sort": 0,
+          "isVisible": true,
+          "innerType": "fan_coil",
+          "productId": "virtual_AC_3061",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "SetFunction",
+            "SetTemperature",
+            "SetWindSpeed",
+            "SetMode",
+            "SetLock",
+            "SetSwing",
+            "QueryChildLockState",
+            "TurnOnOff",
+            "SetStrainerState",
+            "AdjustUpTemperature",
+            "AdjustDownTemperature",
+            "AdjustUpWindSpeed",
+            "AdjustDownWindSpeed"
+          ],
+          "extension": {
+            "ui_SupportMinTemperature": 20,
+            "ui_BoxActionType": "Air_Conditioner",
+            "ui_SupportMaxTemperature": 30,
+            "ui_SupportWindSpeedList": "0,2,3,4",
+            "ui_SupportModeList": "1,2,3,4"
+          },
+          "cateType": "AirCondition",
+          "iconList": [],
+          "iconList2": [
+            {
+              "iconId": 431,
+              "icon": "ic_com_lib_dev_adjustpanel_air_conditional",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 1175826,
+        "deviceMac": "02:00:00:00:00:09:9A:B6$5",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000005A$5",
+        "isOnline": true,
+        "updateTime": -1,
+        "extension": {
+          "turnOnOff": false,
+          "currentTemperature": "32",
+          "times": {
+            "isOnline": 1798015151083
+          },
+          "parentProductId": "3061",
+          "workMode": 1,
+          "temperature": "27",
+          "isOnline": true,
+          "windSpeed": 0,
+          "nodeId": 5
+        }
+      },
+      "originProductId": "3061",
+      "UDID": "000000000000005B$5"
+    },
+    {
+      "userDeviceId": 4001586,
+      "deviceName": "儿童房空调",
+      "state": true,
+      "nodeId": "4",
+      "master": false,
+      "parentUserDeviceId": 4001582,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 21,
+      "sortRoom": 0,
+      "device": {
+        "classId": 6,
+        "cateType": "AirCondition",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 12,
+          "typeId": 627,
+          "typeName": "空调",
+          "icon": "/upload/cdn/images/20220831/16619102668911.png",
+          "sort": 0,
+          "isVisible": true,
+          "innerType": "fan_coil",
+          "productId": "virtual_AC_3061",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "SetFunction",
+            "SetTemperature",
+            "SetWindSpeed",
+            "SetMode",
+            "SetLock",
+            "SetSwing",
+            "QueryChildLockState",
+            "TurnOnOff",
+            "SetStrainerState",
+            "AdjustUpTemperature",
+            "AdjustDownTemperature",
+            "AdjustUpWindSpeed",
+            "AdjustDownWindSpeed"
+          ],
+          "extension": {
+            "ui_SupportMinTemperature": 20,
+            "ui_BoxActionType": "Air_Conditioner",
+            "ui_SupportMaxTemperature": 30,
+            "ui_SupportWindSpeedList": "0,2,3,4",
+            "ui_SupportModeList": "1,2,3,4"
+          },
+          "cateType": "AirCondition",
+          "iconList": [],
+          "iconList2": [
+            {
+              "iconId": 431,
+              "icon": "ic_com_lib_dev_adjustpanel_air_conditional",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 1175823,
+        "deviceMac": "02:00:00:00:00:09:9A:B6$4",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570033,
+      "homeName": "我的家",
+      "roomName": "儿童房",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000005C$4",
+        "isOnline": true,
+        "updateTime": -1,
+        "extension": {
+          "turnOnOff": false,
+          "currentTemperature": "31",
+          "times": {
+            "isOnline": 1798014920337
+          },
+          "parentProductId": "3061",
+          "workMode": 1,
+          "temperature": "27",
+          "isOnline": true,
+          "windSpeed": 0,
+          "nodeId": 4
+        }
+      },
+      "originProductId": "3061",
+      "UDID": "000000000000005D$4"
+    },
+    {
+      "userDeviceId": 4001585,
+      "deviceName": "主卧空调",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001582,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 20,
+      "sortRoom": 10,
+      "device": {
+        "classId": 6,
+        "cateType": "AirCondition",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 12,
+          "typeId": 627,
+          "typeName": "空调",
+          "icon": "/upload/cdn/images/20220831/16619102668911.png",
+          "sort": 0,
+          "isVisible": true,
+          "innerType": "fan_coil",
+          "productId": "virtual_AC_3061",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "SetFunction",
+            "SetTemperature",
+            "SetWindSpeed",
+            "SetMode",
+            "SetLock",
+            "SetSwing",
+            "QueryChildLockState",
+            "TurnOnOff",
+            "SetStrainerState",
+            "AdjustUpTemperature",
+            "AdjustDownTemperature",
+            "AdjustUpWindSpeed",
+            "AdjustDownWindSpeed"
+          ],
+          "extension": {
+            "ui_SupportMinTemperature": 20,
+            "ui_BoxActionType": "Air_Conditioner",
+            "ui_SupportMaxTemperature": 30,
+            "ui_SupportWindSpeedList": "0,2,3,4",
+            "ui_SupportModeList": "1,2,3,4"
+          },
+          "cateType": "AirCondition",
+          "iconList": [],
+          "iconList2": [
+            {
+              "iconId": 431,
+              "icon": "ic_com_lib_dev_adjustpanel_air_conditional",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 1175801,
+        "deviceMac": "02:00:00:00:00:09:9A:B6$2",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570031,
+      "homeName": "我的家",
+      "roomName": "主卧",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000005E$2",
+        "isOnline": true,
+        "updateTime": -1,
+        "extension": {
+          "turnOnOff": false,
+          "currentTemperature": "33",
+          "times": {
+            "isOnline": 1798015147847
+          },
+          "parentProductId": "3061",
+          "workMode": 1,
+          "temperature": "27",
+          "isOnline": true,
+          "windSpeed": 2,
+          "nodeId": 2
+        }
+      },
+      "originProductId": "3061",
+      "UDID": "000000000000005F$2"
+    },
+    {
+      "userDeviceId": 4001584,
+      "deviceName": "次卧空调",
+      "state": true,
+      "nodeId": "6",
+      "master": false,
+      "parentUserDeviceId": 4001582,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 19,
+      "sortRoom": 0,
+      "device": {
+        "classId": 6,
+        "cateType": "AirCondition",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 12,
+          "typeId": 627,
+          "typeName": "空调",
+          "icon": "/upload/cdn/images/20220831/16619102668911.png",
+          "sort": 0,
+          "isVisible": true,
+          "innerType": "fan_coil",
+          "productId": "virtual_AC_3061",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "SetFunction",
+            "SetTemperature",
+            "SetWindSpeed",
+            "SetMode",
+            "SetLock",
+            "SetSwing",
+            "QueryChildLockState",
+            "TurnOnOff",
+            "SetStrainerState",
+            "AdjustUpTemperature",
+            "AdjustDownTemperature",
+            "AdjustUpWindSpeed",
+            "AdjustDownWindSpeed"
+          ],
+          "extension": {
+            "ui_SupportMinTemperature": 20,
+            "ui_BoxActionType": "Air_Conditioner",
+            "ui_SupportMaxTemperature": 30,
+            "ui_SupportWindSpeedList": "0,2,3,4",
+            "ui_SupportModeList": "1,2,3,4"
+          },
+          "cateType": "AirCondition",
+          "iconList": [],
+          "iconList2": [
+            {
+              "iconId": 431,
+              "icon": "ic_com_lib_dev_adjustpanel_air_conditional",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 1175833,
+        "deviceMac": "02:00:00:00:00:09:9A:B6$6",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570028,
+      "homeName": "我的家",
+      "roomName": "次卧",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000060$6",
+        "isOnline": true,
+        "updateTime": -1,
+        "extension": {
+          "turnOnOff": false,
+          "currentTemperature": "30",
+          "times": {
+            "isOnline": 1798015148836
+          },
+          "parentProductId": "3061",
+          "workMode": 1,
+          "temperature": "27",
+          "isOnline": true,
+          "windSpeed": 0,
+          "nodeId": 6
+        }
+      },
+      "originProductId": "3061",
+      "UDID": "0000000000000061$6"
+    },
+    {
+      "userDeviceId": 4001583,
+      "deviceName": "功能间空调",
+      "state": true,
+      "nodeId": "3",
+      "master": false,
+      "parentUserDeviceId": 4001582,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 18,
+      "sortRoom": 0,
+      "device": {
+        "classId": 6,
+        "cateType": "AirCondition",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 12,
+          "typeId": 627,
+          "typeName": "空调",
+          "icon": "/upload/cdn/images/20220831/16619102668911.png",
+          "sort": 0,
+          "isVisible": true,
+          "innerType": "fan_coil",
+          "productId": "virtual_AC_3061",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "SetFunction",
+            "SetTemperature",
+            "SetWindSpeed",
+            "SetMode",
+            "SetLock",
+            "SetSwing",
+            "QueryChildLockState",
+            "TurnOnOff",
+            "SetStrainerState",
+            "AdjustUpTemperature",
+            "AdjustDownTemperature",
+            "AdjustUpWindSpeed",
+            "AdjustDownWindSpeed"
+          ],
+          "extension": {
+            "ui_SupportMinTemperature": 20,
+            "ui_BoxActionType": "Air_Conditioner",
+            "ui_SupportMaxTemperature": 30,
+            "ui_SupportWindSpeedList": "0,2,3,4",
+            "ui_SupportModeList": "1,2,3,4"
+          },
+          "cateType": "AirCondition",
+          "iconList": [],
+          "iconList2": [
+            {
+              "iconId": 431,
+              "icon": "ic_com_lib_dev_adjustpanel_air_conditional",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 1175806,
+        "deviceMac": "02:00:00:00:00:09:9A:B6$3",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570027,
+      "homeName": "我的家",
+      "roomName": "多功能区",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000062$3",
+        "isOnline": true,
+        "updateTime": -1,
+        "extension": {
+          "turnOnOff": false,
+          "currentTemperature": "28",
+          "times": {
+            "isOnline": 1798015150679
+          },
+          "parentProductId": "3061",
+          "workMode": 0,
+          "temperature": "26",
+          "isOnline": true,
+          "windSpeed": 4,
+          "nodeId": 3
+        }
+      },
+      "originProductId": "3061",
+      "UDID": "0000000000000063$3"
+    },
+    {
+      "userDeviceId": 4001582,
+      "deviceName": "空调网关",
+      "state": true,
+      "master": false,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 17,
+      "sortRoom": 3,
+      "device": {
+        "classId": 6,
+        "cateType": "AirConditionManager",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 13,
+          "typeId": 425,
+          "typeName": "空调网关",
+          "icon": "/upload/cdn/images/20210121/16112195003081.png",
+          "sort": 171920,
+          "isVisible": true,
+          "innerType": "central_air_controller",
+          "productId": "3061",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "SetTemperature",
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff",
+            "SetWindSpeed",
+            "AdjustUpTemperature",
+            "AdjustDownTemperature",
+            "SetSwing",
+            "SetLock",
+            "SetStrainerState",
+            "SetWindMode",
+            "SetMode",
+            "SetFunction",
+            "Testing"
+          ],
+          "extension": {
+            "ui_SupportMinTemperature": 20,
+            "ui_BoxActionType": "Central_Controller",
+            "ui_SupportMaxTemperature": 30,
+            "ui_childDeviceTypeId": 627,
+            "ui_SupportWindSpeedList": "0,2,3,4",
+            "ui_SupportModeList": "1,2,3,4"
+          },
+          "cateType": "AirConditionManager",
+          "iconList": [
+            {
+              "iconId": 190,
+              "icon": "ic_com_lib_dev_multi_function_panel_airconditional_nor",
+              "deviceName": "空调网关",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 99,
+              "icon": "ic_com_lib_dev_air_switch_controller",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 882988,
+        "deviceMac": "02:00:00:00:00:09:9A:B6",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 5,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000064",
+        "isOnline": true,
+        "updateTime": 1798015162447,
+        "extension": {
+          "productId": 3061,
+          "onlineStatus": 1,
+          "isOnline": true,
+          "hardwareV": "0.0.0",
+          "nodeList": [
+            {
+              "nodeId": 5,
+              "turnOnOff": false,
+              "workMode": 1,
+              "windSpeed": 0,
+              "temperature": "27",
+              "currentTemperature": "32",
+              "isOnline": true,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 4,
+              "turnOnOff": false,
+              "workMode": 1,
+              "windSpeed": 0,
+              "temperature": "27",
+              "currentTemperature": "31",
+              "isOnline": true,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 2,
+              "turnOnOff": false,
+              "workMode": 1,
+              "windSpeed": 2,
+              "temperature": "27",
+              "currentTemperature": "33",
+              "isOnline": true,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 6,
+              "turnOnOff": false,
+              "workMode": 1,
+              "windSpeed": 0,
+              "temperature": "27",
+              "currentTemperature": "30",
+              "isOnline": true,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 3,
+              "turnOnOff": false,
+              "workMode": 0,
+              "windSpeed": 4,
+              "temperature": "26",
+              "currentTemperature": "28",
+              "isOnline": true,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 48,
+              "turnOnOff": false,
+              "workMode": 5,
+              "windSpeed": 6,
+              "temperature": "0.0",
+              "currentTemperature": "0.0",
+              "isOnline": false,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 49,
+              "turnOnOff": false,
+              "workMode": 5,
+              "windSpeed": 6,
+              "temperature": "0.0",
+              "currentTemperature": "0.0",
+              "isOnline": false,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 46,
+              "turnOnOff": false,
+              "workMode": 3,
+              "windSpeed": 2,
+              "temperature": "25.7",
+              "currentTemperature": "691.2",
+              "isOnline": false,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 27,
+              "turnOnOff": false,
+              "workMode": 5,
+              "windSpeed": 6,
+              "temperature": "0.0",
+              "currentTemperature": "0.0",
+              "isOnline": false,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 37,
+              "turnOnOff": false,
+              "workMode": 5,
+              "windSpeed": 6,
+              "temperature": "0.0",
+              "currentTemperature": "0.0",
+              "isOnline": false,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 47,
+              "turnOnOff": false,
+              "workMode": 3,
+              "windSpeed": 2,
+              "temperature": "25.7",
+              "currentTemperature": "716.8",
+              "isOnline": false,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 28,
+              "turnOnOff": false,
+              "workMode": 5,
+              "windSpeed": 6,
+              "temperature": "0.0",
+              "currentTemperature": "0.0",
+              "isOnline": false,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 31,
+              "turnOnOff": false,
+              "workMode": 5,
+              "windSpeed": 6,
+              "temperature": "0.0",
+              "currentTemperature": "0.0",
+              "isOnline": false,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 32,
+              "turnOnOff": false,
+              "workMode": 5,
+              "windSpeed": 6,
+              "temperature": "0.0",
+              "currentTemperature": "0.0",
+              "isOnline": false,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 33,
+              "turnOnOff": false,
+              "workMode": 5,
+              "windSpeed": 6,
+              "temperature": "0.0",
+              "currentTemperature": "0.0",
+              "isOnline": false,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 18,
+              "turnOnOff": false,
+              "workMode": 5,
+              "windSpeed": 6,
+              "temperature": "0.0",
+              "currentTemperature": "0.0",
+              "isOnline": false,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 30,
+              "turnOnOff": false,
+              "workMode": 5,
+              "windSpeed": 6,
+              "temperature": "0.0",
+              "currentTemperature": "0.0",
+              "isOnline": false,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 29,
+              "turnOnOff": false,
+              "workMode": 5,
+              "windSpeed": 6,
+              "temperature": "0.0",
+              "currentTemperature": "0.0",
+              "isOnline": false,
+              "parentProductId": "3061"
+            },
+            {
+              "nodeId": 44,
+              "turnOnOff": false,
+              "workMode": 5,
+              "windSpeed": 6,
+              "temperature": "0.0",
+              "currentTemperature": "0.0",
+              "isOnline": false,
+              "parentProductId": "3061"
+            }
+          ],
+          "version": "3.0.2",
+          "mac": "02:00:00:00:00:09:9A:B6",
+          "CombineDeviceFlag": 1,
+          "current": {
+            "updateTime": 1798015162447,
+            "nodeList": [
+              {
+                "nodeId": 6,
+                "turnOnOff": false,
+                "workMode": 1,
+                "windSpeed": 0,
+                "temperature": "27",
+                "currentTemperature": "30",
+                "parentProductId": "3061"
+              }
+            ],
+            "epType": "KONKE_NET_CENTRAL_AC_IndoorUnit"
+          },
+          "times": {
+            "isOnline": 1798015159218,
+            "epType": 1798015162447
+          },
+          "EpTotal": 20,
+          "hardwareVersion": "3.0.2",
+          "status": 1
+        },
+        "currentVersion": "3.0.2"
+      },
+      "originProductId": "3061",
+      "UDID": "0000000000000065"
+    },
+    {
+      "userDeviceId": 4001581,
+      "deviceName": "筒灯",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001579,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 16,
+      "sortRoom": 0,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885903,
+        "deviceMac": "02:00:00:00:00:01:9D:5E",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570028,
+      "homeName": "我的家",
+      "roomName": "次卧",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000066$2",
+        "isOnline": true,
+        "updateTime": 1797949425613,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797949425613,
+            "nodeId": "2",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797949425613,
+            "isOnline": 1787440041384,
+            "epType": 1797949425613
+          },
+          "nodeId": "2"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "0000000000000067$2"
+    },
+    {
+      "userDeviceId": 4001580,
+      "deviceName": "主灯",
+      "state": true,
+      "nodeId": "1",
+      "master": false,
+      "parentUserDeviceId": 4001579,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 15,
+      "sortRoom": 0,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885903,
+        "deviceMac": "02:00:00:00:00:01:9D:5E",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570028,
+      "homeName": "我的家",
+      "roomName": "次卧",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000068$1",
+        "isOnline": true,
+        "updateTime": 1797980914424,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797980914424,
+            "nodeId": "1",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797980914424,
+            "isOnline": 1787440041385,
+            "epType": 1797980914424
+          },
+          "nodeId": "1"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "0000000000000069$1"
+    },
+    {
+      "userDeviceId": 4001579,
+      "deviceName": "双路灯控",
+      "state": true,
+      "master": true,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 14,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885903,
+        "deviceMac": "02:00:00:00:00:01:9D:5E",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 2,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "000000000000006A",
+        "isOnline": true,
+        "updateTime": 1787440041407,
+        "extension": {
+          "times": {
+            "isOnline": 1787440041386
+          },
+          "current": {
+            "productId": 3023,
+            "hardwareV": "0.4.0",
+            "hardwareVersion": "0.1.8",
+            "updateTime": 1787440041407,
+            "mac": "02:00:00:00:00:01:9D:5E"
+          },
+          "productId": 3023,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "mac": "02:00:00:00:00:01:9D:5E"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "000000000000006B"
+    },
+    {
+      "userDeviceId": 4001578,
+      "deviceName": "筒灯",
+      "state": true,
+      "master": false,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 13,
+      "sortRoom": 0,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 383,
+          "typeName": "肖邦系列",
+          "icon": "/upload/cdn/images/20210121/16112152983631.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3022",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 52,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "单路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 124,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885885,
+        "deviceMac": "02:00:00:00:00:0A:05:8D",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570026,
+      "homeName": "我的家",
+      "roomName": "厨房",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000006C",
+        "isOnline": true,
+        "updateTime": 1797980380220,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797980380220,
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797980380220,
+            "isOnline": 1745411347960,
+            "epType": 1797980380220
+          },
+          "productId": 3022,
+          "isOnline": true,
+          "hardwareVersion": "0.1.8",
+          "hardwareV": "0.4.0",
+          "mac": "02:00:00:00:00:0A:05:8D"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3022",
+      "UDID": "000000000000006D"
+    },
+    {
+      "userDeviceId": 4001577,
+      "deviceName": "布帘",
+      "state": true,
+      "master": false,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 12,
+      "sortRoom": 3,
+      "device": {
+        "classId": 13,
+        "cateType": "CurtainsMotor",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 48,
+          "typeId": 298,
+          "typeName": "威刚电动窗帘",
+          "icon": "/upload/cdn/images/20210121/16112053318281.png",
+          "sort": 112019,
+          "isVisible": true,
+          "innerType": "curtain_motor",
+          "productId": "3068",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "Pause",
+            "SetPosition",
+            "TurnOnOff",
+            "SetLimitedPoint",
+            "SetReverse",
+            "SetFunction"
+          ],
+          "extension": {
+            "ui_DeviceControlType": "Curtain_Motor",
+            "ui_ButtonMore": true,
+            "ui_BoxActionType": "Curtain_Motor"
+          },
+          "cateType": "CurtainsMotor",
+          "iconList": [
+            {
+              "iconId": 125,
+              "icon": "ic_com_lib_dev_curtain_sheercurtains_nor_m",
+              "deviceName": "威刚电动窗帘",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 321,
+              "icon": "ic_com_lib_dev_curtain_curtain",
+              "weight": 10,
+              "path": "/upload/icon2/"
+            },
+            {
+              "iconId": 298,
+              "icon": "ic_com_lib_dev_curtain_rollerblind",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885909,
+        "deviceMac": "02:00:00:00:00:06:1C:4A",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570031,
+      "homeName": "我的家",
+      "roomName": "主卧",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000006E",
+        "isOnline": true,
+        "updateTime": 1791384451188,
+        "extension": {
+          "operationMode": 0,
+          "current": {
+            "operationMode": 0,
+            "updateTime": 1791384451188
+          },
+          "times": {
+            "operationMode": 1791384451188,
+            "isOnline": 1777983188988,
+            "epType": 1788456869798
+          },
+          "workMode": 0,
+          "productId": 3068,
+          "routeState": 1,
+          "isOnline": true,
+          "hardwareVersion": "0.0.2",
+          "hardwareV": "0.0.1",
+          "position": 0,
+          "mac": "02:00:00:00:00:06:1C:4A"
+        },
+        "currentVersion": "0.0.2"
+      },
+      "originProductId": "3068",
+      "UDID": "000000000000006F"
+    },
+    {
+      "userDeviceId": 4001576,
+      "deviceName": "环境检测面板",
+      "state": true,
+      "master": false,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 11,
+      "sortRoom": 2,
+      "device": {
+        "classId": 7,
+        "cateType": "Sensor",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 64,
+          "typeId": 659,
+          "typeName": "环境检测面板",
+          "icon": "/upload/cdn/images/20230707/16886927880971.png",
+          "sort": 0,
+          "isVisible": true,
+          "innerType": "sensor_environment_multifunction",
+          "productId": "3084",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "Testing"
+          ],
+          "extension": {
+            "ui_BoxActionType": "Sensor_Environment_Multi",
+            "ui_wheneverPageDetail": true
+          },
+          "cateType": "Sensor",
+          "iconList": [],
+          "iconList2": [
+            {
+              "iconId": 459,
+              "icon": "ic_com_lib_dev_environmental_taster",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885902,
+        "deviceMac": "02:00:00:00:00:0B:68:E7",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000070",
+        "isOnline": true,
+        "updateTime": 1798015205576,
+        "extension": {
+          "current": {
+            "illuminance": 69,
+            "updateTime": 1798015205576,
+            "epType": "KONKE_ZIGBEE_ILLUMSENSOR"
+          },
+          "times": {
+            "illuminance": 1798015205576,
+            "PM25": 1798015129097,
+            "co2": 1798013999099,
+            "PM10": 1798015113281,
+            "humidity": 1798014523225,
+            "epType": 1798015205576
+          },
+          "illuminance": 69,
+          "PM25": 5,
+          "co2": 401.0,
+          "temperature": 30.3,
+          "PM10": 12,
+          "humidity": 28.0,
+          "isOnline": true,
+          "hardwareVersion": "0.0.0"
+        },
+        "currentVersion": "0.0.0"
+      },
+      "originProductId": "3084",
+      "UDID": "0000000000000071"
+    },
+    {
+      "userDeviceId": 4001575,
+      "deviceName": "纱帘",
+      "state": true,
+      "master": false,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 10,
+      "sortRoom": 1,
+      "device": {
+        "classId": 13,
+        "cateType": "CurtainsMotor",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 48,
+          "typeId": 298,
+          "typeName": "威刚电动窗帘",
+          "icon": "/upload/cdn/images/20210121/16112053318281.png",
+          "sort": 112019,
+          "isVisible": true,
+          "innerType": "curtain_motor",
+          "productId": "3068",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "Pause",
+            "SetPosition",
+            "TurnOnOff",
+            "SetLimitedPoint",
+            "SetReverse",
+            "SetFunction"
+          ],
+          "extension": {
+            "ui_DeviceControlType": "Curtain_Motor",
+            "ui_ButtonMore": true,
+            "ui_BoxActionType": "Curtain_Motor"
+          },
+          "cateType": "CurtainsMotor",
+          "iconList": [
+            {
+              "iconId": 125,
+              "icon": "ic_com_lib_dev_curtain_sheercurtains_nor_m",
+              "deviceName": "威刚电动窗帘",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 321,
+              "icon": "ic_com_lib_dev_curtain_curtain",
+              "weight": 10,
+              "path": "/upload/icon2/"
+            },
+            {
+              "iconId": 298,
+              "icon": "ic_com_lib_dev_curtain_rollerblind",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885900,
+        "deviceMac": "02:00:00:00:00:0C:FF:AD",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570034,
+      "homeName": "我的家",
+      "roomName": "客厅",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000072",
+        "isOnline": true,
+        "updateTime": 1797931232699,
+        "extension": {
+          "operationMode": 1,
+          "current": {
+            "operationMode": 2,
+            "updateTime": 1797931232699
+          },
+          "times": {
+            "operationMode": 1797931232699,
+            "isOnline": 1777983168252,
+            "epType": 1792599655644
+          },
+          "workMode": 0,
+          "productId": 3068,
+          "routeState": 1,
+          "isOnline": true,
+          "hardwareVersion": "0.0.2",
+          "hardwareV": "0.0.1",
+          "position": 100,
+          "mac": "02:00:00:00:00:0C:FF:AD"
+        },
+        "currentVersion": "0.0.2"
+      },
+      "originProductId": "3068",
+      "UDID": "0000000000000073"
+    },
+    {
+      "userDeviceId": 4001574,
+      "deviceName": "纱帘开",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001572,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 9,
+      "sortRoom": 2,
+      "device": {
+        "classId": 8,
+        "cateType": "Curtains",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 423,
+          "typeName": "窗帘面板",
+          "icon": "/upload/cdn/images/20210121/16112191458461.png",
+          "sort": 182016,
+          "isVisible": true,
+          "innerType": "curtain_panel",
+          "productId": "3027",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "Pause",
+            "TurnOnOff"
+          ],
+          "extension": {
+            "ui_DeviceControlType": "Curtain_Panel",
+            "ui_ButtonMore": true,
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Curtains",
+          "iconList": [
+            {
+              "iconId": 47,
+              "icon": "ic_com_lib_dev_curtain_sheercurtains_nor_m",
+              "deviceName": "双路窗帘面板",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 334,
+              "icon": "ic_com_lib_dev_curtain_curtain",
+              "weight": 10,
+              "path": "/upload/icon2/"
+            },
+            {
+              "iconId": 286,
+              "icon": "ic_com_lib_dev_curtain_rollerblind",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885908,
+        "deviceMac": "02:00:00:00:00:0D:88:D9",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570031,
+      "homeName": "我的家",
+      "roomName": "主卧",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000074$2",
+        "isOnline": true,
+        "updateTime": 1795451168183,
+        "extension": {
+          "operationMode": 2,
+          "current": {
+            "operationMode": 2,
+            "updateTime": 1795451168183,
+            "nodeId": "2",
+            "epType": "KONKE_ZIGBEE_CHOPIN_CURTAIN_CUSTOM"
+          },
+          "times": {
+            "operationMode": 1795451168183,
+            "isOnline": 1784744538169,
+            "epType": 1795451168183
+          },
+          "nodeId": "2"
+        },
+        "currentVersion": "0.3.1"
+      },
+      "originProductId": "3027",
+      "UDID": "0000000000000075$2"
+    },
+    {
+      "userDeviceId": 4001573,
+      "deviceName": "布帘",
+      "state": true,
+      "nodeId": "1",
+      "master": false,
+      "parentUserDeviceId": 4001572,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 8,
+      "sortRoom": 1,
+      "device": {
+        "classId": 8,
+        "cateType": "Curtains",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 423,
+          "typeName": "窗帘面板",
+          "icon": "/upload/cdn/images/20210121/16112191458461.png",
+          "sort": 182016,
+          "isVisible": true,
+          "innerType": "curtain_panel",
+          "productId": "3027",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "Pause",
+            "TurnOnOff"
+          ],
+          "extension": {
+            "ui_DeviceControlType": "Curtain_Panel",
+            "ui_ButtonMore": true,
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Curtains",
+          "iconList": [
+            {
+              "iconId": 47,
+              "icon": "ic_com_lib_dev_curtain_sheercurtains_nor_m",
+              "deviceName": "双路窗帘面板",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 334,
+              "icon": "ic_com_lib_dev_curtain_curtain",
+              "weight": 10,
+              "path": "/upload/icon2/"
+            },
+            {
+              "iconId": 286,
+              "icon": "ic_com_lib_dev_curtain_rollerblind",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885908,
+        "deviceMac": "02:00:00:00:00:0D:88:D9",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570031,
+      "homeName": "我的家",
+      "roomName": "主卧",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "0000000000000076$1",
+        "isOnline": true,
+        "updateTime": 1791384395907,
+        "extension": {
+          "operationMode": 2,
+          "current": {
+            "operationMode": 2,
+            "updateTime": 1791384395907,
+            "nodeId": "1",
+            "epType": "KONKE_ZIGBEE_CHOPIN_CURTAIN_CUSTOM"
+          },
+          "times": {
+            "operationMode": 1791384395907,
+            "isOnline": 1784744538169,
+            "epType": 1791384395907
+          },
+          "nodeId": "1"
+        },
+        "currentVersion": "0.3.1"
+      },
+      "originProductId": "3027",
+      "UDID": "0000000000000077$1"
+    },
+    {
+      "userDeviceId": 4001572,
+      "deviceName": "双路窗帘面板",
+      "state": true,
+      "master": true,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 7,
+      "device": {
+        "classId": 8,
+        "cateType": "Curtains",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 423,
+          "typeName": "窗帘面板",
+          "icon": "/upload/cdn/images/20210121/16112191458461.png",
+          "sort": 182016,
+          "isVisible": true,
+          "innerType": "curtain_panel",
+          "productId": "3027",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOn",
+            "TurnOff",
+            "Pause",
+            "TurnOnOff"
+          ],
+          "extension": {
+            "ui_DeviceControlType": "Curtain_Panel",
+            "ui_ButtonMore": true,
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Curtains",
+          "iconList": [
+            {
+              "iconId": 47,
+              "icon": "ic_com_lib_dev_curtain_sheercurtains_nor_m",
+              "deviceName": "双路窗帘面板",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 334,
+              "icon": "ic_com_lib_dev_curtain_curtain",
+              "weight": 10,
+              "path": "/upload/icon2/"
+            },
+            {
+              "iconId": 286,
+              "icon": "ic_com_lib_dev_curtain_rollerblind",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885908,
+        "deviceMac": "02:00:00:00:00:0D:88:D9",
+        "createTime": 1713848052000,
+        "activationTime": 1713848052000
+      },
+      "childDevice": [],
+      "childCount": 2,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "0000000000000078",
+        "isOnline": true,
+        "updateTime": 1784744538170,
+        "extension": {
+          "times": {
+            "isOnline": 1784744538170
+          },
+          "current": {
+            "productId": 3027,
+            "hardwareV": "0.2.0",
+            "hardwareVersion": "0.3.1",
+            "updateTime": 1784744538157,
+            "mac": "02:00:00:00:00:0D:88:D9"
+          },
+          "productId": 3027,
+          "hardwareV": "0.2.0",
+          "hardwareVersion": "0.3.1",
+          "mac": "02:00:00:00:00:0D:88:D9"
+        },
+        "currentVersion": "0.3.1"
+      },
+      "originProductId": "3027",
+      "UDID": "0000000000000079"
+    },
+    {
+      "userDeviceId": 4001571,
+      "deviceName": "筒灯",
+      "icon": "ic_com_lib_dev_light_light",
+      "state": true,
+      "nodeId": "2",
+      "master": false,
+      "parentUserDeviceId": 4001569,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 66,
+      "sortRoom": 0,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885886,
+        "deviceMac": "02:00:00:00:00:01:C3:EF",
+        "createTime": 1778111581000,
+        "activationTime": 1778111581000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570027,
+      "homeName": "我的家",
+      "roomName": "多功能区",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000007A$2",
+        "isOnline": true,
+        "updateTime": 1797771609564,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797771609564,
+            "nodeId": "2",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797771609564,
+            "isOnline": 1786963857870,
+            "epType": 1797771609564
+          },
+          "nodeId": "2"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "000000000000007B$2"
+    },
+    {
+      "userDeviceId": 4001570,
+      "deviceName": "主灯",
+      "icon": "ic_com_lib_dev_light_light",
+      "state": true,
+      "nodeId": "1",
+      "master": false,
+      "parentUserDeviceId": 4001569,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 65,
+      "sortRoom": 0,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885886,
+        "deviceMac": "02:00:00:00:00:01:C3:EF",
+        "createTime": 1778111581000,
+        "activationTime": 1778111581000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "areaId": 131103,
+      "roomId": 570027,
+      "homeName": "我的家",
+      "roomName": "多功能区",
+      "areaName": "默认",
+      "cache": {
+        "cacheKey": "000000000000007C$1",
+        "isOnline": true,
+        "updateTime": 1797771609003,
+        "extension": {
+          "turnOnOff": false,
+          "current": {
+            "turnOnOff": false,
+            "updateTime": 1797771609003,
+            "nodeId": "1",
+            "epType": "KONKE_ZIGBEE_CHOPIN_LIGHT_PROJECT"
+          },
+          "times": {
+            "turnOnOff": 1797771609003,
+            "isOnline": 1786963857870,
+            "epType": 1797771609003
+          },
+          "nodeId": "1"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "000000000000007D$1"
+    },
+    {
+      "userDeviceId": 4001569,
+      "deviceName": "双路灯控",
+      "state": true,
+      "master": true,
+      "parentUserDeviceId": 4001568,
+      "isVisible": true,
+      "gwId": 4001568,
+      "sort": 64,
+      "device": {
+        "classId": 8,
+        "cateType": "Light",
+        "isHost": false,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 56,
+          "typeId": 390,
+          "typeName": "双路灯控",
+          "icon": "/upload/cdn/images/20211026/16352466751901.png",
+          "sort": 182016,
+          "remoteFirmwareVersion": "0.9.9",
+          "isVisible": true,
+          "innerType": "light_control_panel",
+          "productId": "3023",
+          "isGateway": false,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 2,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "TurnOnOff",
+            "TurnOn",
+            "TurnOff"
+          ],
+          "extension": {
+            "ui_BoxActionType": "turnOnOff"
+          },
+          "cateType": "Light",
+          "iconList": [
+            {
+              "iconId": 51,
+              "icon": "ic_com_lib_dev_light_light_nor_m",
+              "deviceName": "双路灯控",
+              "default": true
+            }
+          ],
+          "iconList2": [
+            {
+              "iconId": 119,
+              "icon": "ic_com_lib_dev_light_light",
+              "weight": 0,
+              "path": "/upload/icon2/"
+            }
+          ]
+        },
+        "deviceId": 885886,
+        "deviceMac": "02:00:00:00:00:01:C3:EF",
+        "createTime": 1778111581000,
+        "activationTime": 1778111581000
+      },
+      "childDevice": [],
+      "childCount": 2,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "000000000000007E",
+        "isOnline": true,
+        "updateTime": 1786963857871,
+        "extension": {
+          "times": {
+            "isOnline": 1786963857871
+          },
+          "current": {
+            "productId": 3023,
+            "hardwareV": "0.4.0",
+            "hardwareVersion": "0.1.8",
+            "updateTime": 1786963857811,
+            "mac": "02:00:00:00:00:01:C3:EF"
+          },
+          "productId": 3023,
+          "hardwareV": "0.4.0",
+          "hardwareVersion": "0.1.8",
+          "mac": "02:00:00:00:00:01:C3:EF"
+        },
+        "currentVersion": "0.1.8"
+      },
+      "originProductId": "3023",
+      "UDID": "000000000000007F"
+    },
+    {
+      "userDeviceId": 4001568,
+      "deviceName": "gw0",
+      "state": true,
+      "master": false,
+      "parentUserDeviceId": 4001566,
+      "isVisible": true,
+      "gwId": 4001566,
+      "sort": 3,
+      "device": {
+        "classId": 1,
+        "cateType": "Gateway",
+        "isHost": false,
+        "isGateway": true,
+        "deviceType": {
+          "cateId": 41,
+          "typeId": 100,
+          "typeName": "嵌入式智慧主机内嵌网关(Z3S)",
+          "sort": 202020,
+          "remoteFirmwareVersion": "",
+          "isVisible": false,
+          "innerType": "host_gateway",
+          "productId": "gateway_6",
+          "isGateway": true,
+          "isHost": false,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "LAN",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "SetDiscoverZigbeeOn",
+            "SetDiscoverZigbeeOff"
+          ],
+          "cateType": "Gateway",
+          "iconList": [],
+          "iconList2": []
+        },
+        "deviceId": 885867,
+        "deviceMac": "02:00:00:00:00:0E:F4:C0",
+        "createTime": 1718814007000,
+        "activationTime": 1718814007000
+      },
+      "childDevice": [],
+      "childCount": 21,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "0000000000000080",
+        "isOnline": true,
+        "updateTime": 1791825637169,
+        "extension": {
+          "times": {
+            "isOnline": 1791825637169
+          },
+          "ip": "127.0.0.1",
+          "isOnline": true,
+          "hardwareVersion": "2.38.1",
+          "language": "zh",
+          "mac": "02:00:00:00:00:0E:F4:C0"
+        },
+        "currentVersion": "2.38.1"
+      },
+      "originProductId": "gateway_6",
+      "UDID": "0000000000000081"
+    },
+    {
+      "userDeviceId": 4001567,
+      "deviceName": "gw1",
+      "state": true,
+      "master": false,
+      "parentUserDeviceId": 4001566,
+      "isVisible": true,
+      "gwId": 4001566,
+      "sort": 2,
+      "device": {
+        "classId": 1,
+        "cateType": "Gateway",
+        "isHost": false,
+        "isGateway": true,
+        "deviceType": {
+          "cateId": 41,
+          "typeId": 518,
+          "typeName": "虚拟智能网关",
+          "sort": 202020,
+          "isVisible": true,
+          "innerType": "host_gateway",
+          "productId": "gateway_101",
+          "isGateway": true,
+          "isHost": false,
+          "isVirtual": true,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "ZigBee",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "SetDiscoverZigbeeOn",
+            "SetDiscoverZigbeeOff"
+          ],
+          "cateType": "Gateway",
+          "iconList": [],
+          "iconList2": []
+        },
+        "deviceId": 885866,
+        "deviceMac": "02:00:00:00:00:0F:FF:EE$0000000000000082",
+        "createTime": 1718814007000,
+        "activationTime": 1718814007000
+      },
+      "childDevice": [],
+      "childCount": 0,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "0000000000000083",
+        "isOnline": true,
+        "updateTime": 1791825637170,
+        "extension": {
+          "times": {
+            "isOnline": 1791825637170
+          },
+          "ip": "127.0.0.1",
+          "isOnline": true,
+          "hardwareVersion": "3.1.18",
+          "mac": "02:00:00:00:00:0F:FF:EE"
+        },
+        "currentVersion": "3.1.18"
+      },
+      "originProductId": "gateway_101",
+      "UDID": "0000000000000084"
+    },
+    {
+      "userDeviceId": 4001566,
+      "deviceName": "卓越主机",
+      "state": true,
+      "master": false,
+      "isVisible": false,
+      "sort": 1,
+      "device": {
+        "classId": 1,
+        "cateType": "Host",
+        "isHost": true,
+        "isGateway": false,
+        "deviceType": {
+          "cateId": 1,
+          "typeId": 282,
+          "typeName": "卓越主机",
+          "icon": "/upload/cdn/images/20210121/16111996096241.png",
+          "sort": 202018,
+          "isVisible": false,
+          "innerType": "host_arm",
+          "productId": "ccu_20",
+          "isGateway": false,
+          "isHost": true,
+          "isVirtual": false,
+          "virtualQuantity": 0,
+          "isInfrared": false,
+          "netType": "LAN",
+          "stateDurationTime": 60,
+          "isSmartK": false,
+          "isBattery": false,
+          "actionList": [
+            "SetArming",
+            "SetNotDisturb",
+            "SetCleanWarning"
+          ],
+          "cateType": "Host",
+          "iconList": [],
+          "iconList2": []
+        },
+        "deviceId": 885865,
+        "deviceSn": "CCU_123456",
+        "deviceMac": "CCU_123456",
+        "createTime": 1713848049000,
+        "activationTime": 1713848049000
+      },
+      "childDevice": [],
+      "childCount": 2,
+      "homeId": 104133,
+      "homeName": "我的家",
+      "cache": {
+        "cacheKey": "0000000000000085",
+        "isOnline": true,
+        "updateTime": 1797980912912,
+        "extension": {
+          "isOnline": true,
+          "RoomIds": [],
+          "language": "zh",
+          "newGw": false,
+          "lanIPAddress": "192.168.1.15",
+          "iotCloudState": 1,
+          "result": "success",
+          "times": {
+            "result": 1797967087565,
+            "ccuId": 1720482477772,
+            "sceneId": 1797980912912,
+            "isOnline": 1791825637166,
+            "gwId": 1719826909171,
+            "gwMac": 1719826909171,
+            "newGw": 1719826909171,
+            "gwLink": 1719826909171
+          },
+          "current": {
+            "sceneId": 1,
+            "updateTime": 1797980912912,
+            "state": "OFF"
+          },
+          "wanIPAddress": "192.168.1.15",
+          "sceneId": 1,
+          "hardwareVersion": "2.77.3",
+          "isHilink": "0",
+          "state": "OFF",
+          "gwId": 1,
+          "downloadedVersion": "2.77.3",
+          "gwMac": "02:00:00:00:00:0E:F4:C0",
+          "isHomekit": "0",
+          "wanState": 1,
+          "version": "2.77.3",
+          "eventBackupCcuManualResultEvent": 1797967087554,
+          "ccuId": "CCU_123456",
+          "armingState": 1,
+          "gwLink": 1
+        },
+        "currentVersion": "2.77.3"
+      },
+      "originProductId": "ccu_20",
+      "UDID": "0000000000000086"
+    }
+  ]
+}

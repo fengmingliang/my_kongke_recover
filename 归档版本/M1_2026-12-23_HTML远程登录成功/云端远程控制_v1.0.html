@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>控客云端远程控制</title>
+<!--
+  控客云端远程登录与控制
+  版本 v1.0（2026-12-23 定稿，远程登录已验证可用）
+  - 浏览器直接访问控客云端 https://kapp.ikonke.com，不经过任何中转服务器
+  - 密码只在登录请求中使用，不做任何保存；登录令牌只保存在页面内存中
+  - 接口与字段来自 2026-12-23 的抓包，详见《云端控制协议.md》
+-->
+<style>
+  :root {
+    --bg: #f4f6fa;
+    --card: #ffffff;
+    --line: #e4e8ef;
+    --text: #1d2433;
+    --sub: #6b7686;
+    --accent: #c0392b;
+    --accent-soft: #fdeeec;
+    --ok: #1e8e5a;
+    --ok-soft: #e6f5ec;
+    --radius: 14px;
+    --shadow: 0 6px 20px rgba(29, 36, 51, .06);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.5; }
+  button, input { font: inherit; }
+
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 48px; }
+
+  /* ===== 登录视图 ===== */
+  .login-box { max-width: 380px; margin: 9vh auto 0; background: var(--card); border-radius: var(--radius);
+               box-shadow: var(--shadow); padding: 32px 28px; }
+  .login-box h1 { font-size: 22px; margin: 0 0 4px; }
+  .login-box .lead { color: var(--sub); font-size: 14px; margin: 0 0 24px; }
+  .field { margin-bottom: 16px; }
+  .field label { display: block; font-size: 13px; color: var(--sub); margin-bottom: 6px; }
+  .field input { width: 100%; height: 44px; border: 1px solid var(--line); border-radius: 10px; padding: 0 12px;
+                 background: #fff; color: var(--text); outline: none; }
+  .field input:focus { border-color: var(--accent); }
+  .btn { height: 44px; border: 0; border-radius: 10px; padding: 0 18px; cursor: pointer; background: var(--accent);
+         color: #fff; font-weight: 600; transition: filter .15s; }
+  .btn:hover { filter: brightness(1.08); }
+  .btn:disabled { opacity: .55; cursor: default; }
+  .btn.block { width: 100%; }
+  .btn.ghost { background: #fff; color: var(--text); border: 1px solid var(--line); font-weight: 500; }
+  .hint { font-size: 12px; color: var(--sub); margin-top: 14px; }
+
+  /* ===== 设备视图 ===== */
+  .topbar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+  .topbar h1 { font-size: 20px; margin: 0; }
+  .topbar .spacer { flex: 1; }
+  .pill { font-size: 12px; padding: 4px 10px; border-radius: 999px; background: var(--ok-soft); color: var(--ok); }
+  .pill.off { background: #f1f3f6; color: var(--sub); }
+  .topbar .btn { height: 38px; }
+  select { height: 38px; border: 1px solid var(--line); border-radius: 10px; padding: 0 10px; background: #fff; color: var(--text); }
+
+  .room { margin-bottom: 22px; }
+  .room h2 { font-size: 15px; margin: 0 0 10px; color: var(--sub); font-weight: 600; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; }
+  .dev { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 14px 14px 12px; }
+  .dev .name { font-weight: 600; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #c8ced8; flex: none; }
+  .dev.on .dot { background: #f5b914; box-shadow: 0 0 0 4px rgba(245, 185, 20, .18); }
+  .dev .meta { font-size: 12px; color: var(--sub); margin: 2px 0 10px; min-height: 18px; }
+  .dev .ops { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .dev .ops button { height: 34px; border: 0; border-radius: 8px; cursor: pointer; font-size: 13px;
+                     background: #f1f3f6; color: var(--text); transition: background .15s; }
+  .dev .ops button:hover { background: #e6e9ef; }
+  .dev.on .ops button[data-on="1"] { background: var(--ok-soft); color: var(--ok); font-weight: 600; }
+  .dev:not(.on) .ops button[data-on="0"] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+
+  .empty { color: var(--sub); text-align: center; padding: 60px 0; }
+  .toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); background: #1d2433; color: #fff;
+           padding: 10px 16px; border-radius: 10px; font-size: 14px; opacity: 0; pointer-events: none; transition: opacity .2s; }
+  .toast.show { opacity: .95; }
+
+  details { margin-top: 28px; font-size: 12px; }
+  details summary { cursor: pointer; color: var(--sub); }
+  #log { background: #1d2433; color: #cfd6e2; border-radius: 10px; padding: 12px; height: 220px; overflow: auto;
+         font-family: Consolas, "SF Mono", monospace; white-space: pre-wrap; word-break: break-all; margin-top: 8px; }
+  @media (max-width: 520px) { .grid { grid-template-columns: repeat(2, 1fr); } .topbar h1 { width: 100%; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ===== 视图：登录 ===== -->
+  <section id="view-login">
+    <div class="login-box">
+      <h1>控客云端远程控制</h1>
+      <p class="lead">登录后可开关家里的灯。控制经控客云端转发，在外网也能使用。</p>
+      <div class="field">
+        <label for="phone">手机号</label>
+        <input id="phone" type="tel" inputmode="numeric" autocomplete="username" placeholder="控客账号">
+      </div>
+      <div class="field">
+        <label for="password">密码</label>
+        <input id="password" type="password" autocomplete="current-password" placeholder="密码">
+      </div>
+      <button id="btn-login" class="btn block">登录</button>
+      <p class="hint">提示：控客账号同一时间只能在一台设备上登录，在这里登录会把手机 App 挤下线。</p>
+    </div>
+  </section>
+
+  <!-- ===== 视图：设备 ===== -->
+  <section id="view-devices" hidden>
+    <div class="topbar">
+      <h1>家里的灯</h1>
+      <select id="home-select" title="选择家庭"></select>
+      <span id="ws-status" class="pill off">未连接实时推送</span>
+      <span class="spacer"></span>
+      <button id="btn-refresh" class="btn ghost">刷新</button>
+      <button id="btn-logout" class="btn ghost">退出登录</button>
+    </div>
+    <div id="rooms"></div>
+    <details>
+      <summary>通信日志（令牌已隐藏）</summary>
+      <div id="log"></div>
+    </details>
+  </section>
+</div>
+<div id="toast" class="toast"></div>
+
+<script>
+/* ================= 常量与状态 ================= */
+const API = 'https://kapp.ikonke.com';
+const S = { token: '', homes: [], homeId: '', devices: [], ws: null, hb: null, reconnect: null };
+
+const $ = s => document.querySelector(s);
+const els = {
+  login: $('#view-login'), devices: $('#view-devices'), rooms: $('#rooms'),
+  homeSelect: $('#home-select'), wsStatus: $('#ws-status'), log: $('#log'), toast: $('#toast')
+};
+
+/* ================= 工具 ================= */
+function log(line) {
+  const t = new Date().toLocaleTimeString('zh-CN', { hour12: false });
+  els.log.textContent = `[${t}] ${line}\n` + els.log.textContent;
+}
+let toastTimer = null;
+function toast(msg, ms = 2200) {
+  els.toast.textContent = msg;
+  els.toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => els.toast.classList.remove('show'), ms);
+}
+function uuid() {
+  return (crypto.randomUUID) ? crypto.randomUUID() : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {
+    const r = Math.random() * 16 | 0; return (c === 'x' ? r : (r & 0x3) | 0x8).toString(16);
+  });
+}
+function fmtTime(ms) {
+  if (!ms) return '';
+  const d = new Date(Number(ms));
+  return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}:${String(d.getSeconds()).padStart(2, '0')}`;
+}
+
+/* ================= 云端接口 ================= */
+// 所有请求都带登录令牌和 App 标识。控客云端对跨域请求不做限制，浏览器可以直接访问。
+// appKey 等四项必须带：实测不带时登录返回“404 用户不存在”，账号类接口返回“需要授权”。
+const APP_HEADERS = {
+  appKey: '1592290148',
+  language: 'zh',
+  version: 'Android-2.9.5-HUAWEI ALN-AL80-12',
+  timeZone: 'Asia/Shanghai'
+};
+async function api(method, path, body, withToken = true) {
+  const headers = Object.assign({ 'Content-Type': 'application/json' }, APP_HEADERS);
+  if (withToken) headers.Authorization = S.token;
+  const res = await fetch(API + path, { method, headers, body: body ? JSON.stringify(body) : undefined });
+  const text = await res.text();
+  let data = null;
+  try { data = JSON.parse(text); } catch (e) { /* 非 JSON */ }
+  log(`${method} ${path} → HTTP ${res.status} ${data ? (data.code + ' ' + (data.info || '')) : text.slice(0, 80)}`);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  if (data && data.code !== 200) throw new Error(`${data.code} ${data.info || ''}`);
+  return data;
+}
+
+async function doLogin(username, password) {
+  const r = await api('POST', '/account/login', {
+    username, userPassword: password,
+    countryCode: '86', regionId: 'CN', appVersion: '2.9.5', appType: 'ANDROID'
+  }, false);
+  const token = r.data && r.data.userToken && r.data.userToken.accessToken;
+  if (!token) throw new Error('登录响应中没有 accessToken');
+  S.token = token;
+  log('登录成功，已取得令牌（已隐藏）');
+
+  const h = await api('GET', '/api/home');
+  S.homes = (h.data && h.data.homeList) || [];
+  if (!S.homes.length) throw new Error('账号下没有家庭');
+
+  // 优先选择上次使用的家庭，否则选第一个
+  const last = sessionStorage.getItem('konke_home');
+  S.homeId = S.homes.some(x => String(x.homeId) === last) ? last : String(S.homes[0].homeId);
+  renderHomeSelect();
+  await loadDevices();
+}
+
+async function loadDevices() {
+  // 注意：不能带分页参数。带了之后云端按分页格式返回（data.pagePojo），结构不同
+  const r = await api('GET', `/api/user/device?homeId=${encodeURIComponent(S.homeId)}`);
+  const all = (r.data && r.data.userDeviceList) || [];
+  // 本页只列出可开关的灯：灯类、可见、带节点编号的设备
+  S.devices = all.filter(d =>
+    d.device && d.device.cateType === 'Light' && d.isVisible !== false && String(d.UDID || '').includes('$'));
+
+  // 开关状态在 cache.extension.turnOnOff。注意：设备自身的 state 字段全部为 true，不是开关状态
+  for (const d of S.devices) {
+    const ext = d.cache && d.cache.extension;
+    d.on = !!(ext && ext.turnOnOff === true);
+    d.time = d.cache && d.cache.updateTime;
+  }
+  sessionStorage.setItem('konke_home', S.homeId);
+  log(`设备总数 ${all.length}，其中可控制的灯 ${S.devices.length} 个`);
+  render();
+}
+
+async function setLight(d, on) {
+  const name = on ? 'TurnOn' : 'TurnOff';
+  try {
+    await api('POST', '/api/device/action/control', { messageId: uuid(), name, userDeviceId: d.userDeviceId });
+    // 云端返回成功后先更新界面，真实状态随后由实时推送校正
+    applyState(d.userDeviceId, on);
+    log(`${d.deviceName} ${on ? '开' : '关'}：云端已受理`);
+  } catch (e) {
+    toast(`${d.deviceName} 控制失败：${e.message}`);
+  }
+}
+
+async function doLogout() {
+  try { await api('POST', '/account/logout'); } catch (e) { /* 忽略 */ }
+  closeWs();
+  S.token = ''; S.devices = []; S.homes = []; S.homeId = '';
+  els.devices.hidden = true; els.login.hidden = false;
+  $('#password').value = '';
+}
+
+/* ================= 实时推送（WebSocket） ================= */
+function openWs() {
+  closeWs();
+  const ws = new WebSocket(API.replace('https://', 'wss://') + '/ws/listener?authorization=' + encodeURIComponent(S.token));
+  S.ws = ws;
+  ws.onopen = () => {
+    setWsStatus(true);
+    // 心跳：每 10 秒发一个文本“1”，云端会回复同样的内容
+    S.hb = setInterval(() => { if (ws.readyState === 1) ws.send('1'); }, 10000);
+    log('实时推送已连接');
+  };
+  ws.onmessage = ev => {
+    if (ev.data === '1') return;
+    let m = null;
+    try { m = JSON.parse(ev.data); } catch (e) { return; }
+    const ext = m.data && m.data.extension;
+    if (m.messageType === 'DeviceReport' && ext && typeof ext.turnOnOff === 'boolean') {
+      applyState(m.data.userDeviceId, ext.turnOnOff);
+    } else if (m.messageType === 'DeviceAction') {
+      log(`云端回执：${m.data.name}（设备 ${m.data.userDeviceId}）`);
+    }
+  };
+  ws.onclose = () => {
+    setWsStatus(false);
+    clearInterval(S.hb);
+    // 仍在登录状态时，5 秒后自动重连
+    if (S.token) {
+      log('实时推送断开，5 秒后重连');
+      S.reconnect = setTimeout(openWs, 5000);
+    }
+  };
+  ws.onerror = () => log('实时推送连接出错');
+}
+function closeWs() {
+  clearTimeout(S.reconnect); clearInterval(S.hb);
+  if (S.ws) { S.ws.onclose = null; try { S.ws.close(); } catch (e) {} S.ws = null; }
+}
+function setWsStatus(on) {
+  els.wsStatus.textContent = on ? '实时推送已连接' : '实时推送未连接';
+  els.wsStatus.classList.toggle('off', !on);
+}
+
+/* ================= 界面渲染 ================= */
+function applyState(userDeviceId, on) {
+  const d = S.devices.find(x => String(x.userDeviceId) === String(userDeviceId));
+  if (!d) return;
+  d.on = on;
+  render();
+}
+function isOn(d) { return d.on === true; }
+
+function renderHomeSelect() {
+  els.homeSelect.innerHTML = S.homes.map(h =>
+    `<option value="${h.homeId}" ${String(h.homeId) === S.homeId ? 'selected' : ''}>${esc(h.homeName || h.homeId)}</option>`).join('');
+}
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+
+function render() {
+  if (!S.devices.length) {
+    els.rooms.innerHTML = '<div class="empty">这个家庭下没有找到可以开关的灯</div>';
+    return;
+  }
+  const order = [];
+  const byRoom = {};
+  for (const d of S.devices) {
+    const room = d.roomName || '未分配房间';
+    if (!byRoom[room]) { byRoom[room] = []; order.push(room); }
+    byRoom[room].push(d);
+  }
+  els.rooms.innerHTML = order.map(room => `
+    <div class="room">
+      <h2>${esc(room)}</h2>
+      <div class="grid">${byRoom[room].map(d => {
+        const on = isOn(d);
+        const t = d.time;
+        return `
+        <div class="dev ${on ? 'on' : ''}" data-id="${d.userDeviceId}">
+          <div class="name"><span class="dot"></span>${esc(d.deviceName || '灯')}</div>
+          <div class="meta">${on ? '已开启' : '已关闭'}${t ? ' · ' + fmtTime(t) : ''}</div>
+          <div class="ops">
+            <button data-on="1">开</button>
+            <button data-on="0">关</button>
+          </div>
+        </div>`;
+      }).join('')}</div>
+    </div>`).join('');
+}
+
+/* ================= 事件 ================= */
+$('#btn-login').addEventListener('click', async () => {
+  const u = $('#phone').value.trim(), p = $('#password').value;
+  if (!u || !p) { toast('请输入手机号和密码'); return; }
+  const b = $('#btn-login'); b.disabled = true; b.textContent = '登录中…';
+  try {
+    await doLogin(u, p);
+    $('#password').value = '';
+    els.login.hidden = true; els.devices.hidden = false;
+    openWs();
+    toast('登录成功');
+  } catch (e) {
+    // 控客云端对“密码错误”和“手机号不存在”都返回 404“用户不存在”
+    const why = String(e.message).startsWith('404') ? '手机号或密码不正确' : e.message;
+    log('登录失败：' + e.message);
+    toast('登录失败：' + why, 3500);
+  }
+  b.disabled = false; b.textContent = '登录';
+});
+$('#password').addEventListener('keydown', e => { if (e.key === 'Enter') $('#btn-login').click(); });
+
+els.homeSelect.addEventListener('change', async e => {
+  S.homeId = e.target.value;
+  try { await loadDevices(); } catch (err) { toast('加载失败：' + err.message); }
+});
+$('#btn-refresh').addEventListener('click', async () => {
+  try { await loadDevices(); toast('已刷新'); } catch (err) { toast('刷新失败：' + err.message); }
+});
+$('#btn-logout').addEventListener('click', doLogout);
+
+els.rooms.addEventListener('click', e => {
+  const b = e.target.closest('button[data-on]');
+  if (!b) return;
+  const card = b.closest('.dev');
+  const d = S.devices.find(x => String(x.userDeviceId) === card.dataset.id);
+  if (d) setLight(d, b.dataset.on === '1');
+});
+</script>
+</body>
+</html>

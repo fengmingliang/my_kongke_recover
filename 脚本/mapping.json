@@ -1,0 +1,198 @@
+{
+  "12": {
+    "name": "主灯",
+    "room": "多功能区",
+    "type": "switch"
+  },
+  "35": {
+    "name": "灯带",
+    "room": "客厅",
+    "type": "switch"
+  },
+  "34": {
+    "name": "筒灯",
+    "room": "客厅",
+    "type": "switch"
+  },
+  "33": {
+    "name": "主灯",
+    "room": "客厅",
+    "type": "switch"
+  },
+  "27": {
+    "name": "新风",
+    "room": "客厅",
+    "type": "freshair",
+    "note": "FRESH_AIR_SWITCH ON/OFF; FRESH_AIR_SPEED_SET LOW/MID/HIGH"
+  },
+  "69": {
+    "name": "新风控制器",
+    "room": "客厅",
+    "type": "status",
+    "note": "跟随27联动，无需单独控制"
+  },
+  "31": {
+    "room": "客厅",
+    "note": "SWITCH OPEN/CLOSE, WISTAR_STATUS 反馈 motorPos",
+    "name": "纱帘",
+    "type": "curtain"
+  },
+  "23": {
+    "room": "客厅",
+    "note": "与31同时收到 SWITCH OPEN/CLOSE/STOP",
+    "name": "纱帘联动节点(待验证)",
+    "type": "curtain"
+  },
+  "29": {
+    "note": "SWITCH OPEN/CLOSE/STOP, WISTAR_STATUS motorPos",
+    "type": "curtain",
+    "room": "客厅",
+    "name": "布帘"
+  },
+  "25": {
+    "note": "SWITCH ON/OFF; FAN_COIL_SET_TEMPERATURE arg=27; FAN_COIL_SET_RUN_MODEL COLD/HOT/WIND/DEHUMIDIFICATION",
+    "type": "ac",
+    "room": "客厅",
+    "name": "客厅空调(风机盘管)"
+  },
+  "4": {
+    "note": "CENTRAL_AC_INDOOR_UNIT_SETTING {on}|{settingTemperature}|{runModel}; 注意: nodeid 4 在 SWITCH 语境下是玄关筒灯",
+    "type": "ac",
+    "room": "客厅",
+    "name": "空调(中央内机)"
+  },
+  "66": {
+    "note": "SET_CAC_INDOORUNIT_STATUS errorCode 确认",
+    "type": "status",
+    "room": "客厅",
+    "name": "空调网关"
+  },
+  "26": {
+    "room": "客厅",
+    "note": "SWITCH ON/OFF; SET_WORK_TEMPERATURE arg=25.5; FLOOR_HEATING_DEV_STATUS 状态",
+    "type": "heating",
+    "name": "地暖"
+  },
+  "46": {
+    "room": "次卧",
+    "name": "主灯",
+    "type": "switch"
+  },
+  "47": {
+    "name": "筒灯",
+    "type": "switch",
+    "room": "次卧"
+  },
+  "5": {
+    "note": "CENTRAL_AC_INDOOR_UNIT_SETTING {fanSpeed,on,runModel,settingTemperature}; 注意: nodeid 5 在 SWITCH 语境下是餐厅主灯",
+    "name": "次卧空调",
+    "type": "ac",
+    "room": "次卧"
+  },
+  "13": {
+    "name": "筒灯",
+    "type": "switch",
+    "room": "多功能区"
+  },
+  "2": {
+    "room": "多功能区",
+    "name": "功能间空调",
+    "note": "CENTRAL_AC_INDOOR_UNIT_SETTING {fanSpeed AUTO/LOW/MID/HIGH, on, runModel AUTO/COLD/HOT/AIR_SUPPLY/DEHUMIDIFICATION, settingTemperature}",
+    "type": "ac"
+  },
+  "5L": {
+    "nodeid": "5",
+    "note": "Zigbee 节点 5, SWITCH ON/OFF",
+    "name": "主灯",
+    "type": "switch",
+    "room": "餐厅"
+  },
+  "10": {
+    "name": "筒灯",
+    "type": "switch",
+    "room": "厨房"
+  },
+  "49": {
+    "name": "主灯",
+    "room": "主卧",
+    "type": "switch",
+    "note": "2026-12-23 晚实抓确认；54 为主灯双控，开 49 时 54 跟随上报"
+  },
+  "50": {
+    "name": "筒灯",
+    "room": "主卧",
+    "type": "switch",
+    "note": "2026-12-23 晚实抓确认；无联动"
+  },
+  "51": {
+    "name": "灯带",
+    "room": "主卧",
+    "type": "switch",
+    "note": "2026-12-23 晚实抓确认；与 53 同时上报"
+  },
+  "53": {
+    "name": "灯带双控",
+    "room": "主卧",
+    "type": "status",
+    "note": "跟随 51 联动，无需单独控制"
+  },
+  "54": {
+    "name": "主灯双控",
+    "room": "主卧",
+    "type": "status",
+    "note": "跟随 49 联动，无需单独控制"
+  },
+  "6": {
+    "room": "玄关",
+    "name": "灯带",
+    "type": "switch"
+  },
+  "4L": {
+    "room": "玄关",
+    "note": "Zigbee 节点 4",
+    "name": "筒灯",
+    "nodeid": "4",
+    "type": "switch"
+  },
+  "20": {
+    "type": "switch",
+    "name": "水池灯带",
+    "room": "次卫"
+  },
+  "19": {
+    "type": "switch",
+    "name": "水池镜前灯",
+    "room": "次卫"
+  },
+  "18": {
+    "type": "switch",
+    "name": "卫生间灯带",
+    "room": "次卫"
+  },
+  "57": {
+    "room": "主卫",
+    "type": "switch",
+    "name": "灯带"
+  },
+  "56": {
+    "room": "主卫",
+    "type": "switch",
+    "name": "筒灯"
+  },
+  "16": {
+    "type": "switch",
+    "name": "主灯",
+    "room": "儿童房"
+  },
+  "15": {
+    "type": "switch",
+    "name": "筒灯",
+    "room": "儿童房"
+  },
+  "3": {
+    "note": "CENTRAL_AC_INDOOR_UNIT_SETTING {fanSpeed,on,runModel,settingTemperature}; 注意: nodeid 3 在 SWITCH 语境下含义未确认",
+    "type": "ac",
+    "name": "儿童房空调",
+    "room": "儿童房"
+  }
+}

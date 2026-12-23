@@ -1,0 +1,492 @@
+{
+  "homeId": 104133,
+  "scenes": [
+    {
+      "sceneId": 1512581,
+      "sceneName": "学习模式",
+      "sceneType": "Normal",
+      "roomName": "玄关",
+      "sort": 7,
+      "triggers": [],
+      "actions": [
+        {
+          "actionType": "RoomDeviceLight",
+          "actionName": "TurnOnAll",
+          "delayTime": 0,
+          "extension": [
+            {
+              "roomId": "570027",
+              "roomName": "多功能区"
+            }
+          ],
+          "buttonId": 0,
+          "userDeviceId": null,
+          "deviceName": null,
+          "nodeId": null,
+          "UDID": null
+        }
+      ]
+    },
+    {
+      "sceneId": 917103,
+      "sceneName": "离家",
+      "sceneType": "Normal",
+      "roomName": "玄关",
+      "sort": 5,
+      "triggers": [],
+      "actions": [
+        {
+          "actionType": "RoomDeviceLight",
+          "actionName": "TurnOffAll",
+          "delayTime": 0,
+          "extension": [
+            {
+              "roomId": "0",
+              "roomName": "全屋"
+            }
+          ],
+          "buttonId": 0,
+          "userDeviceId": null,
+          "deviceName": null,
+          "nodeId": null,
+          "UDID": null
+        },
+        {
+          "actionType": "RoomDeviceLightTape",
+          "actionName": "TurnOffAll",
+          "delayTime": 0,
+          "extension": [
+            {
+              "roomId": "0",
+              "roomName": "全屋"
+            }
+          ],
+          "buttonId": 0,
+          "userDeviceId": null,
+          "deviceName": null,
+          "nodeId": null,
+          "UDID": null
+        }
+      ]
+    },
+    {
+      "sceneId": 917104,
+      "sceneName": "回家",
+      "sceneType": "Normal",
+      "roomName": "玄关",
+      "sort": 4,
+      "triggers": [],
+      "actions": [
+        {
+          "actionType": "Device",
+          "actionName": "TurnOn",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001624,
+          "deviceName": "灯带",
+          "nodeId": "3",
+          "UDID": "00000000000000F0$3"
+        },
+        {
+          "actionType": "Device",
+          "actionName": "TurnOff",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001622,
+          "deviceName": "筒灯",
+          "nodeId": "1",
+          "UDID": "00000000000000F1$1"
+        },
+        {
+          "actionType": "Device",
+          "actionName": "TurnOff",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001597,
+          "deviceName": "灯带",
+          "nodeId": "3",
+          "UDID": "00000000000000F2$3"
+        },
+        {
+          "actionType": "Device",
+          "actionName": "TurnOff",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001596,
+          "deviceName": "筒灯",
+          "nodeId": "2",
+          "UDID": "00000000000000F3$2"
+        },
+        {
+          "actionType": "Device",
+          "actionName": "TurnOn",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001595,
+          "deviceName": "主灯",
+          "nodeId": "1",
+          "UDID": "00000000000000F4$1"
+        },
+        {
+          "actionType": "Device",
+          "actionName": "TurnOn",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001623,
+          "deviceName": "主灯",
+          "nodeId": "2",
+          "UDID": "00000000000000F5$2"
+        },
+        {
+          "actionType": "RoomDeviceCurtain",
+          "actionName": "TurnOnAll",
+          "delayTime": 0,
+          "extension": [
+            {
+              "roomId": "570034",
+              "roomName": "客厅"
+            }
+          ],
+          "buttonId": 0,
+          "userDeviceId": null,
+          "deviceName": null,
+          "nodeId": null,
+          "UDID": null
+        }
+      ]
+    },
+    {
+      "sceneId": 917105,
+      "sceneName": "晚餐",
+      "sceneType": "Normal",
+      "roomName": "玄关",
+      "sort": 3,
+      "triggers": [],
+      "actions": [
+        {
+          "actionType": "Device",
+          "actionName": "TurnOff",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001624,
+          "deviceName": "灯带",
+          "nodeId": "3",
+          "UDID": "00000000000000F6$3"
+        },
+        {
+          "actionType": "Device",
+          "actionName": "TurnOn",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001622,
+          "deviceName": "筒灯",
+          "nodeId": "1",
+          "UDID": "00000000000000F7$1"
+        },
+        {
+          "actionType": "Device",
+          "actionName": "TurnOn",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001623,
+          "deviceName": "主灯",
+          "nodeId": "2",
+          "UDID": "00000000000000F8$2"
+        },
+        {
+          "actionType": "Device",
+          "actionName": "TurnOn",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001597,
+          "deviceName": "灯带",
+          "nodeId": "3",
+          "UDID": "00000000000000F9$3"
+        },
+        {
+          "actionType": "Device",
+          "actionName": "TurnOff",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001596,
+          "deviceName": "筒灯",
+          "nodeId": "2",
+          "UDID": "00000000000000FA$2"
+        },
+        {
+          "actionType": "Device",
+          "actionName": "TurnOff",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001595,
+          "deviceName": "主灯",
+          "nodeId": "1",
+          "UDID": "00000000000000FB$1"
+        }
+      ]
+    },
+    {
+      "sceneId": 917106,
+      "sceneName": "观影",
+      "sceneType": "Normal",
+      "roomName": "玄关",
+      "sort": 2,
+      "triggers": [],
+      "actions": [
+        {
+          "actionType": "Device",
+          "actionName": "TurnOn",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001597,
+          "deviceName": "灯带",
+          "nodeId": "3",
+          "UDID": "00000000000000FC$3"
+        },
+        {
+          "actionType": "Device",
+          "actionName": "TurnOff",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001596,
+          "deviceName": "筒灯",
+          "nodeId": "2",
+          "UDID": "00000000000000FD$2"
+        },
+        {
+          "actionType": "Device",
+          "actionName": "TurnOff",
+          "delayTime": 0,
+          "extension": null,
+          "buttonId": 0,
+          "userDeviceId": 4001595,
+          "deviceName": "主灯",
+          "nodeId": "1",
+          "UDID": "00000000000000FE$1"
+        },
+        {
+          "actionType": "RoomDeviceLight",
+          "actionName": "TurnOffAll",
+          "delayTime": 0,
+          "extension": [
+            {
+              "roomId": "570025",
+              "roomName": "玄关"
+            },
+            {
+              "roomId": "570030",
+              "roomName": "餐厅"
+            }
+          ],
+          "buttonId": 0,
+          "userDeviceId": null,
+          "deviceName": null,
+          "nodeId": null,
+          "UDID": null
+        }
+      ]
+    },
+    {
+      "sceneId": 1431036,
+      "sceneName": "熄灯睡觉5S",
+      "sceneType": "Normal",
+      "roomName": "玄关",
+      "sort": 1,
+      "triggers": [],
+      "actions": [
+        {
+          "actionType": "RoomDeviceLight",
+          "actionName": "TurnOffAll",
+          "delayTime": 5,
+          "extension": [
+            {
+              "roomId": "0",
+              "roomName": "全屋"
+            }
+          ],
+          "buttonId": 0,
+          "userDeviceId": null,
+          "deviceName": null,
+          "nodeId": null,
+          "UDID": null
+        },
+        {
+          "actionType": "RoomDeviceCurtain",
+          "actionName": "TurnOffAll",
+          "delayTime": 0,
+          "extension": [
+            {
+              "roomId": "570031",
+              "roomName": "主卧"
+            }
+          ],
+          "buttonId": 0,
+          "userDeviceId": null,
+          "deviceName": null,
+          "nodeId": null,
+          "UDID": null
+        }
+      ]
+    },
+    {
+      "sceneId": 1431033,
+      "sceneName": "3S熄灯睡觉",
+      "sceneType": "Normal",
+      "roomName": "客厅",
+      "sort": 1,
+      "triggers": [],
+      "actions": [
+        {
+          "actionType": "RoomDeviceLight",
+          "actionName": "TurnOffAll",
+          "delayTime": 3,
+          "extension": [
+            {
+              "roomId": "0",
+              "roomName": "全屋"
+            }
+          ],
+          "buttonId": 0,
+          "userDeviceId": null,
+          "deviceName": null,
+          "nodeId": null,
+          "UDID": null
+        }
+      ]
+    },
+    {
+      "sceneId": 1058662,
+      "sceneName": "空调多控",
+      "sceneType": "MultiControl",
+      "roomName": "客厅",
+      "sort": 1,
+      "triggers": [
+        {
+          "triggerType": "Device",
+          "comparison": "Equal",
+          "logic": "Or",
+          "userDeviceId": 4001618,
+          "deviceName": "空调",
+          "nodeId": "1",
+          "UDID": "00000000000000FF$1",
+          "extension": null
+        },
+        {
+          "triggerType": "Device",
+          "comparison": "Equal",
+          "logic": "Or",
+          "userDeviceId": 4001587,
+          "deviceName": "客厅空调",
+          "nodeId": "5",
+          "UDID": "0000000000000000$5",
+          "extension": null
+        }
+      ],
+      "actions": []
+    },
+    {
+      "sceneId": 917109,
+      "sceneName": "新风多控",
+      "sceneType": "MultiControl",
+      "roomName": "客厅",
+      "sort": 0,
+      "triggers": [
+        {
+          "triggerType": "Device",
+          "comparison": "Equal",
+          "logic": "And",
+          "userDeviceId": 4001620,
+          "deviceName": "新风",
+          "nodeId": "3",
+          "UDID": "0000000000000001$3",
+          "extension": null
+        },
+        {
+          "triggerType": "Device",
+          "comparison": "Equal",
+          "logic": "And",
+          "userDeviceId": 4001610,
+          "deviceName": "新风1",
+          "nodeId": "2",
+          "UDID": "0000000000000002$2",
+          "extension": null
+        }
+      ],
+      "actions": []
+    },
+    {
+      "sceneId": 917108,
+      "sceneName": "灯光多控",
+      "sceneType": "MultiControl",
+      "roomName": "玄关",
+      "sort": 0,
+      "triggers": [
+        {
+          "triggerType": "Device",
+          "comparison": "Equal",
+          "logic": "And",
+          "userDeviceId": 4001615,
+          "deviceName": "灯带",
+          "nodeId": "3",
+          "UDID": "0000000000000003$3",
+          "extension": null
+        },
+        {
+          "triggerType": "Device",
+          "comparison": "Equal",
+          "logic": "And",
+          "userDeviceId": 4001607,
+          "deviceName": "灯带双控",
+          "nodeId": "1",
+          "UDID": "0000000000000004$1",
+          "extension": null
+        }
+      ],
+      "actions": []
+    },
+    {
+      "sceneId": 917107,
+      "sceneName": "灯光多控",
+      "sceneType": "MultiControl",
+      "roomName": "玄关",
+      "sort": 0,
+      "triggers": [
+        {
+          "triggerType": "Device",
+          "comparison": "Equal",
+          "logic": "And",
+          "userDeviceId": 4001613,
+          "deviceName": "主灯",
+          "nodeId": "1",
+          "UDID": "0000000000000005$1",
+          "extension": null
+        },
+        {
+          "triggerType": "Device",
+          "comparison": "Equal",
+          "logic": "And",
+          "userDeviceId": 4001608,
+          "deviceName": "主灯双控",
+          "nodeId": "2",
+          "UDID": "0000000000000006$2",
+          "extension": null
+        }
+      ],
+      "actions": []
+    }
+  ]
+}

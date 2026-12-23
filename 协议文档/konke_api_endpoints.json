@@ -1,0 +1,2561 @@
+[
+ {
+  "iface": "AccountInterfac",
+  "verb": "DELETE",
+  "path": "user",
+  "method": "unregisterAccount",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "GET",
+  "path": "admin/music/file",
+  "method": "getMooreLocalMusicList",
+  "params": [],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "GET",
+  "path": "image/verifyCode",
+  "method": "getImgVerifyCode",
+  "params": [
+   "HeaderMap",
+   "QueryMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "GET",
+  "path": "region",
+  "method": "getRegion",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "GET",
+  "path": "user",
+  "method": "getUserAccountInfo",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "POST",
+  "path": "check/username",
+  "method": "checkUserAccount",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "POST",
+  "path": "check/verifyCode",
+  "method": "checkVerifyCode",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "POST",
+  "path": "forget/password",
+  "method": "forgotPwd",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "POST",
+  "path": "login",
+  "method": "login",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "POST",
+  "path": "logout",
+  "method": "logOut",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "POST",
+  "path": "register",
+  "method": "register",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "POST",
+  "path": "send/verifyCode",
+  "method": "getVerifyCode",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "POST",
+  "path": "upload",
+  "method": "upLoadImg",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "POST",
+  "path": "user",
+  "method": "updateUserAccountInfo",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "AccountInterfac",
+  "verb": "POST",
+  "path": "user/bind",
+  "method": "bindAccount",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "battery/low/0",
+  "method": "clearLowBattery",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "device/host/unbind/{userDeviceId}",
+  "method": "unbindHost",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "home/area/{areaId}",
+  "method": "deleteHomeArea",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "home/protection/{homeProtectId}",
+  "method": "removeProtection",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "home/room/{roomId}",
+  "method": "deleteHomeRoom",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "home/user/{HUID}",
+  "method": "deleteHomeUserInvite",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "home/{homeId}",
+  "method": "deleteHome",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "scene/{sceneId}",
+  "method": "deleteSceneOrMulti",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "thirdOAuth/token/{id}",
+  "method": "deleteThirdAuthInfo",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "user/device/cardPanel/{panelId}",
+  "method": "deleteCardPanelScene",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "user/device/mixLightTouchPanel/{panelId}",
+  "method": "deleteCustomPanelBindingData",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Query"
+  ],
+  "query": [
+   "value = \"type\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "user/device/mixPanel/{panelId}",
+  "method": "deleteLightDimmerBindingData",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "QueryMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "user/device/mode/{id}",
+  "method": "deleteUserLightMode",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "user/device/remoter/key/{id}",
+  "method": "deleteButton",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "user/device/scenePanel/{panelId}",
+  "method": "deleteScenePanelScene",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "user/device/{userDeviceId}",
+  "method": "deleteUserDevice",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Query"
+  ],
+  "query": [
+   "value = \"isDestroy\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "DELETE",
+  "path": "user/frequent/{frequentId}",
+  "method": "deleteFrequent",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "app/version",
+  "method": "getAppVersion",
+  "params": [
+   "HeaderMap",
+   "Query",
+   "Query",
+   "Query"
+  ],
+  "query": [
+   "value = \"appType\"",
+   "value = \"versionName\"",
+   "value = \"apkType\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "common/device/relate/{userDeviceId}",
+  "method": "getDeviceRelatedData",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "device/category",
+  "method": "getDeviceCategoryList",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"classId\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "device/class",
+  "method": "getDeviceClassList",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"classId\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "device/gateway",
+  "method": "getHostGatewayList",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "device/log",
+  "method": "getDeviceLog",
+  "params": [
+   "HeaderMap",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query"
+  ],
+  "query": [
+   "value = \"page\"",
+   "value = \"pageSize\"",
+   "value = \"userDeviceId\"",
+   "value = \"logLevel\"",
+   "value = \"propName\"",
+   "value = \"logType\"",
+   "value = \"startTime\"",
+   "value = \"endTime\"",
+   "value = \"isRead\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "device/log",
+  "method": "getDeviceLogV2",
+  "params": [
+   "HeaderMap",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query"
+  ],
+  "query": [
+   "value = \"page\"",
+   "value = \"pageSize\"",
+   "value = \"userDeviceId\"",
+   "value = \"logLevel\"",
+   "value = \"propName\"",
+   "value = \"logType\"",
+   "value = \"startTime\"",
+   "value = \"endTime\"",
+   "value = \"isRead\"",
+   "value = \"noPropNames\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "device/log/statistics",
+  "method": "getDeviceStatistics",
+  "params": [
+   "HeaderMap",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query"
+  ],
+  "query": [
+   "value = \"zoneId\"",
+   "value = \"statisticsType\"",
+   "value = \"userDeviceId\"",
+   "value = \"propName\"",
+   "value = \"startTime\"",
+   "value = \"endTime\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "device/type",
+  "method": "getDeviceTypeList",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"cateId\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "home",
+  "method": "getHome",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"homeId\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "home/area",
+  "method": "getHomeArea",
+  "params": [
+   "HeaderMap",
+   "Query",
+   "Query"
+  ],
+  "query": [
+   "value = \"homeId\"",
+   "value = \"countDevice\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "home/protection/defend",
+  "method": "getHomeDefend",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "home/room",
+  "method": "getHomeRoom",
+  "params": [
+   "HeaderMap",
+   "Query",
+   "Query"
+  ],
+  "query": [
+   "value = \"roomId\"",
+   "value = \"areaId\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "home/user",
+  "method": "getHomeUserList",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"homeId\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "hostList",
+  "method": "getHostList",
+  "params": [
+   "HeaderMap",
+   "QueryMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "moore/bind",
+  "method": "queryAuthDevice",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"endpoint\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "page/device",
+  "method": "getDeviceList",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "page/deviceTypeHelpful",
+  "method": "getDeviceTypeHelpfulPage",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"typeId\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "page/indexRoom",
+  "method": "getCurrentHome",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"areaId\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "page/protection",
+  "method": "getHomeProtection",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "page/scene",
+  "method": "getSceneAndMultiList",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"areaId\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "page/scene/device",
+  "method": "getDeviceSelectList",
+  "params": [
+   "HeaderMap",
+   "Query",
+   "Query"
+  ],
+  "query": [
+   "value = \"sceneType\"",
+   "value = \"filter\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "protection",
+  "method": "getProtectionList",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"isSmartK\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "rc/brand",
+  "method": "getSmartRcBrands",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"rcType\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "rc/remoter",
+  "method": "getSmartRcBrandTypes",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"brandId\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "rc/remoter/keys",
+  "method": "getSmartRcCodes",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"codeId\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "scene",
+  "method": "getSceneAndMultiListV2",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"areaId\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "scene",
+  "method": "getSceneOrMultiDescList",
+  "params": [
+   "HeaderMap",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query"
+  ],
+  "query": [
+   "value = \"sceneId\"",
+   "value = \"keywords\"",
+   "value = \"state\"",
+   "value = \"manual\"",
+   "value = \"sceneTypes\"",
+   "value = \"areaId\"",
+   "value = \"roomId\"",
+   "value = \"filterNest\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "scene/log",
+  "method": "getSceneLog",
+  "params": [
+   "HeaderMap",
+   "Query",
+   "Query"
+  ],
+  "query": [
+   "value = \"startTime\"",
+   "value = \"endTime\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "scene/trigger",
+  "method": "getMultiTriggerList",
+  "params": [
+   "HeaderMap",
+   "Query",
+   "Query",
+   "Query",
+   "Query"
+  ],
+  "query": [
+   "value = \"sceneId\"",
+   "value = \"triggerType\"",
+   "value = \"propName\"",
+   "value = \"userDeviceId\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "scene/{sceneId}",
+  "method": "getSceneOrMultiDetail",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Query"
+  ],
+  "query": [
+   "value = \"timeZone\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "test",
+  "method": "test",
+  "params": [],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "thirdOAuth/token",
+  "method": "getThirdAuthList",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "tpl/getErrorName",
+  "method": "getVoiceUnknownNameList",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "user/device",
+  "method": "searchUserDevice",
+  "params": [
+   "HeaderMap",
+   "QueryMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "user/device/cache",
+  "method": "getDevicesCacheList",
+  "params": [
+   "HeaderMap",
+   "QueryMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "user/device/cardPanel/{userDeviceId}",
+  "method": "getCardPanelInfo",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "user/device/check",
+  "method": "checkDevice",
+  "params": [
+   "HeaderMap",
+   "Query",
+   "Query"
+  ],
+  "query": [
+   "value = \"deviceMac\"",
+   "value = \"checkType\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "user/device/doorLock/{userDeviceId}",
+  "method": "getDoorLockIdList",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "user/device/dynamic/mode/{userDeviceId}",
+  "method": "getColorTrendsModeList",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "user/device/mixLightTouchPanel/{userDeviceId}",
+  "method": "getCustomPanelBindDataList",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "user/device/mixPanel/{userDeviceId}",
+  "method": "getLightDimmerBindData",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "user/device/mode/{userDeviceId}",
+  "method": "getUserLightMode",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "user/device/remoter/key/{userDeviceId}",
+  "method": "getRcKeyList",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "user/device/scenePanel/{userDeviceId}",
+  "method": "getScenePanelInfo",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "user/device/voicePanel/{userDeviceId}",
+  "method": "getVoicePanelBindDeviceList",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "user/frequent",
+  "method": "getFrequentList",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "v2/page/index",
+  "method": "getCurrentHomeV2",
+  "params": [
+   "HeaderMap",
+   "Query"
+  ],
+  "query": [
+   "value = \"synUserHostList\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "v2/page/protection",
+  "method": "getHomeProtectionIndex",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "v2/page/protection/state",
+  "method": "getHomeProtectionState",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "v2/scene",
+  "method": "getSceneOrMultiControlSimpleList",
+  "params": [
+   "HeaderMap",
+   "QueryMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "v2/scene/{userDeviceId}",
+  "method": "getSceneOrMultiControlByDeviceId",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "v2/user/device",
+  "method": "searchSimpleDevice",
+  "params": [
+   "HeaderMap",
+   "QueryMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "v2/user/device/group/updateIsVisible",
+  "method": "setGroupDeviceIsVisible",
+  "params": [
+   "HeaderMap",
+   "Query",
+   "Query"
+  ],
+  "query": [
+   "value = \"userDeviceId\"",
+   "value = \"isVisible\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "v2/user/device/{userDeviceId}",
+  "method": "getSimpleDeviceById",
+  "params": [
+   "HeaderMap",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "GET",
+  "path": "ys/lock/temp/keys",
+  "method": "getEzOpenLockKeys",
+  "params": [
+   "HeaderMap",
+   "QueryMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "device/action/control",
+  "method": "controlDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "device/action/control",
+  "method": "setPlugEnableLocalControl",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "device/action/query",
+  "method": "checkPlugEnableLocalControl",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "device/action/query",
+  "method": "getCoordinatorVersion",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "device/action/query",
+  "method": "getCurtainOpenCloseStatus",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "device/action/query",
+  "method": "queryAndSetDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "device/action/query",
+  "method": "queryDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "device/action/query",
+  "method": "queryHumanBodySensorState",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "device/host/bind",
+  "method": "bindHost",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "device/log/count",
+  "method": "getDeviceLogNum",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "device/log/statistics",
+  "method": "getDeviceStatisticsPro",
+  "params": [
+   "HeaderMap",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Query",
+   "Body"
+  ],
+  "query": [
+   "value = \"zoneId\"",
+   "value = \"statisticsType\"",
+   "value = \"userDeviceId\"",
+   "value = \"startTime\"",
+   "value = \"endTime\""
+  ]
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "hisense/discover",
+  "method": "findHisenseDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "hisense/token",
+  "method": "getHisenseAuthToken",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home",
+  "method": "createHome",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/area",
+  "method": "createHomeArea",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/area/sort",
+  "method": "sortHomeArea",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/code",
+  "method": "getHomeCode",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/code/check",
+  "method": "checkHomeCode",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/makeOver",
+  "method": "applyMakeOverHome",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/protection",
+  "method": "addProtection",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/protection/batch",
+  "method": "addMultiProtection",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/protection/defend",
+  "method": "setDefendType",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/protection/sort",
+  "method": "sortProtection",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/room",
+  "method": "createHomeRoom",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/room/sort",
+  "method": "sortHomeRoom",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/sort",
+  "method": "sortHome",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/user",
+  "method": "inviteHomeUser",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "home/user/qrCode",
+  "method": "inviteHomeUserByCode",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "moore/bind",
+  "method": "authDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "authDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "checkHost",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "comReqNj",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "controlRcKey",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "downloadLibCode",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getAirSwitchNodeHistory",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getAuthorizedDeviceList",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getAuthorizedMoorDeviceList",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getBackupList",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getCodeLibButtons",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getDefendDeviceList",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getDeviceFirmwareVersion",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getMusicList",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getPaneTheme",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getPanelDevCFG",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getPanelPageCFG",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getPanelSensorAdjust",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getPanelTempLimit",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getRadarSwitch",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getRcBrands",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getRcCodes",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getRcModels",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getVoicePanelConfig",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getVoicePanelRoomPermission",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "getWaterPanelMemory",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "operationEzCamera",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "pullCCUInfo",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "queryCustomPanelRelayStatus",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "queryHostByQrcode",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "queryOther",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "queryRemoteOpenEnable",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "querySyncVpTaskState",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "replaceDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "reqNj",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "requestNJApi",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "requestNj",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "saveRc",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "setBackup",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "setCustomPanelRelayStatus",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "setPaneTheme",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "setPanelDevCFG",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "setPanelPageCFG",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "setPanelSensorAdjust",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "setPanelTempLimit",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "setRadarSwitch",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "setRecovery",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "showPanelPage",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "startVoicePanelSyncDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "stopVoicePanelSyncDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "unBindDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "unbindMooreDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "voicePanelChangeBindPosition",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "voicePanelStartBind",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "voicePanelStopBind",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "nj/dispatch",
+  "method": "voicePanelUnBindDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "push/user",
+  "method": "pushRegister",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "scene",
+  "method": "addSceneOrMulti",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "scene/action",
+  "method": "execScene",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "sceneInfo/sort",
+  "method": "sortSceneOrMulti",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device",
+  "method": "createUserDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device/cardPanel",
+  "method": "bindCardPanelAction",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device/dynamic/mode",
+  "method": "setColorTrendsMode",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device/group",
+  "method": "createDeviceGroup",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device/mixLightTouchPanel",
+  "method": "bindCustomPanelAction",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device/mixLightTouchPanel/action",
+  "method": "execCustomPanelAction",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device/mixPanel",
+  "method": "bindLightDimmerAction",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device/mode",
+  "method": "addUserLightMode",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device/remoter/key",
+  "method": "smartSaveKey2Remoter",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device/room/sort",
+  "method": "sortUserDeviceInRoom",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device/saveAll",
+  "method": "saveAllUserDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device/scenePanel",
+  "method": "bindScene",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device/scenePanel/action",
+  "method": "execScenePanelAction",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/device/sort",
+  "method": "sortUserDeviceInArea",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/frequent",
+  "method": "addFrequent",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/frequent/sort",
+  "method": "sortFrequent",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "user/frequent/sortAuto",
+  "method": "autoSortFrequent",
+  "params": [
+   "HeaderMap"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "v2/nj/dispatch",
+  "method": "comReqNjV2",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "v2/nj/dispatch",
+  "method": "getDeviceFirmwareVersionV2",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "v2/opt/dispatch",
+  "method": "reqHost",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "v2/user/device/group",
+  "method": "createDeviceGroupV2",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "ys/lock/temp/keys",
+  "method": "addEzOpenLockKey",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "POST",
+  "path": "ys/token",
+  "method": "getEzToken",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "device/authorizedRooms/{userDeviceId}",
+  "method": "setMooreRoomPermission",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "device/log/{id}",
+  "method": "updateLogState",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "home/area/{areaId}",
+  "method": "updateHomeArea",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "home/makeOver/{homeOverId}",
+  "method": "checkHomeMakeOver",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "home/room/{roomId}",
+  "method": "updateHomeRoom",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "home/user/{HUID}",
+  "method": "checkHomeUserInvite",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "home/{homeId}",
+  "method": "updateHome",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "moore/unbind/device",
+  "method": "unauthDevice",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "push/user",
+  "method": "pushUnRegister",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "scene/{sceneId}",
+  "method": "updateSceneOrMulti",
+  "params": [
+   "HeaderMap",
+   "Body",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "sceneInfo/{sceneId}",
+  "method": "updateSceneOrMulti",
+  "params": [
+   "HeaderMap",
+   "Body",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "user/device/cache/{userDeviceId}",
+  "method": "setDeviceCacheInfo",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "user/device/doorLock/{id}",
+  "method": "modifyLockKeyName",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "user/device/group/{userDeviceId}",
+  "method": "editDeviceGroup",
+  "params": [
+   "HeaderMap",
+   "Body",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "user/device/mode/{id}",
+  "method": "editUserLightMode",
+  "params": [
+   "HeaderMap",
+   "Body",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "user/device/remoter/key/{id}",
+  "method": "smartUpdateKey2Remoter",
+  "params": [
+   "HeaderMap",
+   "Body",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "user/device/voicePanel/{id}",
+  "method": "editVoicePanelBindDeviceName",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "user/device/{userDeviceId}",
+  "method": "saveUserDevice",
+  "params": [
+   "HeaderMap",
+   "Path",
+   "Body"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "v2/user/device/group/{userDeviceId}",
+  "method": "editDeviceGroupV2",
+  "params": [
+   "HeaderMap",
+   "Body",
+   "Path"
+  ],
+  "query": []
+ },
+ {
+  "iface": "HomeInterfac",
+  "verb": "PUT",
+  "path": "ys/lock/temp/keys",
+  "method": "deleteEzOpenLockKey",
+  "params": [
+   "HeaderMap",
+   "Body"
+  ],
+  "query": []
+ }
+]
