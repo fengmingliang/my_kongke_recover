@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1240" viewBox="0 0 1680 1240" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#55607a"/>
+    </marker>
+  </defs>
+  <rect width="1680" height="1240" fill="#ffffff"/>
+
+  <!-- 标题 -->
+  <text x="40" y="58" font-size="28" font-weight="bold" fill="#1f2937">控客（Konke）设备、App 与云服务拓扑图</text>
+  <text x="40" y="88" font-size="15" fill="#6b7280">版本 v1.0 · 2026-12-24 · 单一品牌视图；后续加入美的美居、米家时，按同样的分层并排对比</text>
+
+  <!-- 区域底色 -->
+  <rect x="40" y="105" width="1600" height="545" rx="16" fill="#f3f6fb"/>
+  <rect x="40" y="665" width="1600" height="365" rx="16" fill="#f1f8f4"/>
+  <text x="58" y="130" font-size="13" fill="#8a93a6">控制端与云端</text>
+  <text x="58" y="690" font-size="13" fill="#8a93a6">家庭局域网</text>
+
+  <!-- 分层名称 -->
+  <g font-size="18" font-weight="bold" fill="#374151" text-anchor="middle">
+    <text x="135" y="180">云服务</text>
+    <text x="135" y="345">官方 App</text>
+    <text x="135" y="520">自建控制端</text>
+    <text x="135" y="750">主机与网关</text>
+    <text x="135" y="945">终端设备</text>
+  </g>
+  <g font-size="12.5" fill="#8a93a6" text-anchor="middle">
+    <text x="135" y="203">控客官方</text>
+    <text x="135" y="543">本项目成果</text>
+    <text x="135" y="773">局域网内</text>
+  </g>
+
+  <!-- 连接线 -->
+  <g fill="none" stroke="#55607a" stroke-width="2.2">
+    <line x1="500" y1="295" x2="640" y2="249" marker-start="url(#a)" marker-end="url(#a)"/>
+    <polyline points="1300,460 1300,215 1124,215" marker-end="url(#a)"/>
+    <line x1="1000" y1="249" x2="1000" y2="686" marker-start="url(#a)" marker-end="url(#a)"/>
+    <line x1="500" y1="610" x2="500" y2="686" marker-end="url(#a)"/>
+    <line x1="704" y1="765" x2="896" y2="765" marker-start="url(#a)" marker-end="url(#a)"/>
+    <line x1="1150" y1="844" x2="1150" y2="891" marker-end="url(#a)"/>
+    <polyline points="700,380 780,380 780,672 960,672 960,686" stroke-dasharray="8 6" marker-end="url(#a)"/>
+  </g>
+
+  <!-- 连接线说明 -->
+  <g font-size="13.5" fill="#4b5563">
+    <text x="490" y="285" text-anchor="end">HTTPS 接口 + 实时推送</text>
+    <text x="1312" y="335">HTTPS 接口 + 实时推送</text>
+    <text x="1012" y="400">云端下发指令、主机上报状态（长连接）</text>
+    <text x="512" y="648">网页接口 8080</text>
+    <text x="800" y="750" text-anchor="middle">主机接口 5000，长连接</text>
+    <text x="1162" y="872">Zigbee / RS485</text>
+    <text x="792" y="520">App 在局域网内直连主机</text>
+  </g>
+
+  <!-- 云服务 -->
+  <rect x="560" y="125" width="560" height="120" rx="14" fill="#e8f0fb" stroke="#5b8def" stroke-width="1.6"/>
+  <text x="840" y="163" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">控客云  kapp.ikonke.com</text>
+  <g font-size="14.5" fill="#374151" text-anchor="middle">
+    <text x="840" y="197">账号体系；设备名称、房间、场景的存储与远程转发</text>
+    <text x="840" y="226">设备状态实时推送</text>
+  </g>
+
+  <!-- 官方 App -->
+  <rect x="300" y="295" width="400" height="110" rx="14" fill="#fff7e6" stroke="#e0a23a" stroke-width="1.6"/>
+  <text x="500" y="332" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">控客智能 App（安卓 v2.9.5）</text>
+  <text x="500" y="368" font-size="14.5" fill="#374151" text-anchor="middle">设备管理、场景设置、远程控制</text>
+
+  <!-- 自建远程控制端 -->
+  <rect x="1060" y="460" width="540" height="140" rx="14" fill="#eef8f1" stroke="#39a56b" stroke-width="1.6"/>
+  <text x="1330" y="494" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">自建远程控制端</text>
+  <g font-size="14.5" fill="#374151" text-anchor="middle">
+    <text x="1330" y="531">HTML 版控客远程控制台 v1.1：浏览器直接访问云端，无中转</text>
+    <text x="1330" y="567">云端控制脚本 konke_cloud.py：不在家时的备用</text>
+  </g>
+
+  <!-- 自建局域网控制端 -->
+  <rect x="300" y="460" width="400" height="150" rx="14" fill="#eef8f1" stroke="#39a56b" stroke-width="1.6"/>
+  <text x="500" y="494" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">自建局域网控制端</text>
+  <g font-size="14.5" fill="#374151" text-anchor="middle">
+    <text x="500" y="531">局域网控制网页（浏览器）</text>
+    <text x="500" y="567">小智音箱（经小智桥接脚本）</text>
+    <text x="500" y="597" fill="#6b7280">鸿蒙原生 App（规划中）</text>
+  </g>
+
+  <!-- 网关 -->
+  <rect x="300" y="690" width="400" height="150" rx="14" fill="#f1f0fb" stroke="#7b6fd0" stroke-width="1.6"/>
+  <text x="500" y="726" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">局域网网关脚本 konke_gateway.py</text>
+  <g font-size="14.5" fill="#374151" text-anchor="middle">
+    <text x="500" y="762">网页接口 8080 转发到主机</text>
+    <text x="500" y="798">不依赖云端</text>
+    <text x="500" y="826">设备编号对照表 mapping.json</text>
+  </g>
+
+  <!-- CCU 主机 -->
+  <rect x="900" y="690" width="500" height="150" rx="14" fill="#f1f0fb" stroke="#7b6fd0" stroke-width="1.6"/>
+  <text x="1150" y="726" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">CCU 主机（控客中央控制主机）</text>
+  <g font-size="14.5" fill="#374151" text-anchor="middle">
+    <text x="1150" y="762">地址 192.168.1.15 · 控制端口 5000 · 发现端口 7459</text>
+    <text x="1150" y="798">家里的控制核心，只有设备编号，没有设备名称</text>
+    <text x="1150" y="826">局域网登录用主机本地账号，与云账号无关</text>
+  </g>
+
+  <!-- 终端设备 -->
+  <rect x="900" y="895" width="700" height="115" rx="14" fill="#f5f5f5" stroke="#8a93a6" stroke-width="1.6"/>
+  <text x="1250" y="930" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">终端设备</text>
+  <g font-size="14.5" fill="#374151" text-anchor="middle">
+    <text x="1250" y="966">全屋 31 盏灯、窗帘、开关面板（Zigbee）</text>
+    <text x="1250" y="994">中央空调、新风、地暖（RS485 等）、传感器</text>
+  </g>
+
+  <!-- 网络边界 -->
+  <line x1="40" y1="657" x2="1640" y2="657" stroke="#9aa5b5" stroke-width="1.4" stroke-dasharray="8 6"/>
+  <text x="1624" y="646" font-size="13" fill="#6b7280" text-anchor="end">以上经互联网访问，以下为家庭局域网</text>
+
+  <!-- 图例与要点 -->
+  <text x="40" y="1078" font-size="15" font-weight="bold" fill="#1f2937">图例</text>
+  <line x1="96" y1="1073" x2="156" y2="1073" stroke="#55607a" stroke-width="2.2" marker-end="url(#a)"/>
+  <text x="170" y="1078" font-size="14" fill="#374151">实线：已实测可用</text>
+  <line x1="392" y1="1073" x2="452" y2="1073" stroke="#55607a" stroke-width="2.2" stroke-dasharray="8 6" marker-end="url(#a)"/>
+  <text x="466" y="1078" font-size="14" fill="#374151">虚线：备用通道（依据 App 代码分析，未逐项实测）</text>
+
+  <g font-size="14" fill="#374151">
+    <text x="40" y="1118">1. 设备名称、房间和场景只保存在云端，主机里只有设备编号；局域网控制需要自己维护编号对照表。</text>
+    <text x="40" y="1146">2. 局域网通道不经过云端，控客云不可用时仍能控制家里的设备。</text>
+    <text x="40" y="1174">3. 控客账号同一时间只能在一台设备上登录：网页控制台登录后，手机 App 会被挤下线。</text>
+  </g>
+  <text x="40" y="1212" font-size="12.5" fill="#8a93a6">依据：《云端控制协议》v1.0、《控制协议文档》、里程碑 M1 / V1.0 / V1.1 归档说明。</text>
+</svg>
